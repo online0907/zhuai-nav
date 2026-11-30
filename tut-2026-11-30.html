@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>教程速遞｜2026-11-30：12 篇 AI 幹貨教程 · 猪猪侠玩AI</title>
+<meta name="description" content="2026-11-30 AI 幹貨教程：Claude Ship /ship 上手與完整設置、n8n-MCP＋Claude Code 兩篇、Cloudflare 安全審計技能、會自我學習的 hermes-agent＋ X 只讀挖到的 5 條幹貨，共 12 篇，附上手步驟和變現角度。">
+<style>
+:root{--bg:#fff;--bg2:#f7f7f9;--line:#e9e9ef;--txt:#16161d;--mut:#6b7280;--brand:#6d28d9;--brand-dark:#5b21b6;--brand-soft:#f4effe}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--txt);line-height:1.8;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;text-decoration:none;color:var(--txt)}
+.brand svg{width:30px;height:30px}
+.nav-links{display:flex;gap:28px;font-size:14.5px}
+.nav-links a{color:var(--mut);text-decoration:none;font-weight:500}
+.nav-links a:hover{color:var(--brand)}
+.article{max-width:760px;margin:0 auto;padding:52px 24px 80px}
+.back{display:inline-block;margin-bottom:28px;color:var(--mut);text-decoration:none;font-size:14px}
+.back:hover{color:var(--brand)}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:4px 13px;border-radius:999px;margin-bottom:18px;background:#fdf2f7;color:#be185d}
+.article h1{font-size:clamp(26px,4.5vw,36px);font-weight:800;line-height:1.4;margin-bottom:14px;letter-spacing:.5px}
+.meta{color:var(--mut);font-size:13.5px;margin-bottom:36px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+.item{border:1px solid var(--line);border-radius:14px;padding:26px;margin:0 0 20px;background:#fff}
+.item h2{font-size:18px;font-weight:800;margin:0 0 12px;line-height:1.5}
+.item h2 .n{color:var(--brand);margin-right:8px}
+.item p{margin:0 0 12px;color:#33343f;font-size:15.5px}
+.item .take{margin:14px 0 0;font-size:14.5px;background:var(--bg2);border-radius:10px;padding:12px 16px}
+.item .take b{color:var(--brand)}
+.item .src{font-size:13px;color:var(--mut);margin:10px 0 0}
+.item .src a{color:var(--brand);text-decoration:none}
+.item .steps{background:var(--brand-soft);border-radius:10px;padding:14px 18px;margin:12px 0 0;font-size:14.5px}
+.item .steps b{color:var(--brand)}
+.item .steps ol{margin:8px 0 0 20px}
+.item .steps li{margin-bottom:6px}
+.cta-box{margin-top:56px;background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:40px 32px;text-align:center}
+.cta-box h3{font-size:21px;margin-bottom:10px}
+.cta-box p{color:var(--mut);font-size:14.5px;margin-bottom:24px}
+.btn{display:inline-block;padding:13px 32px;border-radius:10px;font-size:15px;font-weight:600;text-decoration:none;background:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(109,40,217,.28)}
+.btn:hover{background:var(--brand-dark)}
+footer{padding:40px 0;text-align:center;color:var(--mut);font-size:13px;border-top:1px solid var(--line)}
+footer a{color:var(--brand);text-decoration:none}
+@media(max-width:768px){.nav-links{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="brand" href="index.html"><svg viewBox="0 0 64 64"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><path d="M20 8 L30 20 L20 32 L10 20 Z" fill="url(#lg)"/><path d="M44 8 L54 20 L44 32 L34 20 Z" fill="url(#lg)"/><path d="M32 18 L50 30 L45 52 L32 58 L19 52 L14 30 Z" fill="url(#lg)"/><g stroke="#22d3ee" stroke-width="1.4" fill="none" opacity=".85"><circle cx="24" cy="36" r="2.4"/><circle cx="40" cy="36" r="2.4"/><path d="M24 36 h-8 M40 36 h8 M24 33 l-4 -5 M40 33 l4 -5"/></g><ellipse cx="32" cy="47" rx="7" ry="5.5" fill="#0b0b14" opacity=".9"/><circle cx="29.5" cy="47" r="1.6" fill="url(#lg)"/><circle cx="34.5" cy="47" r="1.6" fill="url(#lg)"/></svg>猪猪侠玩AI</a>
+<div class="nav-links"><a href="index.html#hot">AI 热点</a><a href="index.html#tutorials">干货教程</a><a href="index.html#cases">变现案例</a><a href="index.html#freebie">免费样章</a></div>
+</div></nav>
+<main class="article">
+<a class="back" href="tutorials.html">← 返回 干货教程归档</a>
+<span class="tag">每日教程</span>
+<h1>教程速遞｜2026-11-30</h1>
+<div class="meta">2026-11-30 · 猪猪侠玩AI · 每天更新 12 篇</div>
+<div class="item">
+<h2><span class="n">1.</span>Claude Ship /ship 上手：一個命令走完提交、開 PR、審查、跟進修復</h2>
+<p>Anthropic 11 月 23 日發布 Claude Ship（Beta），新增 /ship 命令：在 Claude Code 裡對自己的改動跑一次，就能提交、開 PR、審查，然後守著 PR 最長 7 天，修 CI 失敗、合併衝突與審查意見。變現角度：接代碼審查與修復單的人，用 /ship 把「開 PR 到可合併」的雜活自動化，一個人能同時跟的項目翻倍。</p>
+<p class="src">來源：<a href="http://dev.to/kargatharaaakash/how-to-try-claude-ship-today-ship-a-starter-approvalsyml-and-the-settings-that-decide-what-5655" target="_blank" rel="noopener">DEV · How to try Claude Ship today</a></p>
+<div class="steps"><b>3 步上手：</b><ol><li>升級 Claude Code 至 v2.1.330 以上、裝 GitHub CLI 2.63 以上並 gh auth login，先 git status 清乾淨工作區（/ship 會不經確認提交所有未提交檔案）。</li><li>在本地倉庫的 Claude Code 對話裡輸入 /ship，等它提交、開 PR、跑 /code-review。</li><li>讓 watch 跑著：它會自己修失敗的檢查、回覆審查意見並推送修復，你只負責最後合併。</li></ol></div>
+</div>
+<div class="item">
+<h2><span class="n">2.</span>Claude Ship 完整設置：PR Steward 與 Approvals 策略怎麼開</h2>
+<p>個人版 /ship 夠用，但想讓整個團隊的 PR 自動走完審查與修復，就要開組織級的 Claude Ship：Code Review（已正式提供）審每一份新 PR，PR Steward（Beta）推送修復，Claude Approvals（Beta）按 .claude/approvals.yml 決定誰還要批。變現角度：幫小團隊搭這套流程，收一次部署費＋後續維護，是穩定的 B2B 服務。</p>
+<p class="src">來源：<a href="https://terminalblog.com/blog/claude-ship-pr-steward-approvals-setup-guide/" target="_blank" rel="noopener">Terminal Blog · Claude Ship 設置指南</a></p>
+<div class="steps"><b>3 步上手：</b><ol><li>在 claude.ai 組織設置 → Claude Ship，打開 Review，先只開 Code Review（Quick／Standard／Deep 三檔，預設 Standard）。</li><li>再開 Steward：它只修不批、不合併，修完會留言說明改了甚麼、怎麼撤銷。</li><li>在倉庫預設分支放 .claude/approvals.yml 寫批核策略（例如 claude: approves 只放行例行 PR），先在小倉庫試跑一週再全開。</li></ol></div>
+</div>
+<div class="item">
+<h2><span class="n">3.</span>n8n-MCP：讓 Claude Code 用一句話調用 n8n 工作流</h2>
+<p>n8n-MCP 是一個 MCP 伺服器，把 n8n 工作流變成 Claude Code 能直接調用的工具：你用自然語言說需求，Claude Code 找對應工作流、傳參數、拿結果回來，不用再去 n8n 介面手動點。變現角度：幫客戶把重複操作（查資料、發通知、同步表格）包成 n8n 工作流，再讓 Claude Code 當入口，賣的是「一句話就能辦事」的體驗。</p>
+<p class="src">來源：<a href="https://dev.to/preecha/use-n8n-mcp-to-build-n8n-workflow-with-claude-code-3kpi" target="_blank" rel="noopener">DEV · Use n8n-MCP to Build n8n Workflow with Claude Code</a></p>
+<div class="steps"><b>3 步上手：</b><ol><li>Docker 起一個 n8n（docker run -p 5678:5678 n8nio/n8n），建第一個 Webhook 觸發的工作流。</li><li>克隆 czlonkowski/n8n-mcp，配好 N8N_API_URL 與 API Key，寫進 Claude Code 的 mcp.json（路徑要用絕對路徑）。</li><li>在 Claude Code 裡說一句話測試，例如「用 n8n 的網頁搜尋工具，查 2026 年熱門 AI 話題」，看它能否完整走完調用與回傳。</li></ol></div>
+</div>
+<div class="item">
+<h2><span class="n">4.</span>n8n 定時觸發＋Claude Code 無頭工人：Cron 到 Webhook 的自動化流水線</h2>
+<p>換個方向：讓 n8n 當排程與編排，Claude Code 當無頭工人。Cron 一到，n8n 發 webhook 叫醒工人伺服器上的 Claude Code，對著真實項目目錄幹活，結果回傳 n8n 記日誌、發 Slack 通知。變現角度：半夜三點也能跑的例行任務（日報、巡檢、報表）最適合賣給小團隊——你搭一次，收月費。</p>
+<p class="src">來源：<a href="https://shuvogt.com/blog/n8n-claude-code-automation-tutorial" target="_blank" rel="noopener">Shuvogt · Build a Scheduled Automation with n8n and Claude Code</a></p>
+<div class="steps"><b>3 步上手：</b><ol><li>Docker Compose 部署自托管 n8n，另起一個小 Express 服務當工人，收到 webhook 就以 headless 方式啟動 Claude Code。</li><li>n8n 裡放 Schedule Trigger（例如每個工作日早上）→ HTTP Request 節點 POST 到工人 webhook，帶上共享密鑰 header，超時設寬一點。</li><li>工人把輸出寫檔、回傳 n8n 記到 Postgres 並發 Slack；先用一個無害任務（例如生成日報草稿）試跑一週再接正式任務。</li></ol></div>
+</div>
+<div class="item">
+<h2><span class="n">5.</span>Cloudflare security-audit-skill：給 Agent 的安全審計技能</h2>
+<p>Cloudflare 開源的 security-audit-skill，把安全審計的最佳實踐寫成 Agent 可直接用的技能：程式碼審查、依賴檢查、配置審核都能按同一套清單跑。變現角度：接「AI 安全審計」單的人，先拿這套技能把自己的檢查流程標準化，出報告更快、收費更有底氣。</p>
+<p class="src">來源：<a href="https://github.com/cloudflare/security-audit-skill" target="_blank" rel="noopener">GitHub · cloudflare/security-audit-skill</a></p>
+<div class="steps"><b>3 步上手：</b><ol><li>到 GitHub 讀 README，理解技能覆蓋的檢查項（程式碼、依賴、配置三類）。</li><li>把技能裝進你的 Claude Code／Agent 環境，對一個自己的小項目跑一次完整審計。</li><li>對照輸出修掉誤報、補上漏報，把「技能輸出＋人工覆核」打包成可交付的審計報告模板。</li></ol></div>
+</div>
+<div class="item">
+<h2><span class="n">6.</span>NousResearch hermes-agent：會自我學習的 AI Agent</h2>
+<p>NousResearch 的 hermes-agent 是少數內建學習迴圈的開源 Agent：它會從經驗中建立技能、使用中持續改進、主動保存知識、搜尋自己的過往對話，對你的理解越用越深。作者稱在 5 美元 VPS 上就能跑。變現角度：幫客戶搭一個「越用越懂你」的個人助理，比每次從零開始的聊天機器人更有黏性，續費更好談。</p>
+<p class="src">來源：<a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener">GitHub · NousResearch/hermes-agent</a></p>
+<div class="steps"><b>3 步上手：</b><ol><li>按 README 在 VPS 或本機部署，先跑預設任務，觀察它如何建立第一個技能。</li><li>連續用一週真實任務餵它，定期檢查它保存的知識有沒有記錯、要不要糾正。</li><li>把「個人助理＋記憶」打包成服務，賣給需要長期跟進客戶的自由職業者（教練、顧問、經紀人）。</li></ol></div>
+</div>
+<div class="item">
+<h2><span class="n">7.</span>11 月 GitHub 熱榜月榜：10 個項目一次看，逆向工程 Agent 領跑</h2>
+<p>Analytics Vidhya 盤點 2026 年 11 月 GitHub 漲星最快的 10 個倉庫：逆向工程 Agent morluto/rea 以約 48.3 萬星居首，11 月單月漲約 6.67 萬星；其次是 AI 編程助手介面 T3 Code（約 8.4 萬星）、AI 創作工具 craft-anything（約 4.6 萬星），還有免費模型 dsh、多 Agent 並行 orca、33.5 萬星的 skills 合集等。變現角度：月榜就是需求風向——漲星快的項目背後都是有人願意付費的痛點，挑一個你能改進的方向做衍生工具或教程。</p>
+<p class="src">來源：<a href="https://www.analyticsvidhya.com/blog/2026/11/top-github-repositories-november-2026/" target="_blank" rel="noopener">Analytics Vidhya · Top 10 Trending GitHub Repositories in November 2026</a></p>
+<div class="steps"><b>3 步上手：</b><ol><li>打開月榜文章，把 10 個項目按「你能用得上」排個序。</li><li>每個項目花 20 分鐘讀 README 與最近的 issue，記下用戶真正抱怨的點。</li><li>選一個抱怨最多的缺口，做一個小改進或一篇實測教程，先發出來測反應。</li></ol></div>
+</div>
+<div class="item">
+<h2><span class="n">8.</span>X @Sunkeke_AI：喬木 UI 學習改成 Antigravity 插件，13,561 套真實 UI 隨手複刻</h2>
+<p>Sunkeke 11 月 30 日分享：讓 AI 寫前端最難的是「說不清想要甚麼風格」，他把「喬木 UI 學習」改成了 Antigravity 插件，收集 13,561 套真實 UI 參考＋62 個交互組件＋44 種風格，看到喜歡的 UI 點複製就能發給 Agent 複刻。變現角度：接落地頁與官網單的人，拿這套參考庫當「風格菜單」給客戶挑，溝通成本直接砍半，報價也能更快。</p>
+<p class="src">來源：<a href="https://x.com/Sunkeke_AI" target="_blank" rel="noopener">X · @Sunkeke_AI</a></p>
+<div class="steps"><b>3 步上手：</b><ol><li>在 Antigravity 裡安裝喬木 UI 學習插件。</li><li>找 3–5 套接近客戶行業的 UI 參考，點複製發給 Agent，讓它先出一個版本。</li><li>把「參考庫挑風格 → Agent 出初版 → 你精修」寫進接單流程，第一次合作就用這套方法交付。</li></ol></div>
+</div>
+<div class="item">
+<h2><span class="n">9.</span>X @Sunkeke_AI：12 月 3 日 AI 視頻 Space＋30 秒 3D 搪膠小人自我介紹短片</h2>
+<p>Sunkeke 的「衝擊萬粉社區 Space」第二期定在 12 月 3 日（週四）20:00，主題是「AI 視頻到底怎麼做」：沒剪過視頻的人，第一條要花多久、花多少錢，從想法到成片一共幾步。同日他還轉發了一支 30 秒 3D 搪膠小人自我介紹短片——作者 10 年醫療 PM、零代碼跨界 AI。變現角度：AI 視頻接單前先去聽這場 Space，把「第一條片的成本與工時」問清楚，再報價就不會虧。</p>
+<p class="src">來源：<a href="https://x.com/Sunkeke_AI" target="_blank" rel="noopener">X · @Sunkeke_AI</a></p>
+<div class="steps"><b>3 步上手：</b><ol><li>點預約連結設好 12 月 3 日 20:00 的提醒。</li><li>聽的時候記下「第一條片花多久、花多少錢」這兩個數字，對照自己的報價。</li><li>照著短片的思路，用 AI 給自己做一支 30 秒自我介紹，當作接單的作品樣本。</li></ol></div>
+</div>
+<div class="item">
+<h2><span class="n">10.</span>X @HaileyAILabs：《偷太陽的女孩》真人實拍＋剪紙動畫融合，整套方法已開源</h2>
+<p>Hailey 11 月 29–30 日連發三條：用 AI 把腦洞做成動畫《偷太陽的女孩》——畫裡的小女孩嫌太陽太熱，直接把太陽撕下來，太陽滾進現實世界；做法是真人實拍與復古歐洲剪紙動畫融合，「畫筆可以改變紙上的世界，紙上的角色也可以反過來與現實互動」。被反覆問到做法後，她把整套創作方法開源了。變現角度：這種「真人＋剪紙」混搭風格辨識度極高，拿來接品牌短片與節日廣告，比純 AI 生成更能收高價。</p>
+<p class="src">來源：<a href="https://x.com/HaileyAILabs" target="_blank" rel="noopener">X · @HaileyAILabs</a></p>
+<div class="steps"><b>3 步上手：</b><ol><li>先看《偷太陽的女孩》與《畫筆那邊的小女孩》兩條成片，記下轉場的節奏。</li><li>找她開源的方法說明，照著做一條 15 秒小樣，驗證自己的設備與流程跑不跑得通。</li><li>把小樣發給做品牌內容的客戶，報價時強調「真人實拍＋AI 動畫」的混搭質感。</li></ol></div>
+</div>
+<div class="item">
+<h2><span class="n">11.</span>X @xaiwind：穿搭衣影 Skill，把穿搭照變第一人稱衣物平鋪圖</h2>
+<p>想風 11 月 30 日分享：劉老闆把出圈的「影子穿搭圖」做成了一個叫「穿搭衣影」的 Skill——輸入一張穿搭照，就能輸出第一人稱視角的衣物平鋪圖：衣服落在木地板上，鏡頭下沿露出一雙腳，順著腳邊的影子往上看，還能認出原人物的髮型與舉手機拍照的動作。文中放了 3 組對照。變現角度：穿搭博主與服裝賣家最缺這種「一眼就懂」的出圖工具——把 Skill 包成服務，按組收費，比單張修圖更值錢。</p>
+<p class="src">來源：<a href="https://x.com/xaiwind" target="_blank" rel="noopener">X · @xaiwind</a></p>
+<div class="steps"><b>3 步上手：</b><ol><li>找到「穿搭衣影」Skill 的原文與 3 組對照，確認輸入輸出的格式。</li><li>拿自己的一張穿搭照跑一次，對照檢查影子、髮型、動作有沒有走樣。</li><li>把「一張穿搭照 → 一套平鋪圖」打包成服務，去談穿搭博主與小服裝店。</li></ol></div>
+</div>
+<div class="item">
+<h2><span class="n">12.</span>X @xaiwind：Addy Agent 長文中文全譯，防「腦子被 Agent 悄悄廢掉」</h2>
+<p>想風 11 月 30 日轉發 Chris 翻譯的 Addy Agent 長文（原作者自述 800 萬閱讀）：Addy 先講清楚自己是這套工具的鐵粉、絕不是勸人少用 Agent，只想聊一件事——在一個甚麼活都能隨手甩給 Agent 的世界，怎麼防止自己的腦子悄悄廢掉。他畫了一條往下滑的光譜，頂端叫「認知卸載」。變現角度：這篇是很好的「AI 時代自我管理」內容素材——翻成自己的實測案例發出去，既能漲粉，也能順勢賣你的 Agent 使用方法課。</p>
+<p class="src">來源：<a href="https://x.com/xaiwind" target="_blank" rel="noopener">X · @xaiwind</a></p>
+<div class="steps"><b>3 步上手：</b><ol><li>收藏中文全譯，專門騰出時間慢慢啃，重點看「認知卸載」光譜的每一級。</li><li>對照自己過去一週甩給 Agent 的任務，標出哪些已經讓你動腦變少。</li><li>定一條自己的底線（例如關鍵決策先自己寫一遍再交給 Agent 驗證），把這套做法寫成一篇實測帖。</li></ol></div>
+</div>
+<div class="cta-box">
+<h3>免费领：5 个锁脸模板样章</h3>
+<p>先试后买。入群免费领，样章 PDF 已上传到群文件。</p>
+<a class="btn" href="https://t.me/+suiV8i6Zt0liMDVl" target="_blank" rel="noopener">入群免费领取</a>
+</div>
+</main>
+<footer><div class="wrap">© 2026 zhuai.online · 猪猪侠玩AI · 联系 <a href="https://t.me/gpt168168" target="_blank" rel="noopener">@gpt168168</a></div></footer>
+</body>
+</html>
