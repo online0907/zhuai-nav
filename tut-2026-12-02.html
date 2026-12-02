@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>教程速遞｜2026-12-02：11 篇 AI 幹貨教程 · 猪猪侠玩AI</title>
+<meta name="description" content="2026-12-02 AI 幹貨教程：Rust 重寫 NVIDIA 驅動、DeepSeek Harness、MiniMax-H3 本地視頻、MAGI-2 人像提示詞、百度 SVG 模型、Zapier Agent 建自動化＋ X 只讀挖到的 2 條幹貨，共 11 篇，附上手步驟和變現角度。">
+<style>
+:root{--bg:#fff;--bg2:#f7f7f9;--line:#e9e9ef;--txt:#16161d;--mut:#6b7280;--brand:#6d28d9;--brand-dark:#5b21b6;--brand-soft:#f4effe}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--txt);line-height:1.8;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;text-decoration:none;color:var(--txt)}
+.brand svg{width:30px;height:30px}
+.nav-links{display:flex;gap:28px;font-size:14.5px}
+.nav-links a{color:var(--mut);text-decoration:none;font-weight:500}
+.nav-links a:hover{color:var(--brand)}
+.article{max-width:760px;margin:0 auto;padding:52px 24px 80px}
+.back{display:inline-block;margin-bottom:28px;color:var(--mut);text-decoration:none;font-size:14px}
+.back:hover{color:var(--brand)}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:4px 13px;border-radius:999px;margin-bottom:18px;background:#f4effe;color:#6d28d9}
+.article h1{font-size:clamp(26px,4.5vw,36px);font-weight:800;line-height:1.4;margin-bottom:14px;letter-spacing:.5px}
+.meta{color:var(--mut);font-size:13.5px;margin-bottom:36px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+.item{border:1px solid var(--line);border-radius:14px;padding:26px;margin:0 0 20px;background:#fff}
+.item h2{font-size:18px;font-weight:800;margin:0 0 12px;line-height:1.5}
+.item h2 .n{color:var(--brand);margin-right:8px}
+.item p{margin:0 0 12px;color:#33343f;font-size:15.5px}
+.item .take{margin:14px 0 0;font-size:14.5px;background:var(--bg2);border-radius:10px;padding:12px 16px}
+.item .take b{color:var(--brand)}
+.item .src{font-size:13px;color:var(--mut);margin:10px 0 0}
+.item .src a{color:var(--brand);text-decoration:none}
+.item .steps{background:var(--brand-soft);border-radius:10px;padding:14px 18px;margin:12px 0 0;font-size:14.5px}
+.item .steps b{color:var(--brand)}
+.item .steps ol{margin:8px 0 0 20px}
+.item .steps li{margin-bottom:6px}
+.cta-box{margin-top:56px;background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:40px 32px;text-align:center}
+.cta-box h3{font-size:21px;margin-bottom:10px}
+.cta-box p{color:var(--mut);font-size:14.5px;margin-bottom:24px}
+.btn{display:inline-block;padding:13px 32px;border-radius:10px;font-size:15px;font-weight:600;text-decoration:none;background:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(109,40,217,.28)}
+.btn:hover{background:var(--brand-dark)}
+footer{padding:40px 0;text-align:center;color:var(--mut);font-size:13px;border-top:1px solid var(--line)}
+footer a{color:var(--brand);text-decoration:none}
+@media(max-width:768px){.nav-links{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="brand" href="index.html"><svg viewBox="0 0 64 64"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><path d="M20 8 L30 20 L20 32 L10 20 Z" fill="url(#lg)"/><path d="M44 8 L54 20 L44 32 L34 20 Z" fill="url(#lg)"/><path d="M32 18 L50 30 L45 52 L32 58 L19 52 L14 30 Z" fill="url(#lg)"/><g stroke="#22d3ee" stroke-width="1.4" fill="none" opacity=".85"><circle cx="24" cy="36" r="2.4"/><circle cx="40" cy="36" r="2.4"/><path d="M24 36 h-8 M40 36 h8 M24 33 l-4 -5 M40 33 l4 -5"/></g><ellipse cx="32" cy="47" rx="7" ry="5.5" fill="#0b0b14" opacity=".9"/><circle cx="29.5" cy="47" r="1.6" fill="url(#lg)"/><circle cx="34.5" cy="47" r="1.6" fill="url(#lg)"/></svg>猪猪侠玩AI</a>
+<div class="nav-links"><a href="index.html#hot">AI 热点</a><a href="index.html#tutorials">干货教程</a><a href="index.html#cases">变现案例</a><a href="index.html#freebie">免费样章</a></div>
+</div></nav>
+<main class="article">
+<a class="back" href="tutorials.html">← 返回 干货教程归档</a>
+<span class="tag">每日教程</span>
+<h1>教程速遞｜2026-12-02</h1>
+<div class="meta">2026-12-02 · 猪猪侠玩AI · 每天更新 11 篇</div>
+<div class="item">
+<h2><span class="n">1.</span>nvdriver：用 Rust 重寫 NVIDIA Linux 內核驅動，舊卡榨出新性能</h2>
+<p>QuixiAI 的 nvdriver 是用 Rust 從頭寫的 NVIDIA GPU Linux 內核驅動，目標是直接替換官方閉源內核模組，同時讓未改動的 CUDA、PyTorch、nvidia-smi 照常工作。項目自述亮點：解鎖 Tesla V100 的顯存時鐘，頻寬最高提升約 24%（項目方說法，未經獨立驗證）；支援 GPU 直通傳輸、默認開啟 Resizable BAR、不限制 NVENC 會話數。12 月 1 日 GitHub 熱榜第二，當日新增約 2,051 顆星。</p>
+<p class="src">來源：<a href="https://github.com/QuixiAI/nvdriver" target="_blank" rel="noopener">GitHub · QuixiAI/nvdriver</a></p>
+<div class="steps"><b>3 步上手：</b><ol><li>讀 README 的支援清單，確認你的顯卡型號與內核版本在列——先別動主力機。</li><li>在備用機或虛擬機上按文檔編譯安裝，裝完跑 nvidia-smi 與一個 PyTorch 小任務對照基準。</li><li>確認性能與穩定性都達標，再考慮上生產環境；內核驅動出問題會拖垮整台機器，備份先行。</li></ol></div>
+<p class="take"><b>變現角度：</b>幫工作室、小礦場把舊卡榨出性能——省下的硬件採購費就是你的收費依據，按節省成本抽成談單。</p>
+</div>
+<div class="item">
+<h2><span class="n">2.</span>DeepSeek Harness：一切皆插件，29 萬星的 Agent 底座</h2>
+<p>DeepSeek 官方的 DeepSeek Harness，主打「一切皆插件」：工具、流程、能力都做成插件掛進 Harness，MIT 許可，GitHub 已有約 29 萬顆星。手機版 dsh-go 也在同一生態裡：手機本機運行，也能遙控你的電腦。對想搭自己 Agent 系統的人來說，這是目前星數最高的開源底座之一。</p>
+<p class="src">來源：<a href="https://github.com/deepseek-ai/deepseek-harness" target="_blank" rel="noopener">GitHub · deepseek-ai/deepseek-harness</a></p>
+<div class="steps"><b>3 步上手：</b><ol><li>Clone 倉庫，先讀插件目錄結構與官方範例，弄清一個插件由哪些文件組成。</li><li>照範例寫一個自己的小插件（例如定時抓取＋整理），跑通再說。</li><li>把常用工作流（搜尋、整理、發佈）逐個掛成插件，沉澱成你自己的 Agent 工具箱。</li></ol></div>
+<p class="take"><b>變現角度：</b>幫團隊把重複流程打包成 Harness 插件賣，或接定製開發——客戶買的是「以後不用人手做」，不是代碼本身。</p>
+</div>
+<div class="item">
+<h2><span class="n">3.</span>torchtitan：PyTorch 官方的大規模訓練平台，學分佈式訓練就看它</h2>
+<p>PyTorch 官方的 torchtitan 是原生支援大規模生成式模型訓練的平台，覆蓋多種並行策略與模型類型，12 月 2 日登上 GitDiscover 每日精選。想接模型訓練、微調外包的人，與其到處找零散教程，不如直接讀官方實現：代碼即文檔，而且跟著 PyTorch 主線更新，不怕過時。</p>
+<p class="src">來源：<a href="https://github.com/pytorch/torchtitan" target="_blank" rel="noopener">GitHub · pytorch/torchtitan</a></p>
+<div class="steps"><b>3 步上手：</b><ol><li>按官方文檔在單機跑通一個訓練範例，確認環境沒問題。</li><li>對照自己的模型改並行配置（數據並行／張量並行），先小規模驗證收斂曲線。</li><li>小規模跑通後再放大——分佈式訓練的坑都在放大那一步，先驗證再燒算力。</li></ol></div>
+<p class="take"><b>變現角度：</b>懂分佈式訓練的人，接微調、訓練外包時報價可以比只會調 API 的高一截——因為客戶買的是「訓得動」，不是「會調包」。</p>
+</div>
+<div class="item">
+<h2><span class="n">4.</span>h3-ncnn-vulkan：MiniMax-H3 本地跑視頻＋立體聲音頻</h2>
+<p>nihui 的 h3-ncnn-vulkan 是 MiniMax-H3 的 ncnn＋Vulkan 實現：輸入文字、關鍵幀或多模態參考，就能本地生成視頻與立體聲音頻。12 月 2 日 GitDiscover 每日精選，當日新增約 386 顆星。對做短視頻的人來說，關鍵詞是「本地」——不用把片子與提示詞上傳雲端，隱私與成本都自己說了算。</p>
+<p class="src">來源：<a href="https://github.com/nihui/h3-ncnn-vulkan" target="_blank" rel="noopener">GitHub · nihui/h3-ncnn-vulkan</a></p>
+<div class="steps"><b>3 步上手：</b><ol><li>確認顯卡支援 Vulkan，按 README 下載預編譯版本或自己編譯。</li><li>先跑官方範例提示詞，確認本機能出片、聲音正常。</li><li>換成自己的腳本與關鍵幀，同一提示詞多跑幾次挑最好一條。</li></ol></div>
+<p class="take"><b>變現角度：</b>本地出片不付雲端渲染費，接短視頻代製單時利潤更高；還能接「不想上傳素材」的客戶，隱私本身就是賣點。</p>
+</div>
+<div class="item">
+<h2><span class="n">5.</span>KuroCat：免費開源桌面打字貓，直播間的 AI 陪伴寵物</h2>
+<p>KuroCat 是一個免費開源的 3D／2D 桌面打字貓與 AI 陪伴工具，定位是 Bongo Cat 的開源替代：支援 MCP，可接自己的工具；支援 Windows、Mac、Linux、Android，MIT 許可，GitHub 約 2,530 顆星。打字時貓咪跟著敲鍵盤，還能掛 AI 助手，直播、錄屏時放在角落很吸睛。</p>
+<p class="src">來源：<a href="https://github.com/qianyiai/KuroCat" target="_blank" rel="noopener">GitHub · qianyiai/KuroCat</a></p>
+<div class="steps"><b>3 步上手：</b><ol><li>去官網 kurocat.org 下載對應平台的版本，先跑起來看默認效果。</li><li>接自己的 MCP 工具，讓貓咪不只賣萌，還能查資料、跑指令。</li><li>自訂貓咪形象與快捷指令，做成你直播間或錄屏裡的固定角色。</li></ol></div>
+<p class="take"><b>變現角度：</b>做直播、錄屏時的桌面寵物＋互動工具；也能接定製形象的單——主播願意為「有辨識度的角落角色」付費。</p>
+</div>
+<div class="item">
+<h2><span class="n">6.</span>ebti：開源市場事件引擎，把鏈上事件變成一條可驗證的記錄</h2>
+<p>ebti 是一個開源市場事件引擎：把 Solana、Robinhood Chain 的事件與文件導入，統一成一條記錄——誰、做了什麼、什麼資產、何時，外加一份可以重新計算的證明。TypeScript 寫成，MIT 許可，GitHub 約 1,161 顆星。對盯鏈上動態、做交易監控的人來說，價值在「可驗證」三個字：記錄能重算，就能拿去對賬、審計。</p>
+<p class="src">來源：<a href="https://github.com/Wangdev0/ebti" target="_blank" rel="noopener">GitHub · Wangdev0/ebti</a></p>
+<div class="steps"><b>3 步上手：</b><ol><li>導入一筆自己的鏈上記錄，驗證輸出格式與字段是否齊全。</li><li>接上 Solana 或 Robinhood Chain 的事件源，讓記錄自動生成。</li><li>把輸出接到自己的監控或報表——例如大額轉移提醒、每日事件匯總。</li></ol></div>
+<p class="take"><b>變現角度：</b>幫項目方、交易員做鏈上事件監控與審計報表；「可驗證」是機構客戶願意付費的關鍵詞。</p>
+</div>
+<div class="item">
+<h2><span class="n">7.</span>MAGI-2 人像視頻：提示詞全開源，拿去小紅書、抖音實測起號</h2>
+<p>Sand.ai 11 月 24 日發佈 MAGI-2：480B 參數的 MoE 視頻模型，單次最長 30 秒 1080p、25fps，原生同步音頻（對白口型、音效、音樂一次生成），一次請求最多 20 個參考（10 圖＋5 視頻＋5 音頻）。X @xaiwind 12 月 2 日轉發實測：剛出的人像能力「把人看傻了」，純慾美女寫真 prompt 與男友視角視頻提示詞全部開源。注意：完整模型權重尚未開源，現時只能經 Higgsfield、VidMuse 等託管服務使用，官方 API 約 0.08 美元／秒。</p>
+<p class="src">來源：<a href="https://tech-insider.org/best-ai-video-platforms-magi-2/" target="_blank" rel="noopener">Tech Insider · MAGI-2 平台指南（模型規格引自 Sand.ai）</a></p>
+<div class="steps"><b>3 步上手：</b><ol><li>先去 Higgsfield 或 VidMuse 開免費額度，確認人像效果與收費再動手。</li><li>抄開源提示詞的結構，換成自己的主角、場景與鏡頭語言，別照搬原文。</li><li>同一提示詞連跑 3 條，挑最好一條發——抽卡成本計入預算，別為一條片子燒光額度。</li></ol></div>
+<p class="take"><b>變現角度：</b>人像寫真、男友視角短視頻起號接商單；提示詞本身也能整理成包出售——但要先自己實測出片，別賣沒驗證過的模板。</p>
+</div>
+<div class="item">
+<h2><span class="n">8.</span>百度 ERNIE Unlimited-SVG：圖片一鍵轉可編輯 SVG，MIT 可商用</h2>
+<p>百度發佈 Unlimited-SVG，把圖片重繪成結構化、可編輯的 SVG：總參數約 33 億，每 token 激活約 0.5B，MIT 許可，本地單卡就能部署。關鍵不在「轉格式」，而在方法：它先理解圖中元素關係再分層重繪，導出的 SVG 圖層乾淨、部分文字可直接編輯；支援 PDF 複雜版式、CAD 圖、建築圖紙與平面圖。官方提醒：目前沒有公開的評測表與延遲數據，速度說法是項目方主張。</p>
+<p class="src">來源：<a href="https://ai.info/news/baidu-unlimited-svg-vector-generation-model" target="_blank" rel="noopener">AI.info · 百度發佈 Unlimited-SVG（原始來源：Hugging Face 模型卡）</a></p>
+<div class="steps"><b>3 步上手：</b><ol><li>去 Hugging Face 下載權重，照官方範例用 Transformers 或 vLLM 跑一張自己的圖。</li><li>CAD、圖表類用低溫度（0–0.3）保幾何一致；自然場景用 0.5–0.8 防重複筆觸。</li><li>導出的 SVG 進 Figma 或 Illustrator 微調一遍再交付——AI 重繪的細節仍需人工驗收。</li></ol></div>
+<p class="take"><b>變現角度：</b>接 Logo 向量化、圖紙轉檔、老 PDF 重製的單，按張收費；出海做工具站的朋友也可以把它包成在線服務。</p>
+</div>
+<div class="item">
+<h2><span class="n">9.</span>Sunkeke：門店出素材，AI 生成探店數字人很賺錢</h2>
+<p>X @Sunkeke_AI 12 月 1 日帖：門店提供素材，AI 直接生成探店數字人視頻——「幫老闆做這種數字人視頻很賺錢吧」。同一天他還提到：從 AI 數字人短視頻到 3D 交互式直播探店，實體商業的內容營銷還能有很多玩法。這是典型的「AI 工具＋本地商家」變現：商家有素材、有預算，缺的是會做的人。</p>
+<p class="src">來源：<a href="https://x.com/Sunkeke_AI/status/2127789557886406656" target="_blank" rel="noopener">X · @Sunkeke_AI 12-01 探店數字人帖</a></p>
+<div class="steps"><b>3 步上手：</b><ol><li>找 3 家本地門店談免費試做，先拿到實拍素材與授權。</li><li>用門店素材＋數字人模板出一條 30 秒探店片，驗收後再談價。</li><li>拿播放數據談包月代運營——一條的錢有限，包月才是穩定收入。</li></ol></div>
+<p class="take"><b>變現角度：</b>按條收費＋包月代運營；數字人不用真人出鏡，邊際成本低，適合批量接本地商家。</p>
+</div>
+<div class="item">
+<h2><span class="n">10.</span>Sunkeke：觀眾緣≠商業緣，做 IP 先想清楚要哪種</h2>
+<p>X @Sunkeke_AI 12 月 2 日帖：做個人 IP，要先想清楚到底要「觀眾緣」還是「商業緣」。他最近和好幾個做 To B 賦能的 IP 聊天，發現一個規律：粉絲量不算最大，但利潤率極高、活得極輕鬆的人，身上幾乎都有很強的「商業緣」。觀眾緣是別人覺得你好、親切、好相處，適合帶貨與泛流量；商業緣是別人覺得你專業、值得付費，適合 To B 賦能。</p>
+<p class="src">來源：<a href="https://x.com/Sunkeke_AI/status/2127953583308242944" target="_blank" rel="noopener">X · @Sunkeke_AI 12-02 觀眾緣 vs 商業緣帖</a></p>
+<div class="steps"><b>3 步上手：</b><ol><li>寫下你的變現路徑：帶貨，還是 To B 賦能——只能先選一個。</li><li>只做能加強對應「緣」的內容：帶貨就做親切感與信任，To B 就做專業度與案例。</li><li>每月對一次粉絲增長與收入，兩條線偏了就調內容方向，別等半年才發現。</li></ol></div>
+<p class="take"><b>變現角度：</b>想清楚再發，比盲目追粉省半年時間——粉絲數不是收入，付費意願才是。</p>
+</div>
+<div class="item">
+<h2><span class="n">11.</span>Zapier 公開測試：讓 Claude、ChatGPT、Cursor 幫你搭自動化</h2>
+<p>Zapier 12 月 1 日公開測試「AI Agent 搭建的工作流」：Claude、ChatGPT、Cursor 裡的 Agent 可以直接建 Zap，建好後跑在 Zapier 上，對話結束也不停。支援 9 萬多個觸發器與動作、1 萬多個應用；Agent 會先給計劃、你批准後才寫 TypeScript、拿樣本輸入測試再發佈。2026 年底前免費帳戶有 Professional 試用，經 Zapier MCP 的工具調用免費至 2027 年 1 月 5 日，之後每次調用計一個任務。</p>
+<p class="src">來源：<a href="https://ai.info/news/zapier-agent-built-workflows-public-beta" target="_blank" rel="noopener">AI.info · Zapier 開放 Agent 搭建工作流測試（原始來源：PR Newswire）</a></p>
+<div class="steps"><b>3 步上手：</b><ol><li>把 Zapier MCP 接到 Claude，說一句話描述你要的自動化，先審核 Agent 給的計劃。</li><li>批准後讓它寫草稿、跑樣本測試，在 Workflow Manager 驗一次運行記錄再開。</li><li>先從「線索評分＋自動跟進」這類通用流程起手，跑順了再複製給下一個客戶。</li></ol></div>
+<p class="take"><b>變現角度：</b>幫中小企業搭自動化，按流程收費；免費額度窗口到年底，是低成本練手、攢案例的好時機。</p>
+</div>
+<div class="cta-box">
+<h3>免费领：5 个锁脸模板样章</h3>
+<p>先试后买。入群免费领，样章 PDF 已上传到群文件。</p>
+<a class="btn" href="https://t.me/+suiV8i6Zt0liMDVl" target="_blank" rel="noopener">入群免费领取</a>
+</div>
+</main>
+<footer><div class="wrap">© 2026 zhuai.online · 猪猪侠玩AI · 联系 <a href="https://t.me/gpt168168" target="_blank" rel="noopener">@gpt168168</a></div></footer>
+</body>
+</html>
