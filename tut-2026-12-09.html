@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>教程速遞｜2026-12-09：11 篇 AI 乾貨教程 · 猪猪侠玩AI</title>
+<meta name="description" content="2026-12-09 AI 乾貨教程：Agent Skill 跨平台寫作指南、設計品味守門員、ProxVN 畀 Agent 開公開連結、馴服 Agent 實戰、Claude 做 iPhone App、ruflo 多 Agent 框架、OpenCLI 網站變 CLI＋X 挖到嘅 2 條實戰乾貨——共 11 篇。">
+<style>
+:root{--bg:#fff;--bg2:#f7f7f9;--line:#e9e9ef;--txt:#16161d;--mut:#6b7280;--brand:#6d28d9;--brand-dark:#5b21b6;--brand-soft:#f4effe}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--txt);line-height:1.8;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;text-decoration:none;color:var(--txt)}
+.brand svg{width:30px;height:30px}
+.nav-links{display:flex;gap:28px;font-size:14.5px}
+.nav-links a{color:var(--mut);text-decoration:none;font-weight:500}
+.nav-links a:hover{color:var(--brand)}
+.article{max-width:760px;margin:0 auto;padding:52px 24px 80px}
+.back{display:inline-block;margin-bottom:28px;color:var(--mut);text-decoration:none;font-size:14px}
+.back:hover{color:var(--brand)}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:4px 13px;border-radius:999px;margin-bottom:18px;background:#f4effe;color:#6d28d9}
+.article h1{font-size:clamp(26px,4.5vw,36px);font-weight:800;line-height:1.4;margin-bottom:14px;letter-spacing:.5px}
+.meta{color:var(--mut);font-size:13.5px;margin-bottom:36px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+.item{border:1px solid var(--line);border-radius:14px;padding:26px;margin:0 0 20px;background:#fff}
+.item h2{font-size:18px;font-weight:800;margin:0 0 12px;line-height:1.5}
+.item h2 .n{color:var(--brand);margin-right:8px}
+.item p{margin:0 0 12px;color:#33343f;font-size:15.5px}
+.item .take{margin:14px 0 0;font-size:14.5px;background:var(--bg2);border-radius:10px;padding:12px 16px}
+.item .take b{color:var(--brand)}
+.item .src{font-size:13px;color:var(--mut);margin:10px 0 0}
+.item .src a{color:var(--brand);text-decoration:none}
+.item .steps{background:var(--brand-soft);border-radius:10px;padding:14px 18px;margin:12px 0 0;font-size:14.5px}
+.item .steps b{color:var(--brand)}
+.item .steps ol{margin:8px 0 0 20px}
+.item .steps li{margin-bottom:6px}
+.cta-box{margin-top:56px;background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:40px 32px;text-align:center}
+.cta-box h3{font-size:21px;margin-bottom:10px}
+.cta-box p{color:var(--mut);font-size:14.5px;margin-bottom:24px}
+.btn{display:inline-block;padding:13px 32px;border-radius:10px;font-size:15px;font-weight:600;text-decoration:none;background:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(109,40,217,.28)}
+.btn:hover{background:var(--brand-dark)}
+footer{padding:40px 0;text-align:center;color:var(--mut);font-size:13px;border-top:1px solid var(--line)}
+footer a{color:var(--brand);text-decoration:none}
+@media(max-width:768px){.nav-links{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="brand" href="index.html"><svg viewBox="0 0 64 64"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><path d="M20 8 L30 20 L20 32 L10 20 Z" fill="url(#lg)"/><path d="M44 8 L54 20 L44 32 L34 20 Z" fill="url(#lg)"/><path d="M32 18 L50 30 L45 52 L32 58 L19 52 L14 30 Z" fill="url(#lg)"/><g stroke="#22d3ee" stroke-width="1.4" fill="none" opacity=".85"><circle cx="24" cy="36" r="2.4"/><circle cx="40" cy="36" r="2.4"/><path d="M24 36 h-8 M40 36 h8 M24 33 l-4 -5 M40 33 l4 -5"/></g><ellipse cx="32" cy="47" rx="7" ry="5.5" fill="#0b0b14" opacity=".9"/><circle cx="29.5" cy="47" r="1.6" fill="url(#lg)"/><circle cx="34.5" cy="47" r="1.6" fill="url(#lg)"/></svg>猪猪侠玩AI</a>
+<div class="nav-links"><a href="index.html#hot">AI 热点</a><a href="index.html#tutorials">干货教程</a><a href="index.html#cases">变现案例</a><a href="index.html#freebie">免费样章</a></div>
+</div></nav>
+<main class="article">
+<a class="back" href="tutorials.html">← 返回 干货教程归档</a>
+<span class="tag">每日教程</span>
+<h1>教程速遞｜2026-12-09</h1>
+<div class="meta">2026-12-09 · 豬豬俠玩 AI · 每天更新 11 篇</div>
+<div class="item">
+<h2><span class="n">1.</span>跨平台 Agent Skill 寫作指南：一個 SKILL.md 通吃 Claude Code、Codex、Cursor</h2>
+<p>教你由零寫一個符合開放標準嘅 Agent Skill（SKILL.md＋腳本＋參考文件），令 AI 編程助手每次遇到對應任務都自動載入你團隊嘅做法，唔使逐次重複解釋。Anthropic 已喺 2026 年 10 月 22 日將 Agent Skills 標準捐贈畀 Agentic AI Foundation（官方／媒體公開資料口徑）。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>喺專案建資料夾（Claude Code 用 .claude/skills/），入面放 SKILL.md，開頭寫 YAML front matter，name＋description 必須寫明「做乜」同「幾時用」</li><li>內容用實戰例子起手——文中以「由 git 紀錄寫 release notes」為例，列明步驟、分類（新增／改善／修復）同禁區</li><li>視乎需要加 scripts/（可執行腳本）同參考文件，裝好後用真實任務測試，睇吓代理係咪喺正確時機自動觸發</li></ol></div>
+<p class="take"><b>变现角度：</b>將重複性工作（寫 release notes、code review、報表）封裝成 Skill 賣畀團隊或客戶，或開設「幫公司導入 Agent Skill」顧問服務；自己團隊用就慳返每次逐句解釋嘅 token 同時間成本。</p>
+<p class="src">来源：<a href="https://dev.to/dev_rishav/agent-skills-guide-how-to-write-a-skillmd-that-works-across-ai-coding-agents-5ae7" target="_blank" rel="noopener">DEV · 2026-12-09</a></p>
+</div><div class="item">
+<h2><span class="n">2.</span>design-taste-frontend：唔畀 Agent 話個網頁「做完」嘅品味守門員</h2>
+<p>一個 Claude Code 技能，用現成組件庫＋劇本決定版面同配色，再以無頭瀏覽器逐項驗收，唔合格就唔准 Agent 收工，最多自動修三輪。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>檢查工具鏈：需要 Node 22+ 同 Chrome／Edge／Chromium，先裝好</li><li>用 npx skills add https://github.com/Leonxlnx/taste-skill --skill "design-taste-frontend" 安裝，或以 Claude Code 插件方式加入</li><li>叫 Agent 起公司網站：技能會先按行業分類（軟件、遊戲、實體產品等）定方向，再跑 copy lint、版面檢查、多尺寸截圖同效能檢查，見到 GATE: PASS 先算完成</li></ol></div>
+<p class="take"><b>变现角度：</b>接小型企業官網外包時用佢兜底出品質素，減少來回修改；亦可將「AI 建站＋人工驗收」包裝成收費服務，賣畀唔識分好壞設計嘅客戶。</p>
+<p class="src">来源：<a href="https://dev.to/skillselion/design-taste-frontend-taste-skill-in-claude-code-the-skill-that-will-not-let-your-agent-call-a-44im" target="_blank" rel="noopener">DEV · 2026-12-09</a></p>
+</div><div class="item">
+<h2><span class="n">3.</span>令 Claude Code 同 Grok Build 睇到你部 localhost：畀 Agent 自己開公開連結</h2>
+<p>Claude Code 只睇到 localhost，想喺手機開預覽、畀同事睇 demo 或接 Stripe webhook 就要公開 URL；呢篇教用 ProxVN 嘅 MCP 工具，畀 Agent 自己開隧道、自己攞連結。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>裝 ProxVN（Linux／macOS 用官方安裝腳本，Windows 用 PowerShell），再以 claude mcp add proxvn -- proxvn mcp 接入 Claude Code</li><li>叫 Agent 檢查本地端口係咪真係有嘢聽緊（check_local_port），再開隧道（start_tunnel），攞到公開 HTTPS 連結</li><li>用連結做實測：手機開預覽、發畀同事，或將 Stripe webhook 指去本地接收端；唔用 MCP 亦可手動跑 proxvn http 3000 --subdomain myapp</li></ol></div>
+<p class="take"><b>变现角度：</b>接案開發者可以即時向客戶展示本地半成品，縮短驗收週期；做 webhook／支付整合測試唔使再租伺服器，慳返部署成本。</p>
+<p class="src">来源：<a href="https://dev.to/hoangtuvungcao/let-claude-code-and-grok-build-reach-your-localhost-public-urls-for-ai-agents-45cc" target="_blank" rel="noopener">DEV · 2026-12-09</a></p>
+</div><div class="item">
+<h2><span class="n">4.</span>實戰馴服 AI Agent：五個步驟＋一條人類防線，唔好畀佢亂咁改 code</h2>
+<p>作者分享自己跑 AI Agent 嘅完整工作流：開工前寫五行啟動文件、用 git worktree 隔離、設好使費上限、逐條驗收準則要附測試，最後只由人合併 PR。文中 0.95 美元上限實例、25 條準則中 22 條打勾等數字，均為作者本人實測記錄（博主自述口徑）。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>開工前寫 task.md，列明目標、完成標準、可改邊啲檔案、幾時停手、邊個批核——唔清唔楚就停低問人，唔好估</li><li>用 git worktree 開獨立分支跑 Agent，並設使費上限（作者實例：--max-budget-usd 0.95），工具白名單只准讀寫、測試同指定指令</li><li>每條完成標準必須有測試證明先算打勾；Agent 只開 PR、永不合併，合併一定由人手做</li></ol></div>
+<p class="take"><b>变现角度：</b>呢套係「AI 開發顧問」最實用嘅賣點——幫團隊建立 Agent 工作流程，收費做導入；個人用就避免 Agent 失控改壞 code、燒爆 token，慳返救火時間。</p>
+<p class="src">来源：<a href="https://dev.to/butterngo/steering-ai-agents-in-practice-where-it-runs-the-exact-command-and-the-human-gate-3kc8" target="_blank" rel="noopener">DEV · 2026-12-09</a></p>
+</div><div class="item">
+<h2><span class="n">5.</span>用 Claude 由零做到第一個 iPhone App：由揀題目到首 100 個用戶</h2>
+<p>完全唔識寫 code 都可以跟住做嘅完整路線圖：揀已經有人肯畀錢嘅題目、畀 Claude 真實畫面去 build、加 paywall、上架 App Store，再攞首 100 個用戶。起步成本約 119 美元（Claude Pro 每月 20 美元＋Apple Developer Program 每年 99 美元，Expo 與 RevenueCat 有免費計劃），價格於 2026 年 12 月核對（來源原文口徑）。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>揀題目：唔好諗全新主意，揀一個已經有人畀緊錢、但針對唔同群體嘅現成需求</li><li>開工前先寫好計劃、再畀 Claude 真實畫面去 build，逐版修問題；用 Expo 嚟 build，唔使一定要有 Mac</li><li>加 paywall（可用 RevenueCat 免費計劃），準備 App Store 頁面、交畀 Apple 審核，之後集中攞首 100 個用戶做驗證</li></ol></div>
+<p class="take"><b>变现角度：</b>最直接嘅變現路徑就係做付費 App 上架收訂閱／買斷；成本低到一個人可以負擔，適合作為第一個副業產品試水。</p>
+<p class="src">来源：<a href="https://www.marvlous.com/editorial/how-to-make-an-app-with-claude" target="_blank" rel="noopener">Marvlous · 2026-12-09</a></p>
+</div><div class="item">
+<h2><span class="n">6.</span>AI 做到畫面，但做唔到設計：三個 Agent＋一道人工關卡嘅實戰配置</h2>
+<p>作者用 VS Code＋Claude Code＋三個分工 Agent 起流動版網頁原型，坦白講 AI 出 code 得、但設計只會出「平均樣」，要靠寫死嘅設計系統同 Skill 先救得返。全文為作者過去數星期實戰經驗分享（博主自述口徑）。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>先寫低設計系統同規則書（token、無障礙底線、組件位置、幾時要停低問人），存成 Agent 每次都讀嘅純文字檔</li><li>將 Agent 分三個角色（唔同工作、唔同工具權限），每個角色有 guardrail，寧願停低都唔好估</li><li>用 Skill 載入設計品味（作者用咗 Apple 風格、介面打磨、前端設計三類），每次 review 前先載入，先至開始工作</li></ol></div>
+<p class="take"><b>变现角度：</b>呢套「規則書＋角色分工＋人類守門」方法可直接做成接案流程，幫客戶用 AI 快速出原型同時保住質素；個人接 UI／原型單時亦可藉此拉高收費理據。</p>
+<p class="src">来源：<a href="https://medium.com/@miraamaidas_34300/reels-make-ai-look-easy-heres-the-setup-nobody-shows-you-5b3f591b60cc" target="_blank" rel="noopener">Medium · 2026-12-08</a></p>
+</div><div class="item">
+<h2><span class="n">7.</span>用 Claude 起數碼產品嚟賣：搵問題 → 生產品 → 銷售頁 → 內容營銷四步</h2>
+<p>以 Claude 做主力起可下載數碼指南（PDF），再用佢寫銷售頁同 50 條營銷帖，成條「研究—產品—賣貨—推廣」鏈一次講晒。全文為方法論分享，無引用收入數字。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>用 Claude 嘅網上搜尋功能分析公開討論，搵出已經有人想解決、肯畀錢嘅問題，再定產品標題同副標題</li><li>叫 Claude 起草完整指南內容、整理結構、輸出成可下載 PDF；同步叫佢寫銷售頁文案</li><li>喺 Gumroad／Etsy 等平台開店上架，再用 Claude 生成內容日曆同 50 條營銷帖，穩定引流</li></ol></div>
+<p class="take"><b>变现角度：</b>數碼產品零庫存、邊際成本近乎零，賣一份指南就係一份利潤；適合零觀眾起步，先由一個細分痛點開始測試。</p>
+<p class="src">来源：<a href="https://zacky7.medium.com/how-to-build-and-sell-a-digital-product-with-claude-a-step-by-step-guide-6601c54924cf" target="_blank" rel="noopener">Medium · 2026-12-09</a></p>
+</div><div class="item">
+<h2><span class="n">8.</span>ruflo：開源 Agent 框架，部署一班識自己學習嘅多 Agent 團隊</h2>
+<p>12 月 8 日 GitHub 熱門榜上嘅開源 Agent 框架，主打多 Agent 協作、自適應記憶、自我學習、聯邦制同 RAG 整合，原生支援 Claude Code、Codex 等多個工具。GitHub 公開數據：83,665 星（2026-12-09 核對）。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>去倉庫睇 README，理解 swarms（多 Agent 協同）同記憶機制點樣運作</li><li>喺本機部署一個最細嘅 swarm，例如兩個 Agent 分工（一個搵資料、一個寫稿），測試協同流程</li><li>接入你常用嘅工具（Claude Code／Codex），逐步加 RAG 知識庫，令團隊識用你自己嘅資料做事</li></ol></div>
+<p class="take"><b>变现角度：</b>用佢幫中小企搭多 Agent 客服／內容／研究團隊，收部署同維護費；開源免費，慳返買商業 Agent 平台嘅訂閱錢。</p>
+<p class="src">来源：<a href="https://github.com/ruvnet/ruflo" target="_blank" rel="noopener">GitHub · ruvnet/ruflo</a></p>
+</div><div class="item">
+<h2><span class="n">9.</span>OpenCLI：將任何網站變成你嘅命令列，自動化已登入嘅 Chrome 操作</h2>
+<p>12 月 8 日 GitHub 熱門新秀：將任何網站變成 CLI，等 Agent 可以操作你已經登入咗嘅 Chrome，唔使再逐個網站寫爬蟲或等官方 API。內置 170+ 個網站支援。GitHub 公開數據：32,999 星（2026-12-09 核對）。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>去倉庫睇支援嘅網站同指令，裝好 OpenCLI 並連接 Chrome</li><li>揀一個重複性高嘅操作（例如每日去某後台抄數、定時發帖），寫成一條 CLI 指令測試</li><li>將指令接入你嘅 Agent 或自動化流程（n8n、Claude Code），排程每日自動跑</li></ol></div>
+<p class="take"><b>变现角度：</b>幫客戶自動化「無 API 嘅網站」操作（後台抄數、批量上架、定時檢查），呢類需求好多、供給少，係一門實在嘅自動化接案生意；自己用就慳返大量人手操作時間。</p>
+<p class="src">来源：<a href="https://github.com/jackwener/OpenCLI" target="_blank" rel="noopener">GitHub · jackwener/OpenCLI</a></p>
+</div><div class="item">
+<h2><span class="n">10.</span>Hailey：14 天用 AI 由零做 3D 遊戲《微縮奇遇》，上線即有企業談商業授權</h2>
+<p>Hailey 12 月 9 日分享：唔識建模、冇遊戲開發經驗、唔用 Unity 或 Unreal，花 14 天由粗糙 3D 場景做到充滿生命力嘅微縮世界，跑通 AI 製作 3D 遊戲嘅完整流程，初步驗證市場需求；剛上線就有企業搵佢談商業授權。佢話以前用 AI 做作品多數係賺流量、接品牌商單，而家發現作品本身可以成為反覆授權、持續產生收入嘅數字資產（博主自述口徑）。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>先定一個細主題（佢揀微縮世界），用 AI 生成 3D 場景同素材，唔使先學建模</li><li>按文章分享嘅實戰流程逐關打通：場景生成 → 玩法串聯 → 踩坑修復，記低每個坑嘅解法</li><li>作品上線後主動對外展示，授權合作可以由企業主動搵上門開始，唔使等流量變現</li></ol></div>
+<p class="take"><b>变现角度：</b>AI 作品唔止可以賺流量同商單，本身可以做授權資產反覆收錢；做遊戲、做 3D 內容嘅人可以照呢條路試：先出完整可玩作品，再談授權。</p>
+<p class="src">来源：<a href="https://x.com/i/article/2130559169963196416" target="_blank" rel="noopener">X · @HaileyAILabs（2026-12-09）</a></p>
+</div><div class="item">
+<h2><span class="n">11.</span>想風：4 套起手詞，5 分鐘喺網頁搓出能玩嘅小遊戲，仲開源埋遊戲工坊</h2>
+<p>想風 12 月 9 日分享：新手做遊戲成日第一步就走錯，一上嚟就裝軟件、建文件、翻英文報錯；其實 5 分鐘喺網頁就能玩上。佢畀咗 4 套起手詞，喺網頁聊天框黐一段話就跑出能玩嘅成品，仲免費開源埋「遊戲工坊」，可以換皮＋真機模擬試玩，一鍵打包上微信小遊戲／TapTap。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>複製其中一套起手詞，喺網頁聊天框黐上，5 分鐘跑出第一款能玩嘅小遊戲（例如《夜市烤魚大作戰》）</li><li>用開源「遊戲工坊」換皮＋真機模擬試玩，唔啱就即刻改，唔使重新部署</li><li>試啱後一鍵打包上微信小遊戲或 TapTap，先食平台流量再諗變現</li></ol></div>
+<p class="take"><b>变现角度：</b>做遊戲嘅門檻已經被 AI 打穿，一個人可以批量試小遊戲題材，邊款有流量就加深做邊款，再靠小遊戲廣告／內購變現。</p>
+<p class="src">来源：<a href="https://x.com/i/article/2129545764342743040" target="_blank" rel="noopener">X · @xaiwind（2026-12-09）</a></p>
+</div>
+<div class="cta-box">
+<h3>免费领：5 个锁脸模板样章</h3>
+<p>先试后买。入群免费领，样章 PDF 已上传到群文件。</p>
+<a class="btn" href="https://t.me/+suiV8i6Zt0liMDVl" target="_blank" rel="noopener">入群免费领取</a>
+</div>
+</main>
+<footer><div class="wrap">© 2026 zhuai.online · 猪猪侠玩AI · 联系 <a href="https://t.me/gpt168168" target="_blank" rel="noopener">@gpt168168</a></div></footer>
+</body>
+</html>

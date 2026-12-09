@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>教程速遞｜2026-12-03：13 篇 AI 乾貨教程 · 猪猪侠玩AI</title>
+<meta name="description" content="2026-12-03 AI 乾貨教程：n8n＋Claude Code 24/7 短視頻流水線、Fetchproof 競品拆解、手把手寫 Agent Skill、n8n 發票提取、forma 3D 引擎等——共 13 篇，附上手步驟和變現角度。">
+<style>
+:root{--bg:#fff;--bg2:#f7f7f9;--line:#e9e9ef;--txt:#16161d;--mut:#6b7280;--brand:#6d28d9;--brand-dark:#5b21b6;--brand-soft:#f4effe}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--txt);line-height:1.8;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;text-decoration:none;color:var(--txt)}
+.brand svg{width:30px;height:30px}
+.nav-links{display:flex;gap:28px;font-size:14.5px}
+.nav-links a{color:var(--mut);text-decoration:none;font-weight:500}
+.nav-links a:hover{color:var(--brand)}
+.article{max-width:760px;margin:0 auto;padding:52px 24px 80px}
+.back{display:inline-block;margin-bottom:28px;color:var(--mut);text-decoration:none;font-size:14px}
+.back:hover{color:var(--brand)}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:4px 13px;border-radius:999px;margin-bottom:18px;background:#f4effe;color:#6d28d9}
+.article h1{font-size:clamp(26px,4.5vw,36px);font-weight:800;line-height:1.4;margin-bottom:14px;letter-spacing:.5px}
+.meta{color:var(--mut);font-size:13.5px;margin-bottom:36px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+.item{border:1px solid var(--line);border-radius:14px;padding:26px;margin:0 0 20px;background:#fff}
+.item h2{font-size:18px;font-weight:800;margin:0 0 12px;line-height:1.5}
+.item h2 .n{color:var(--brand);margin-right:8px}
+.item p{margin:0 0 12px;color:#33343f;font-size:15.5px}
+.item .take{margin:14px 0 0;font-size:14.5px;background:var(--bg2);border-radius:10px;padding:12px 16px}
+.item .take b{color:var(--brand)}
+.item .src{font-size:13px;color:var(--mut);margin:10px 0 0}
+.item .src a{color:var(--brand);text-decoration:none}
+.item .steps{background:var(--brand-soft);border-radius:10px;padding:14px 18px;margin:12px 0 0;font-size:14.5px}
+.item .steps b{color:var(--brand)}
+.item .steps ol{margin:8px 0 0 20px}
+.item .steps li{margin-bottom:6px}
+.cta-box{margin-top:56px;background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:40px 32px;text-align:center}
+.cta-box h3{font-size:21px;margin-bottom:10px}
+.cta-box p{color:var(--mut);font-size:14.5px;margin-bottom:24px}
+.btn{display:inline-block;padding:13px 32px;border-radius:10px;font-size:15px;font-weight:600;text-decoration:none;background:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(109,40,217,.28)}
+.btn:hover{background:var(--brand-dark)}
+footer{padding:40px 0;text-align:center;color:var(--mut);font-size:13px;border-top:1px solid var(--line)}
+footer a{color:var(--brand);text-decoration:none}
+@media(max-width:768px){.nav-links{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="brand" href="index.html"><svg viewBox="0 0 64 64"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><path d="M20 8 L30 20 L20 32 L10 20 Z" fill="url(#lg)"/><path d="M44 8 L54 20 L44 32 L34 20 Z" fill="url(#lg)"/><path d="M32 18 L50 30 L45 52 L32 58 L19 52 L14 30 Z" fill="url(#lg)"/><g stroke="#22d3ee" stroke-width="1.4" fill="none" opacity=".85"><circle cx="24" cy="36" r="2.4"/><circle cx="40" cy="36" r="2.4"/><path d="M24 36 h-8 M40 36 h8 M24 33 l-4 -5 M40 33 l4 -5"/></g><ellipse cx="32" cy="47" rx="7" ry="5.5" fill="#0b0b14" opacity=".9"/><circle cx="29.5" cy="47" r="1.6" fill="url(#lg)"/><circle cx="34.5" cy="47" r="1.6" fill="url(#lg)"/></svg>猪猪侠玩AI</a>
+<div class="nav-links"><a href="index.html#hot">AI 热点</a><a href="index.html#tutorials">干货教程</a><a href="index.html#cases">变现案例</a><a href="index.html#freebie">免费样章</a></div>
+</div></nav>
+<main class="article">
+<a class="back" href="tutorials.html">← 返回 干货教程归档</a>
+<span class="tag">每日教程</span>
+<h1>教程速遞｜2026-12-03</h1>
+<div class="meta">2026-12-03 · 猪猪侠玩AI · 每天更新 13 篇</div>
+<div class="item">
+<h2><span class="n">1.</span>24/7 全自動 AI 短視頻內容流水線：n8n＋Claude Code 開源方案</h2>
+<p>用 n8n 編排、開源 short-video-maker 渲染豎屏短視頻、Claude Code 夜間自動修流水線，解決「重複發布、狀態丟失、模板過期」這四個讓自動化內容 pipeline 悄悄死掉的真問題（作者原話：生成只佔 20% 難度）。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>Docker 起 Postgres＋n8n（隊列模式），再起 short-video-maker 渲染服務（Kokoro TTS → whisper 字幕對齊 → Pexels 素材 → Remotion 合成）</li><li>用 claude mcp add 把渲染器接進 Claude Code，先 curl 發一個單場景請求做冒煙測試，確認出片沒問題再接 n8n</li><li>n8n 裡做去重（內容哈希唯一索引存 Postgres）和發布限速，Claude Code 每晚 headless 跑失敗日誌、提修復 PR（只提 PR 不自動部署）</li></ol></div>
+<p class="take"><b>變現角度：</b>做「文檔轉短視頻」「播客轉切片」服務賣給缺內容的商家和開發者團隊；或自己跑 faceless 賬號矩陣賺廣告／帶貨。注意原文提醒：YouTube Data API 默認每天 10,000 quota、一次上傳約 1,600 quota（約每天 6 條），TikTok 未審核應用只能發私密帖，別指望量產刷屏。</p>
+<p class="src">來源：<a href="http://dev.to/vlad61758eng/how-to-build-a-247-autonomous-ai-content-traffic-pipeline-open-source-stack-2026-1e77" target="_blank" rel="noopener">DEV · 2026-11-30</a></p>
+</div>
+<div class="item">
+<h2><span class="n">2.</span>把 YouTube 字幕、Meta 廣告庫、TikTok 數據拉進 Claude Code／Cursor／n8n</h2>
+<p>一個 API（Fetchproof）加幾行配置，就能讓 AI 編程助手直接讀 YouTube 視頻逐字稿、查競品在 Meta 投的廣告、看 TikTok／IG 賬號數據，不用自己搭瀏覽器和代理。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>到 fetchproof.com 註冊拿 key（新賬號送 100 免費 credits，多數調用 1 credit 一次）</li><li>Claude Code 裡 claude mcp add fetchproof 配好 key，或在 n8n 裡用 HTTP Request 節點調 api.fetchproof.com/v1/youtube/video/transcript</li><li>先拿一個爆款視頻的逐字稿讓 AI 拆解結構，再查同行在 Meta 廣告庫的投放素材，照著改自己的選題和腳本</li></ol></div>
+<p class="take"><b>變現角度：</b>接「競品拆解」小單：給短視頻團隊／投放團隊出選題報告和廣告素材分析；或把這套 MCP 接進自己的內容 pipeline，省掉人工扒競品的時間。免費額度用完後是 27 美元買 25,000 credits、無訂閱。</p>
+<p class="src">來源：<a href="https://dev.to/slurpsyrup/pull-youtube-transcripts-meta-ads-and-tiktok-stats-into-claude-code-cursor-and-n8n-eg2" target="_blank" rel="noopener">DEV · 2026-12-02</a></p>
+</div>
+<div class="item">
+<h2><span class="n">3.</span>手把手寫一個 Agent Skill：從 SKILL.md 到發布</h2>
+<p>按 Anthropic 官方規範，從零寫一個能用的 Agent Skill：文件夾結構、觸發描述怎麼寫、確定性步驟為什麼要抽成腳本、怎麼測試和發布，全程用「git 歷史生成 release notes」這個真實 Skill 做例子。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>先不用 Skill 跑一遍目標任務，記下 AI 哪裡會出錯——Skill 是從真實失敗裡長出來的，不是憑空想的</li><li>建 writing-release-notes/ 文件夾，寫 scripts/collect_commits.py（只用 Python 標準庫＋本地 git，不聯網、不碰密鑰），再寫帶 name／description 前言的 SKILL.md</li><li>放進 .claude/skills/（或 ~/.claude/skills/ 全局生效），用一個故意寫得很爛的需求測一遍，能產出可用結果才算合格，然後推 GitHub 發布</li></ol></div>
+<p class="take"><b>變現角度：</b>會寫 Skill 就是 2026 年底最吃香的 AI 落地技能之一：可以接「給團隊定制 Claude Code 工作流」的諮詢單，也可以把做好的 Skill 包掛 Gumroad／Whop 上賣（同類作者已有付費 Skill 包在賣）。</p>
+<p class="src">來源：<a href="https://dev.to/agxmart/how-to-write-an-agent-skill-build-and-test-a-skillmd-5g1b" target="_blank" rel="noopener">DEV · 約 2026-12-01</a></p>
+</div>
+<div class="item">
+<h2><span class="n">4.</span>Claude Code Skill 文件裡真正該寫什麼：三個讓人翻車的錯誤</h2>
+<p>作者做了多套 motion-graphics Skill 後總結的血淚經驗：Skill 不是一大段提示詞，而是一個文件夾；description 觸發詞寫錯、所有內容塞一個文件、不寫 QA 檢查，是最常見的三個死法。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>先寫 description，用「人會怎麼說這個任務」的話寫觸發條件（它決定 Skill 會不會被加載，Claude Code 裡 description 超過 1,536 字符會被截斷）</li><li>一個 Skill 只做一件事：SKILL.md 只留步驟流水線（每步產出一個能打開檢查的文件），細節拆到 references/、確定性操作拆到 scripts/</li><li>最後必須加 QA 腳本（比如斷言時長、分辨率、幀數、音頻軌道存在），沒通過檢查不許 AI 說「做完了」</li></ol></div>
+<p class="take"><b>變現角度：</b>同上：定制 Skill 是可收費的服務；作者自己就在賣 motion 方向的 Skill 包（24 個火柴人動畫 Skill 等），說明這條路已經有人跑通付費。照著這篇的規範做，交付質量比野路子高一個檔次。</p>
+<p class="src">來源：<a href="https://dev.to/stashcamp/what-actually-goes-in-a-claude-code-skill-file-and-the-three-mistakes-that-break-it-43m7" target="_blank" rel="noopener">DEV · 2026-12-03</a></p>
+</div>
+<div class="item">
+<h2><span class="n">5.</span>用 Lovable／v0／Claude Code 做預約網站：AI 畫界面、API 管預訂</h2>
+<p>教你用 AI 應用生成器（Lovable、v0、Base44）或 Claude Code／Cursor 做美甲店、瑜伽館、球場這類預約網站：AI 只負責畫界面，預訂、排期、收款全交給 Opencals 的 API，10 分鐘能搭出可測試的站點。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>在 Opencals 建好服務、價格和員工排班（免費開發店可全程測試模式）</li><li>把官方給的 API 參考和預約流程 playbook 交給 Lovable／v0 或 Claude Code 的 Agent Skill，讓 AI 按流程生成頁面，不要讓 AI 自己寫排期邏輯</li><li>接 Stripe 收款、跑一遍「選服務→選時間→佔位 10 分鐘→付款→收確認郵件」全流程，沒問題再切生產</li></ol></div>
+<p class="take"><b>變現角度：</b>這是最直接的本地商家生意：給美甲店、健身房、診所、球場做預約網站，一個站收幾百到幾千美元搭建費＋月維護費；同一套模板換個行業就能複用。注意原文的 Opencals 部分是產品推廣，但「AI 做界面、API 做預訂」這個分工思路本身通用。</p>
+<p class="src">來源：<a href="https://dev.to/stangineer/build-a-booking-site-with-ai-2026-lovable-v0-claude-code-pi1" target="_blank" rel="noopener">DEV · 約 2026-12-01</a></p>
+</div>
+<div class="item">
+<h2><span class="n">6.</span>自由職業者用 n8n 部署靠譜 AI Agent 的完整流程</h2>
+<p>給自由職業者看的 n8n 交付手冊：Agent 上線前怎麼寫一頁需求簡報、怎麼做決策節點校驗、怎麼設計重試和錯誤路徑、最後怎麼向客戶交接，目標是交給客戶後不出半夜報警的 Agent。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>動手前先寫一頁簡報：觸發條件、Agent 能做的決定、會碰哪些系統、成功指標是什麼</li><li>搭核心流程：觸發節點 → 取數節點（訂單、客戶歷史、庫存）→ AI 決策節點（返回結構化 JSON）→ IF／Code 節點校驗字段和取值範圍，失敗走錯誤分支記日誌並發提醒</li><li>上線前用 10 條真實或擬真數據全程跑一遍，再模擬 API 掛掉、字段為空等異常，確認錯誤路徑能兜底；交接時給客戶講清楚觸發器、密鑰位置和怎麼暫停，並約好 30 天後複查一次</li></ol></div>
+<p class="take"><b>變現角度：</b>這是 n8n 自由職業者的標準接單流程：按項目收搭建費（原文同類服務約 500–3,000 美元／項目）＋月度維護費；流程越規範，客戶越敢把核心業務交給你，復購和轉介紹都來自「不出事」。</p>
+<p class="src">來源：<a href="https://www.freelancingnetwork.org/step-by-step-process-freelancers-use-to-deploy-reliable-ai-agents-with-n8n-in-2026/" target="_blank" rel="noopener">Freelancing Network · 2026-12-02</a></p>
+</div>
+<div class="item">
+<h2><span class="n">7.</span>n8n＋Claude 混合提取發票：每月約 2,000 美元價值的自動化</h2>
+<p>一個真實跑通的 n8n 流程：發票 PDF 裡規則明確的行項目用代碼提取，難搞的負數項／模糊項才交給 Claude 按嚴格 JSON Schema 處理，再校驗合計、模糊匹配項目名、寫入 Google Sheets——代碼優先、AI 只補位。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>按原文給的 prompt 思路搭流程：PDF 解析 → 代碼提標準正數行 → Claude 處理負數／歧義行（強制 JSON 輸出）→ 校驗合計對不上就標出人工複核</li><li>項目名用模糊匹配對接到內部 API／已有記錄，寫進 Google Sheets</li><li>先手動跑一批真實發票核對準確率，確認無誤再掛定時任務</li></ol></div>
+<p class="take"><b>變現角度：</b>這是典型的「賣給中小企業的財務自動化」：按原文口徑約 2,000 美元／月價值（為客戶省下的人工對賬時間；來源站標註為軼事證據，未獨立複核）；同款思路能複製到報銷單、合同、訂單等一切半結構化單據上，按客戶收搭建費＋月費。</p>
+<p class="src">來源：<a href="https://www.whatagentscando.com/use-cases/hybrid-n8n-invoice-extraction-about-2k-a-month-in-value/" target="_blank" rel="noopener">What Agents Can Do · 2026-12-01</a></p>
+</div>
+<div class="item">
+<h2><span class="n">8.</span>2027 年零代碼做 1 萬美元 AI 生意：先定模式，再碰工具</h2>
+<p>核心觀點很扎心：AI 是最容易的部分，難的是找到第一個付費客戶。文章把 AI 生意歸成四種模式（服務、數字產品、微型 SaaS、內容教育），並給出驗證先於開發的三步法和真實成本表。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>四種模式先選一種再碰工具：想最快拿到第一筆錢選 AI 服務（給一類商家做自動化），想規模化選數字產品或微型 SaaS</li><li>驗證：列 10 個有這問題的人，先聊他們現在怎麼解決、這個問題每週值多少錢，再以「付少量定金的小試點」賣出解決方案——沒人付定金就別開發</li><li>成本先算清再開工（均引自各工具官網價目）：n8n 雲端 Starter 24 美元／月（自託管免費）、Claude Sonnet API 2 美元／百萬輸入 tokens、Stripe 收 2.9%＋0.3 美元／筆</li></ol></div>
+<p class="take"><b>變現角度：</b>這篇本身就是「賣 AI 生意方法論」的範本：作者文末掛了自己的 Claude Express 數字產品；讀者照做可以少走「開發一個月發現沒人要」的彎路，r/Entrepreneur 上被熱議的反面教材是 18 個月燒掉 47,000 美元的 AI 創業（該數字為轉述的帖子標題口徑）。</p>
+<p class="src">來源：<a href="https://medium.com/the-money-guide/make-10k-ai-business-with-no-code-in-2027-201e65a740b4" target="_blank" rel="noopener">Medium · 2026-12-03</a></p>
+</div>
+<div class="item">
+<h2><span class="n">9.</span>AI 變現收入計劃：五階段路徑，從選方向到自動化工作流</h2>
+<p>五階段路線圖：選方向 → 打磨 offer → 獲客 → 建自動化工作流 → 管好個人財務，每階段配了 4 週落地計劃（第 1 週定一句話 offer，第 2 週讀對口資料並起草，第 3 週做獲客、第 4 週挑一個重複任務試自動化）。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>第 1 週：從海量副業點子裡篩出符合自己技能、興趣和真實可用時間的 1 個方向，寫成一句話 offer（幫誰、用 AI 實現什麼結果、多少錢）</li><li>第 2–3 週：按 offer 去接觸少量潛在客戶，先談再賣；第 4 週挑一個最重複的任務做第一次自動化</li><li>每月複盤一次財務：收入、時間、哪些活值得繼續自動化，滾動調整</li></ol></div>
+<p class="take"><b>變現角度：</b>適合完全沒頭緒的新手當作戰圖：按週推進、每步都有交付物；文章本身也推銷作者 87 美元的 10 本書合集（該價格為文中標註），只取免費的五階段框架就夠用，不必買書。</p>
+<p class="src">來源：<a href="https://medium.com/@barronvandenberg/how-to-build-an-ai-powered-income-plan-a-5-stage-path-from-side-hustle-idea-to-automated-workflows-2bae7ce4f2c1" target="_blank" rel="noopener">Medium · 2026-12-03</a></p>
+</div>
+<div class="item">
+<h2><span class="n">10.</span>YouTube 自動化全攻略：無臉頻道從搭建到變現</h2>
+<p>一步步講怎麼做無臉 YouTube 頻道：AI 寫稿、AI 配音、n8n 編排、自動上傳，並把平台規則和成本一次講清——用 AI 本身不違規，違規的是批量生產高度雷同內容。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>定一個垂直選題方向（不要貪多），搭最小棧：ElevenLabs Starter 配音（6 美元／月）＋免費自託管 n8n＋InVideo AI（20 美元／席／月）或 VidNext（49 美元／月）組裝視頻</li><li>流程：AI 寫稿 → AI 配音 → 素材組裝 → 人工審核後上傳（可參考開源的 youtube-automation-agent，MIT 協議，上傳前需人工確認）</li><li>衝 YPP 門檻：現行標準 1,000 訂閱＋4,000 小時有效長視頻觀看或 1,000 萬 Shorts 播放；注意 2027-02-01 起新申請者門檻提高到 8,000 小時或 2,000 萬 Shorts 播放，越早啟動越好</li></ol></div>
+<p class="take"><b>變現角度：</b>YPP 廣告分成是主收入；起步成本約 6–22 美元／月（文中口徑），適合當作長期副業慢慢養。提醒：別買量、別刷播放，YouTube 的虛假互動政策會直接封號。</p>
+<p class="src">來源：<a href="https://iamtuber.com/ai-tools/youtube-automation/" target="_blank" rel="noopener">I Am Tuber · 約 2026-12-02</a></p>
+</div>
+<div class="item">
+<h2><span class="n">11.</span>今日 GitHub 榜首：forma——1.2 MB 的純 Rust 無頭 Blender，給 AI Agent 用的 3D 引擎</h2>
+<p>2026-12-02 才建倉、12-03 單日漲 4,312 星的開源新星：用純 Rust 重寫無頭 Blender，1.7 MB 二進制＋MCP 服務器，讓 AI Agent 用一門聲明式小語言（Forma-Pipe）直接建 3D 模型、出 GLB／STL／工程藍圖，號稱比 Blender 快 77–89 倍、token 省 3.49 倍。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>零安裝試玩：npx -y forma-3d eval 跑官方示例（法蘭盤建模），一條命令出 .glb 模型＋四視圖渲染 PNG＋矢量藍圖 SVG</li><li>接進 Claude Code／Cursor：按 README 把 forma-3d-mcp 加進 MCP 配置（4 個工具），讓 Agent 直接用自然語言建模型、改模型</li><li>導出 .stl（3D 打印）或 .glb（網頁／遊戲），或用 forma draw 出帶尺寸標註的工程圖</li></ol></div>
+<p class="take"><b>變現角度：</b>3D 資產服務的新工具：接產品渲染圖、3D 打印模型定制、獨立站商品 3D 展示等單子；成本幾乎為零（GPL-3.0 開源、零 GPU 渲染），賣的是「把客戶一句話變成可打印／可上架的 3D 文件」的手藝。性能數字為倉庫 README 自測口徑（12 個模型、9 個實驗室對照）。</p>
+<p class="src">來源：<a href="https://github.com/wrong-nebula/forma" target="_blank" rel="noopener">GitHub · 2026-12-02 建倉，trending AI 榜第 1</a></p>
+</div>
+<div class="item">
+<h2><span class="n">12.</span>2027 年用 AI 賺錢的 7 個副業（視頻版）</h2>
+<p>AI 諮詢師 Alicia Lyttle 的視頻教程：7 個副業方向（AI 內容翻包服務、AI 視頻製作、AI 落地頁服務、AI 輔助數字產品、AI 助手搭建、AI 實操工作坊、AI 工作流審計），每個都講了賣什麼、幫誰、第一步做什麼。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>從 7 個裡挑一個自己已有半個技能的方向（比如會寫內容就選翻包服務，會做網站就選落地頁）</li><li>按視頻裡的方法，先給 3 個潛在客戶免費做一次小樣，拿到反饋和案例再定價</li><li>把交付過程沉澱成模板／SOP，下一個客戶直接複用，逐步從按次收費轉月費</li></ol></div>
+<p class="take"><b>變現角度：</b>7 個方向裡「AI 工作流審計」最適合零成本起步：不用開發，只幫商家找出哪些重複工作能用 AI 省掉，按審計報告收費；「AI 落地頁服務」則適合已有建站經驗的人快速接單。</p>
+<p class="src">來源：<a href="https://www.youtube.com/watch?v=F0uz7c_XcLE" target="_blank" rel="noopener">YouTube · 約 2026-12-02</a></p>
+</div>
+<div class="item">
+<h2><span class="n">13.</span>r/SideProject 熱議：18 歲德國小哥用 Claude 接本地商家網站和自動化單子</h2>
+<p>Vynixal 對 r/SideProject 一則熱門帖的分析：一位 18 歲德國 builder 用 Claude＋n8n 給本地商家做網站、AI 自動化、語音客服和預約系統，還做無臉 TikTok 內容引流；評論區共識是「分發和選 niche 比調提示詞重要 10 倍」。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>鎖定一個本地 niche（比如牙科診所、汽修店、美容院），只做這一類商家的網站＋預約＋自動回覆</li><li>用 Claude Code 搭站、n8n 接自動化（預約、語音客服、客戶跟進），Vercel 部署，每個客戶一套模板快速複製</li><li>在 Reddit／本地社群 build in public：發過程、發數據、回評論，讓客戶主動找上門，而不是 cold call</li></ol></div>
+<p class="take"><b>變現角度：</b>本地商家服務是最穩的 AI 變現路徑之一：一次性建站費＋月度維護費（自動化出問題你要能修）；評論區也在爭論一次性收費 vs 月費哪個更好——新手建議月費打底，保證持續收入。案例為博主自述口徑。</p>
+<p class="src">來源：<a href="https://vynixal.com/analysis/SideProject/2026-12-01/claude-ai-builders-income-community" target="_blank" rel="noopener">Vynixal · r/SideProject 分析 · 2026-12-01</a></p>
+</div><div class="cta-box">
+<h3>免费领：5 个锁脸模板样章</h3>
+<p>先试后买。入群免费领，样章 PDF 已上传到群文件。</p>
+<a class="btn" href="https://t.me/+suiV8i6Zt0liMDVl" target="_blank" rel="noopener">入群免费领取</a>
+</div>
+</main>
+<footer><div class="wrap">© 2026 zhuai.online · 猪猪侠玩AI · 联系 <a href="https://t.me/gpt168168" target="_blank" rel="noopener">@gpt168168</a></div></footer>
+</body>
+</html>

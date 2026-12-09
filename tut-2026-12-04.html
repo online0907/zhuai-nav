@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>教程速遞｜2026-12-04：9 篇 AI 乾貨教程 · 猪猪侠玩AI</title>
+<meta name="description" content="2026-12-04 AI 乾貨教程：MiniMax-M4、Qwen4-35B-A3B 本地跑、單卡 4090 跑 748B 模型、magnitude 推理引擎、Claude Code 免費接 n8n、xaiwind 萬粉復盤等——共 9 篇，附上手步驟和變現角度。">
+<style>
+:root{--bg:#fff;--bg2:#f7f7f9;--line:#e9e9ef;--txt:#16161d;--mut:#6b7280;--brand:#6d28d9;--brand-dark:#5b21b6;--brand-soft:#f4effe}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--txt);line-height:1.8;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;text-decoration:none;color:var(--txt)}
+.brand svg{width:30px;height:30px}
+.nav-links{display:flex;gap:28px;font-size:14.5px}
+.nav-links a{color:var(--mut);text-decoration:none;font-weight:500}
+.nav-links a:hover{color:var(--brand)}
+.article{max-width:760px;margin:0 auto;padding:52px 24px 80px}
+.back{display:inline-block;margin-bottom:28px;color:var(--mut);text-decoration:none;font-size:14px}
+.back:hover{color:var(--brand)}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:4px 13px;border-radius:999px;margin-bottom:18px;background:#f4effe;color:#6d28d9}
+.article h1{font-size:clamp(26px,4.5vw,36px);font-weight:800;line-height:1.4;margin-bottom:14px;letter-spacing:.5px}
+.meta{color:var(--mut);font-size:13.5px;margin-bottom:36px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+.item{border:1px solid var(--line);border-radius:14px;padding:26px;margin:0 0 20px;background:#fff}
+.item h2{font-size:18px;font-weight:800;margin:0 0 12px;line-height:1.5}
+.item h2 .n{color:var(--brand);margin-right:8px}
+.item p{margin:0 0 12px;color:#33343f;font-size:15.5px}
+.item .take{margin:14px 0 0;font-size:14.5px;background:var(--bg2);border-radius:10px;padding:12px 16px}
+.item .take b{color:var(--brand)}
+.item .src{font-size:13px;color:var(--mut);margin:10px 0 0}
+.item .src a{color:var(--brand);text-decoration:none}
+.item .steps{background:var(--brand-soft);border-radius:10px;padding:14px 18px;margin:12px 0 0;font-size:14.5px}
+.item .steps b{color:var(--brand)}
+.item .steps ol{margin:8px 0 0 20px}
+.item .steps li{margin-bottom:6px}
+.cta-box{margin-top:56px;background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:40px 32px;text-align:center}
+.cta-box h3{font-size:21px;margin-bottom:10px}
+.cta-box p{color:var(--mut);font-size:14.5px;margin-bottom:24px}
+.btn{display:inline-block;padding:13px 32px;border-radius:10px;font-size:15px;font-weight:600;text-decoration:none;background:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(109,40,217,.28)}
+.btn:hover{background:var(--brand-dark)}
+footer{padding:40px 0;text-align:center;color:var(--mut);font-size:13px;border-top:1px solid var(--line)}
+footer a{color:var(--brand);text-decoration:none}
+@media(max-width:768px){.nav-links{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="brand" href="index.html"><svg viewBox="0 0 64 64"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><path d="M20 8 L30 20 L20 32 L10 20 Z" fill="url(#lg)"/><path d="M44 8 L54 20 L44 32 L34 20 Z" fill="url(#lg)"/><path d="M32 18 L50 30 L45 52 L32 58 L19 52 L14 30 Z" fill="url(#lg)"/><g stroke="#22d3ee" stroke-width="1.4" fill="none" opacity=".85"><circle cx="24" cy="36" r="2.4"/><circle cx="40" cy="36" r="2.4"/><path d="M24 36 h-8 M40 36 h8 M24 33 l-4 -5 M40 33 l4 -5"/></g><ellipse cx="32" cy="47" rx="7" ry="5.5" fill="#0b0b14" opacity=".9"/><circle cx="29.5" cy="47" r="1.6" fill="url(#lg)"/><circle cx="34.5" cy="47" r="1.6" fill="url(#lg)"/></svg>猪猪侠玩AI</a>
+<div class="nav-links"><a href="index.html#hot">AI 热点</a><a href="index.html#tutorials">干货教程</a><a href="index.html#cases">变现案例</a><a href="index.html#freebie">免费样章</a></div>
+</div></nav>
+<main class="article">
+<a class="back" href="tutorials.html">← 返回 干货教程归档</a>
+<span class="tag">每日教程</span>
+<h1>教程速遞｜2026-12-04</h1>
+<div class="meta">2026-12-04 · 猪猪侠玩AI · 每天更新 9 篇</div>
+<div class="item">
+<h2><span class="n">1.</span>MiniMax-M4 搶先看：2.74T 參數、1M 上下文，權重即將開源</h2>
+<p>MiniMax-M4 是開源權重、原生多模態的 MoE 模型，面向長程 coding 與智能體任務，上下文 1M；倉庫 README 稱權重即將發布，華為昇騰單卡可達每秒 1,589 tokens。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>Star 倉庫、開 Watch 等權重發布通知，先讀 README 了解部署要求</li><li>權重一出先用 vLLM／llama.cpp 在小任務上跑通，別一上來就接生產任務</li><li>對照官方給的長程 coding 基準，在自己的代碼庫上做一次實測再決定是否切換主力模型</li></ol></div>
+<p class="take"><b>變現角度：</b>長程 coding agent 是接單熱門方向：先人一步摸熟 M4，就能接「幫團隊把長任務交給開源模型跑」的遷移與部署單；開源權重也意味著不用按量付 API 費，適合做低價包月服務。</p>
+<p class="src">來源：<a href="https://github.com/MiniMax-AI/MiniMax-M4" target="_blank" rel="noopener">GitHub · MiniMax-M4</a></p>
+</div>
+<div class="item">
+<h2><span class="n">2.</span>Qwen4-35B-A3B：35B 總量只激活 3B，1M 上下文，Apache 2.0 隨便商用</h2>
+<p>阿里發布 Qwen4-35B-A3B：MoE 架構，總參數 350 億、每 token 只激活約 30 億，上下文 1M，Apache 2.0 協議。llama.cpp 已支持，24GB 顯卡或 Mac M5 就能跑，有用戶實測 M5 MacBook Pro 約 84 tokens／秒。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>到 Hugging Face 下載 Qwen4-35B-A3B 權重（或等 llama.cpp 的量化版）</li><li>用 llama.cpp 起一個 OpenAI 兼容的本地 API 服務</li><li>先跑自己的日常任務（寫作、寫代碼、長文總結）對照雲端模型的效果，達標再切換</li></ol></div>
+<p class="take"><b>變現角度：</b>小參數激活＋長上下文＝本地部署成本大降：可以給小商家搭「不上雲的本地 AI 助手」，按部署＋維護收費；自己用則是每月省下一筆 API 費。</p>
+<p class="src">來源：<a href="https://ai0.news/posts/2026-12-04-daily-digest/" target="_blank" rel="noopener">AI0 News · 2026-12-04 AI 日報</a></p>
+</div>
+<div class="item">
+<h2><span class="n">3.</span>單張 RTX 4090 跑 748B 參數模型：DeepSeek-V4.1-Flash 實測 75–79 tokens／秒</h2>
+<p>Axel Labs 實測：未經修改的 FP8＋MXFP4 版 DeepSeek-V4.1-Flash，在一張 RTX 4090 上跑起來了——訣竅是把幾乎全部權重 offload 到 468GB 主機內存，長輸出仍有每秒 75–79 tokens。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>準備一台大內存主機（實測用 468GB 內存，內存是瓶頸不是顯存）</li><li>用支持 FP8＋MXFP4 的推理框架載入 V4.1-Flash 權重</li><li>先測長輸出速度與質量，確認可用再接實際任務，別指望它跑批處理</li></ol></div>
+<p class="take"><b>變現角度：</b>「家用顯卡跑旗艦模型」本身就是流量選題：實測視頻／文章容易出圈；也能接「幫工作室搭本地推理機」的單子，賣點是數據不出內網。</p>
+<p class="src">來源：<a href="https://ai0.news/posts/2026-12-04-daily-digest/" target="_blank" rel="noopener">AI0 News · 2026-12-04 AI 日報</a></p>
+</div>
+<div class="item">
+<h2><span class="n">4.</span>magnitude：開源推理引擎，把模型分片到 GPU＋內存＋SSD，普通電腦跑大模型</h2>
+<p>magnitude 是開源推理引擎，能把模型分散到 GPU、內存與 SSD 上跑，號稱讓日常 Mac 與 PC 也能跑大模型。12 月 GitHub 月榜漲星第一（＋9.6k 星），是本月最受關注的新基建項目。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>到 GitHub 下載 magnitude，按 README 安裝</li><li>選一個想跑的模型，讓引擎自動做分片</li><li>先跑小模型驗證流程，再逐步上大模型，記錄速度與內存佔用</li></ol></div>
+<p class="take"><b>變現角度：</b>幫客戶把「雲端 API 費」換成「一次性本地部署」是實在的生意：按項目收部署費，後續收維護費；自己跑大模型做內容、做客服也能省下長期 API 開支。</p>
+<p class="src">來源：<a href="https://github.com/magnitudedev/magnitude" target="_blank" rel="noopener">GitHub · 12 月漲星第 1</a></p>
+</div>
+<div class="item">
+<h2><span class="n">5.</span>Claude Code 免費接 n8n：15 分鐘打通 1,000＋ 節點，不用報課</h2>
+<p>通過 MCP 把 Claude Code 接進 n8n，Claude 就能讀懂 1,000 多個 n8n 節點的參數與配置方式，直接用自然語言幫你建工作流。作者實測：Claude 約 90 秒找齊資料，15 分鐘內完成配置。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>n8n 後台 Settings → n8n API 建一個 API key，立刻複製保存</li><li>終端跑 claude mcp add n8n-mcp --scope user -- npx n8n-mcp，填入 N8N_API_URL 與 N8N_API_KEY</li><li>再裝 n8n-skills 插件（/plugin install czlonkowski/n8n-skills），讓 Claude 按最佳實踐建流程</li></ol></div>
+<p class="take"><b>變現角度：</b>這是 n8n 接單者的效率槓桿：以前 2–4 小時搭的工作流，現在 10 分鐘出初版——接單報價不變等於時薪翻倍；也可以把這套接法寫成教程賣給同行。</p>
+<p class="src">來源：<a href="https://adaptoit.com/claude-code-n8n-mcp-workflow-automation-free-guide/" target="_blank" rel="noopener">AdapToIT · 免費完整指南</a></p>
+</div>
+<div class="item">
+<h2><span class="n">6.</span>用 n8n-MCP 把自然語言變成可部署的工作流：Claude Code 當編排器</h2>
+<p>n8n-MCP 是一個 MCP 服務器，把你的 n8n 工作流暴露成 Claude Code 可調用的工具：你說一句話，Claude 調對應工作流、傳參數、拿結果回來。不用再手動點 n8n 界面。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>Docker 起一個 n8n（docker run -d -p 5678:5678 docker.n8nio/n8n），建一個帶 Webhook 觸發器的工作流</li><li>安裝 n8n-mcp-server，寫好 .env（N8N_API_URL、N8N_API_KEY）</li><li>在 Claude Code 配置 mcp.json 接入，說一句「用 web-search 工作流查今天的 AI 熱點」驗證全鏈路</li></ol></div>
+<p class="take"><b>變現角度：</b>適合賣給「已有 n8n 但不會寫代碼」的團隊：幫他們把現有工作流包裝成「一句話就能用的 AI 助手」，按工作流數量收費；或自己用來把重複運營動作全部語音化。</p>
+<p class="src">來源：<a href="https://aiworkflowlab.dev/article/n8n-mcp-server-claude-code-tutorial-2026" target="_blank" rel="noopener">AI Workflow Lab · 2026</a></p>
+</div>
+<div class="item">
+<h2><span class="n">7.</span>@xaiwind 萬粉復盤：一個月寫 20 篇萬字長文的工作流，秘訣全開源了</h2>
+<p>@xaiwind 12 月 4 日發帖復盤萬粉歷程：公開了自己「一個月寫 20 篇萬字長文」的工作流，結尾兩章還寫了心裡話。帖子稱「人人有功練」，流程細節在附帶的長文／鏈接裡。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>點開原帖附帶的復盤長文，先看「選題→寫作→發布」的完整鏈路</li><li>照著拆出自己的版本：固定寫作時段、模板化開頭結尾、批量備選題</li><li>先堅持日更長文兩週，看數據再調節奏，別一上來就追求萬字</li></ol></div>
+<p class="take"><b>變現角度：</b>長文是 X 上漲粉最穩的路徑之一：粉絲起來後可接諮詢、賣課、推產品；這篇復盤本身就是免費的「漲粉 SOP」，照著做比買課划算。</p>
+<p class="src">來源：<a href="https://x.com/xaiwind/status/2128833046946385920" target="_blank" rel="noopener">X · @xaiwind · 2026-12-04</a></p>
+</div>
+<div class="item">
+<h2><span class="n">8.</span>Codex CLI 現在能硬攔截危險命令：預執行檢查從「建議」變「關卡」</h2>
+<p>OpenAI 的 Codex CLI 新增能力：預執行檢查失敗時可以直接拒絕運行命令或 MCP 工具，把安全規則從「請模型遵守」變成「強制執行的關卡」。本週 GitHub 熱議項目之一。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>更新到最新版 Codex CLI</li><li>在配置裡寫好預執行檢查規則（比如禁止刪庫、禁止對外發密鑰）</li><li>先在測試項目裡故意觸發一次攔截，確認關卡生效再用到真實項目</li></ol></div>
+<p class="take"><b>變現角度：</b>給客戶搭 coding agent 時，「不會誤刪生產數據」是最值錢的賣點：把這套攔截配置寫進交付清單，能讓客戶更敢把核心倉庫交給你。</p>
+<p class="src">來源：<a href="https://gitwal.com/" target="_blank" rel="noopener">Gitwal · 2026-12-04 GitHub 熱議</a></p>
+</div>
+<div class="item">
+<h2><span class="n">9.</span>12 月 GitHub 熱榜風向：AI agent、安全技能、推理基建三條線最熱</h2>
+<p>GitHub 12 月榜單：本月追蹤的 100 個倉庫合計漲星 173.4k。漲幅前列是 magnitude（開源推理引擎）、Orca（多 agent 艦隊）、nvdriver（Rust 重寫 NVIDIA 驅動）、ARTEX（自托管滲透測試）、Claude-BugHunter（85 個安全技能）——主線是 agent、agent 安全、讓模型跑在便宜硬件上。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>每週刷一次 gittrend.io/monthly 看漲星榜，別只看總星數、看增速</li><li>挑一個和自己方向最貼的倉庫，半天內跑通官方示例</li><li>寫一篇中文實測發出來：新項目窗口期短，先發先吃流量</li></ol></div>
+<p class="take"><b>變現角度：</b>熱榜是最便宜的選題雷達：跟著漲星速度找需求，比自己空想賽道靠譜；實測文章本身也能帶來諮詢與合作機會。</p>
+<p class="src">來源：<a href="https://gittrend.io/monthly/2026-12" target="_blank" rel="noopener">GitTrend · 2026 年 12 月榜</a></p>
+</div><div class="cta-box">
+<h3>免费领：5 个锁脸模板样章</h3>
+<p>先试后买。入群免费领，样章 PDF 已上传到群文件。</p>
+<a class="btn" href="https://t.me/+suiV8i6Zt0liMDVl" target="_blank" rel="noopener">入群免费领取</a>
+</div>
+</main>
+<footer><div class="wrap">© 2026 zhuai.online · 猪猪侠玩AI · 联系 <a href="https://t.me/gpt168168" target="_blank" rel="noopener">@gpt168168</a></div></footer>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>教程速遞｜2026-12-07：9 篇 AI 乾貨教程 · 猪猪侠玩AI</title>
+<meta name="description" content="2026-12-07 AI 乾貨教程：Reddit 52 版推廣規則審計、Grok Bot 搭建、mcpfs 掛載 MCP、Claude Code 進 PR、Qwen4 廉價後台模型、n8n 發票管道、AI 接線員接單手冊、GitHub 趨勢＋14 天 vibe 出 3D 遊戲——共 9 篇。">
+<style>
+:root{--bg:#fff;--bg2:#f7f7f9;--line:#e9e9ef;--txt:#16161d;--mut:#6b7280;--brand:#6d28d9;--brand-dark:#5b21b6;--brand-soft:#f4effe}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--txt);line-height:1.8;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;text-decoration:none;color:var(--txt)}
+.brand svg{width:30px;height:30px}
+.nav-links{display:flex;gap:28px;font-size:14.5px}
+.nav-links a{color:var(--mut);text-decoration:none;font-weight:500}
+.nav-links a:hover{color:var(--brand)}
+.article{max-width:760px;margin:0 auto;padding:52px 24px 80px}
+.back{display:inline-block;margin-bottom:28px;color:var(--mut);text-decoration:none;font-size:14px}
+.back:hover{color:var(--brand)}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:4px 13px;border-radius:999px;margin-bottom:18px;background:#f4effe;color:#6d28d9}
+.article h1{font-size:clamp(26px,4.5vw,36px);font-weight:800;line-height:1.4;margin-bottom:14px;letter-spacing:.5px}
+.meta{color:var(--mut);font-size:13.5px;margin-bottom:36px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+.item{border:1px solid var(--line);border-radius:14px;padding:26px;margin:0 0 20px;background:#fff}
+.item h2{font-size:18px;font-weight:800;margin:0 0 12px;line-height:1.5}
+.item h2 .n{color:var(--brand);margin-right:8px}
+.item p{margin:0 0 12px;color:#33343f;font-size:15.5px}
+.item .take{margin:14px 0 0;font-size:14.5px;background:var(--bg2);border-radius:10px;padding:12px 16px}
+.item .take b{color:var(--brand)}
+.item .src{font-size:13px;color:var(--mut);margin:10px 0 0}
+.item .src a{color:var(--brand);text-decoration:none}
+.item .steps{background:var(--brand-soft);border-radius:10px;padding:14px 18px;margin:12px 0 0;font-size:14.5px}
+.item .steps b{color:var(--brand)}
+.item .steps ol{margin:8px 0 0 20px}
+.item .steps li{margin-bottom:6px}
+.cta-box{margin-top:56px;background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:40px 32px;text-align:center}
+.cta-box h3{font-size:21px;margin-bottom:10px}
+.cta-box p{color:var(--mut);font-size:14.5px;margin-bottom:24px}
+.btn{display:inline-block;padding:13px 32px;border-radius:10px;font-size:15px;font-weight:600;text-decoration:none;background:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(109,40,217,.28)}
+.btn:hover{background:var(--brand-dark)}
+footer{padding:40px 0;text-align:center;color:var(--mut);font-size:13px;border-top:1px solid var(--line)}
+footer a{color:var(--brand);text-decoration:none}
+@media(max-width:768px){.nav-links{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="brand" href="index.html"><svg viewBox="0 0 64 64"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><path d="M20 8 L30 20 L20 32 L10 20 Z" fill="url(#lg)"/><path d="M44 8 L54 20 L44 32 L34 20 Z" fill="url(#lg)"/><path d="M32 18 L50 30 L45 52 L32 58 L19 52 L14 30 Z" fill="url(#lg)"/><g stroke="#22d3ee" stroke-width="1.4" fill="none" opacity=".85"><circle cx="24" cy="36" r="2.4"/><circle cx="40" cy="36" r="2.4"/><path d="M24 36 h-8 M40 36 h8 M24 33 l-4 -5 M40 33 l4 -5"/></g><ellipse cx="32" cy="47" rx="7" ry="5.5" fill="#0b0b14" opacity=".9"/><circle cx="29.5" cy="47" r="1.6" fill="url(#lg)"/><circle cx="34.5" cy="47" r="1.6" fill="url(#lg)"/></svg>猪猪侠玩AI</a>
+<div class="nav-links"><a href="index.html#hot">AI 热点</a><a href="index.html#tutorials">干货教程</a><a href="index.html#cases">变现案例</a><a href="index.html#freebie">免费样章</a></div>
+</div></nav>
+<main class="article">
+<a class="back" href="tutorials.html">← 返回 干货教程归档</a>
+<span class="tag">每日教程</span>
+<h1>教程速遞｜2026-12-07</h1>
+<div class="meta">2026-12-07 · 猪猪侠玩AI · 每天更新 9 篇</div>
+<div class="item">
+<h2><span class="n">1.</span>Hailey：14 天 vibe 出 AI 3D 冒險遊戲《微縮奇遇》</h2>
+<p>不會建模、也沒有遊戲開發經驗，獨立創作者 Hailey 花 14 天用 AI 從 0 到 1 vibe 出一款 AI 3D 冒險遊戲《微縮奇遇》（Miniature Adventure）並上線。她的目標很明確：先做出一款能玩的遊戲，再慢慢打磨。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>先定一個最小可玩目標：一個關卡、能走能互動，別一開始就追求畫面完美</li><li>用 AI 生成 3D 場景與角色素材，邊做邊測，每天推進一小步</li><li>上線後公開開發過程攢反饋，再按玩家意見迭代</li></ol></div>
+<p class="take"><b>变现角度：</b>獨立遊戲上架本身能變現，開發過程的公開記錄也是流量：可接遊戲開發教學或委託單。</p>
+<p class="src">来源：<a href="https://x.com/HaileyAILabs/status/2129829355039907967" target="_blank" rel="noopener">X · @HaileyAILabs（2026-12-07）</a></p>
+</div><div class="item">
+<h2><span class="n">2.</span>Reddit 推廣不被封號：52 個創業類 subreddit 規則全審計</h2>
+<p>作者實測審計了 52 個創業／技術類 subreddit 的自我推廣規則，整理成速查表，照著發就不會 30 秒被自動刪帖。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>先查表確認目標版塊的規則類型（r/SideProject 可每天直接發演示連結；多數技術版只允許開源／教程貼）</li><li>按規則改寫帖子：先講解決了什麼問題＋放可運行的演示，再提產品，標題不寫營銷味</li><li>發完去評論區回答問題、收集反饋，別發完就走（很多版塊看賬號互動歷史）</li></ol></div>
+<p class="take"><b>变现角度：</b>Reddit 是免費冷啟動流量池，合規發帖＝零成本獲客；同一套規則表可復用到每次新產品發佈，省掉被封號重養號的時間成本。</p>
+<p class="src">来源：<a href="https://dev.to/kreative_aitechnology_f4/how-to-share-your-side-project-on-reddit-without-getting-instant-banned-52-subreddit-rule-audit-44kl" target="_blank" rel="noopener">DEV · 2026-12-06</a></p>
+</div><div class="item">
+<h2><span class="n">3.</span>Grok Bot 完整搭建指南：從一個無聊雜活開始養一個 AI 隊友</h2>
+<p>作者 2026 年 12 月 5 日實測的 Grok Bot 全流程：一個主 bot 加一隊單任務 bot，記憶、日程、發帖和防重複發佈的關卡都在裡面跑。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>給 bot 寫一段崗位描述（做什麼、絕不做什麼、什麼語氣、什麼時候醒）</li><li>先只接一個無聊雜活，在對話裡跑通一次，再把它存成 skill（可復用指令集）</li><li>把 skill 掛到 routine（定時任務）上；凡是會發送、發佈、購買、刪除的操作，先加 Ask first 人工確認規則</li></ol></div>
+<p class="take"><b>变现角度：</b>把重複性運營工作（定時發帖、資料整理、客服初篩）交給 bot 跑，省出時間接更多客戶；同一套 bot 配置可打包成搭建服務賣給小商家。</p>
+<p class="src">来源：<a href="https://dev.to/heygalatea/how-to-set-up-grok-bot-full-setup-and-usage-guide-2026-55dp" target="_blank" rel="noopener">DEV · 2026-12-05</a></p>
+</div><div class="item">
+<h2><span class="n">4.</span>OpenAI mcpfs 教程：把 MCP 服務器掛載成 Linux 文件，工具變 Bash 命令</h2>
+<p>OpenAI 12 月 1 日發佈的 mcpfs，能把 MCP 服務器裡的資源和 skill 映射成唯讀文件、工具映射成可執行腳本，作者在 Ubuntu 24.04 上實測走通全流程。注意：項目 README 明確標注是開發者演示、未達到生產就緒。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>git clone https://github.com/openai/mcpfs.git 後 cargo build --workspace --locked --release（作者實測 2 核服務器編譯約 3 分 48 秒）</li><li>先跑自帶的演示 MCP 服務器和 examples/fuse-single/run.sh，驗證掛載、讀文件、調工具、卸載整條鏈路</li><li>再掛真實的公開 MCP 服務器（如 OpenAI 的文檔服務器），用 cat 讀資源、直接執行工具腳本</li></ol></div>
+<p class="take"><b>变现角度：</b>給 AI Agent 接外部系統時少寫一層膠水代碼；會這套手藝可以接「幫客戶把內部系統接進 Agent」的集成單。注意：作者明確說這是實驗性工具，別直接上生產。</p>
+<p class="src">来源：<a href="https://dev.to/jamilxt/openai-mcpfs-tutorial-mount-mcp-servers-as-files-on-linux-59od" target="_blank" rel="noopener">DEV · 2026-12-06</a></p>
+</div><div class="item">
+<h2><span class="n">5.</span>把 Claude Code 接進 Pull Request：GitHub Actions 安全配置全指南</h2>
+<p>在 issue／PR 評論裡 @claude 就能讓 Claude Code 檢出代碼、幹活並回帖，本篇按 2026 年 12 月 6 日讀的官方文檔，講兩種模式和合併前必須做的權限取捨。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>最快路徑：gh auth login 後在倉庫裡運行 claude，輸入 /install-github-app，按提示裝 GitHub App 並選要開的工作流</li><li>手動路徑：裝 App、把憑證存為倉庫 secret、把工作流文件存為 .github/workflows/claude.yml</li><li>先想清楚觸發權限再合併：無 prompt 輸入是互動模式（等 @claude 觸發），有 prompt 是自動模式（定時／事件自動跑，結果只進日誌不評論）</li></ol></div>
+<p class="take"><b>变现角度：</b>個人開發者等於白得一個 PR 審查員＋修 bug 助手，省外包審查成本；接外包／做開源維護時，自動 review 能顯著縮短交付週期。</p>
+<p class="src">来源：<a href="https://dev.to/attilaalbert/put-an-ai-coding-assistant-in-your-pull-requests-claude-code-github-actions-set-up-safely-3n0p" target="_blank" rel="noopener">DEV · 2026-12-06</a></p>
+</div><div class="item">
+<h2><span class="n">6.</span>Qwen4-35B-A3B 當 OpenCode 的廉價後台模型：每輪成本實測與坑</h2>
+<p>阿里 12 月 4 日開源 Qwen4-35B-A3B 權重後，作者實測把它當 OpenCode 的後台模型（寫標題、唯讀偵察子代理），算出每輪成本約為主模型的 1/16，並列出代價。成本數字為作者實測估算，非官方基準。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>準備 OpenCode 1.x 和一個兼容 OpenAI 接口的 API 賬號（作者用 Oathbreaker，至少預存 5 美元），密鑰用 read -rs 讀入環境變量，別寫進 shell 歷史</li><li>把 provider、主模型和 Qwen4 小模型合併進 ~/.config/opencode/opencode.json（別覆蓋已有文件）</li><li>加一個唯讀的偵察子代理（@scout），先把標題生成、代碼偵察這類低風險任務切過去，跑 opencode run 驗證</li></ol></div>
+<p class="take"><b>变现角度：</b>直接省 API 錢——作者舉例：2 萬輸入 token（80% 緩存）＋500 輸出 token，Qwen4 約 0.0012 美元，主模型約 0.019 美元；對高頻跑 Agent 的人，每月能省下一大筆 token 賬單。注意代價：Qwen4 規劃上下文只有 65,536 token，複雜任務別交給它。</p>
+<p class="src">来源：<a href="https://dev.to/jirwincline/qwen4-35b-a3b-abliterated-as-opencodes-background-model-setup-cost-per-turn-and-the-catch-1aid" target="_blank" rel="noopener">DEV · 2026-12-05</a></p>
+</div><div class="item">
+<h2><span class="n">7.</span>用 n8n 搭建可靠的 AI 工作流：一個發票提取管道的完整成本賬</h2>
+<p>不止講 n8n 怎麼連節點，重點講容錯和成本：Webhook 收 PDF → GPT-4o 提取 → 寫 PostgreSQL，每張發票總成本約 0.046 美元（價格口徑為 2026 年 12 月現價）。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>起 n8n（雲端或自托管）＋建一張 invoices 表，接好 OpenAI 和 Postgres 憑證</li><li>按順序搭節點：Webhook（收 PDF 連結）→ OpenAI 提取 → 寫庫，每步加容錯分支（失敗重試、日誌）</li><li>跑 10 次測試，算清單次成本，再定價：成本約 0.046 美元／張，按 0.25–0.50 美元／張收費仍有 70% 以上毛利</li></ol></div>
+<p class="take"><b>变现角度：</b>把這個管道包裝成「發票自動錄入」服務賣給中小企業（記賬、報銷場景），n8n 雲端 20 美元／月含 5 萬次執行，邊際成本極低；同款套路可復用到合同、簡歷、報關單等一切結構化提取場景。</p>
+<p class="src">来源：<a href="https://howtomakemoneywith.ai/blog/n8n-review-reliable-ai-workflows" target="_blank" rel="noopener">HowToMakeMoneyWith.ai · 2026-12-05</a></p>
+</div><div class="item">
+<h2><span class="n">8.</span>賣給本地服務商一個 AI：2 分鐘內接聽、篩選並約好每一個進線客戶</h2>
+<p>一份可直接照抄的接單手冊：用 Grok Bot ＋ n8n ＋ Claude 給本地服務商家做「AI 接線員」，標準價 750 美元／客戶／月，目標前期 2 個客戶＝1500 美元／月（頁面明確標注為估算、非承諾收入）。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>第 1–2 天開好賬號：Grok Bot、n8n、Carrd 落地頁、Stripe 收款連結、Apollo（找商家郵箱）、Instantly（冷郵件）</li><li>第 2–5 天搭出第一個可用版本：進線 → AI 打分 → 好線索自動回覆約時間 → 記入 Airtable，全程只用手冊點名的工具</li><li>第 2 週上線：針對客戶常搜的問題發 2–3 篇 SEO 頁面引流，同時把日常運維做成 Grok Bot 的定時任務</li></ol></div>
+<p class="take"><b>变现角度：</b>本地商家（家政、裝修、診所等）最痛的就是漏接電話，這是一個能直接按「每月少丟多少單」算賬的服務，750 美元／月定價有據可依；工具月成本約 77–128 美元，毛利空間大。</p>
+<p class="src">来源：<a href="https://agentpicklist.com/use-cases/answer-qualify-and-book-every-inbound-lead-in-under-two-minutes/" target="_blank" rel="noopener">Agent Picklist · 2026-12-06</a></p>
+</div><div class="item">
+<h2><span class="n">9.</span>2026 年 12 月 6 日 GitHub AI 趨勢：當天最值得試的 3 個新倉庫</h2>
+<p>12 月 6 日 AI 類倉庫漲星日報：ibelick/skills 單日 ＋1679 星居首，forma（給 AI Agent 用的純 Rust 版無頭 Blender）和 OpenAI 的 mcpfs 緊隨其後。星數口徑為該站統計。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>想學 Agent 技能體系：看 ibelick/skills（單日漲星最快，Agent 相關技能合集）</li><li>做 3D／設計類 Agent：試 wrong-nebula/forma——1.2 MB 純 Rust 重寫的無頭 Blender，自帶 CLI 和 MCP 服務器</li><li>想把 MCP 接進命令行：試 openai/mcpfs（見本頁第 4 篇的配套教程）</li></ol></div>
+<p class="take"><b>变现角度：</b>趨勢榜＝選題雷達：漲星最快的方向就是接下來客戶會問的方向，提前學會能搶先接相關集成單；forma 這類 3D Agent 工具鏈目前會的人少，報價空間大。</p>
+<p class="src">来源：<a href="https://upcurrent.dev/daily/2026-12-06.html" target="_blank" rel="noopener">Upcurrent · 2026-12-06</a></p>
+</div>
+<div class="cta-box">
+<h3>免费领：5 个锁脸模板样章</h3>
+<p>先试后买。入群免费领，样章 PDF 已上传到群文件。</p>
+<a class="btn" href="https://t.me/+suiV8i6Zt0liMDVl" target="_blank" rel="noopener">入群免费领取</a>
+</div>
+</main>
+<footer><div class="wrap">© 2026 zhuai.online · 猪猪侠玩AI · 联系 <a href="https://t.me/gpt168168" target="_blank" rel="noopener">@gpt168168</a></div></footer>
+</body>
+</html>

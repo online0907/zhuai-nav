@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>教程速遞｜2026-12-05：8 篇 AI 乾貨教程 · 猪猪侠玩AI</title>
+<meta name="description" content="2026-12-05 AI 乾貨教程：GPT-SoVITS 1 分鐘聲音克隆、Sunkeke 口播視頻工作流、SEO 免費平替清單、《微縮奇遇》12 天做 3D 遊戲、Fable 5.2 純代碼史詩、FLUX 3 圖生視頻、Qwen4 FP8 本地部署、n8n 子工作流——共 8 篇，附上手步驟和變現角度。">
+<style>
+:root{--bg:#fff;--bg2:#f7f7f9;--line:#e9e9ef;--txt:#16161d;--mut:#6b7280;--brand:#6d28d9;--brand-dark:#5b21b6;--brand-soft:#f4effe}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--txt);line-height:1.8;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;text-decoration:none;color:var(--txt)}
+.brand svg{width:30px;height:30px}
+.nav-links{display:flex;gap:28px;font-size:14.5px}
+.nav-links a{color:var(--mut);text-decoration:none;font-weight:500}
+.nav-links a:hover{color:var(--brand)}
+.article{max-width:760px;margin:0 auto;padding:52px 24px 80px}
+.back{display:inline-block;margin-bottom:28px;color:var(--mut);text-decoration:none;font-size:14px}
+.back:hover{color:var(--brand)}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:4px 13px;border-radius:999px;margin-bottom:18px;background:#f4effe;color:#6d28d9}
+.article h1{font-size:clamp(26px,4.5vw,36px);font-weight:800;line-height:1.4;margin-bottom:14px;letter-spacing:.5px}
+.meta{color:var(--mut);font-size:13.5px;margin-bottom:36px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+.item{border:1px solid var(--line);border-radius:14px;padding:26px;margin:0 0 20px;background:#fff}
+.item h2{font-size:18px;font-weight:800;margin:0 0 12px;line-height:1.5}
+.item h2 .n{color:var(--brand);margin-right:8px}
+.item p{margin:0 0 12px;color:#33343f;font-size:15.5px}
+.item .take{margin:14px 0 0;font-size:14.5px;background:var(--bg2);border-radius:10px;padding:12px 16px}
+.item .take b{color:var(--brand)}
+.item .src{font-size:13px;color:var(--mut);margin:10px 0 0}
+.item .src a{color:var(--brand);text-decoration:none}
+.item .steps{background:var(--brand-soft);border-radius:10px;padding:14px 18px;margin:12px 0 0;font-size:14.5px}
+.item .steps b{color:var(--brand)}
+.item .steps ol{margin:8px 0 0 20px}
+.item .steps li{margin-bottom:6px}
+.cta-box{margin-top:56px;background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:40px 32px;text-align:center}
+.cta-box h3{font-size:21px;margin-bottom:10px}
+.cta-box p{color:var(--mut);font-size:14.5px;margin-bottom:24px}
+.btn{display:inline-block;padding:13px 32px;border-radius:10px;font-size:15px;font-weight:600;text-decoration:none;background:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(109,40,217,.28)}
+.btn:hover{background:var(--brand-dark)}
+footer{padding:40px 0;text-align:center;color:var(--mut);font-size:13px;border-top:1px solid var(--line)}
+footer a{color:var(--brand);text-decoration:none}
+@media(max-width:768px){.nav-links{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="brand" href="index.html"><svg viewBox="0 0 64 64"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><path d="M20 8 L30 20 L20 32 L10 20 Z" fill="url(#lg)"/><path d="M44 8 L54 20 L44 32 L34 20 Z" fill="url(#lg)"/><path d="M32 18 L50 30 L45 52 L32 58 L19 52 L14 30 Z" fill="url(#lg)"/><g stroke="#22d3ee" stroke-width="1.4" fill="none" opacity=".85"><circle cx="24" cy="36" r="2.4"/><circle cx="40" cy="36" r="2.4"/><path d="M24 36 h-8 M40 36 h8 M24 33 l-4 -5 M40 33 l4 -5"/></g><ellipse cx="32" cy="47" rx="7" ry="5.5" fill="#0b0b14" opacity=".9"/><circle cx="29.5" cy="47" r="1.6" fill="url(#lg)"/><circle cx="34.5" cy="47" r="1.6" fill="url(#lg)"/></svg>猪猪侠玩AI</a>
+<div class="nav-links"><a href="index.html#hot">AI 热点</a><a href="index.html#tutorials">干货教程</a><a href="index.html#cases">变现案例</a><a href="index.html#freebie">免费样章</a></div>
+</div></nav>
+<main class="article">
+<a class="back" href="tutorials.html">← 返回 干货教程归档</a>
+<span class="tag">每日教程</span>
+<h1>教程速遞｜2026-12-05</h1>
+<div class="meta">2026-12-05 · 猪猪侠玩AI · 每天更新 8 篇</div>
+<div class="item">
+<h2><span class="n">1.</span>GPT-SoVITS：1 分鐘錄音就能克隆聲音，本地跑、12 月漲星第一</h2>
+<p>開源語音克隆項目 GPT-SoVITS：1 分鐘語音數據就能訓出不錯的 TTS 模型；12 月 GitHub 月榜漲星第一（單月＋64.3k 星）。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>到 GitHub 下載 GPT-SoVITS，按 README 裝好環境</li><li>錄 1 分鐘清晰、乾淨、無背景音的目標聲音</li><li>先用短句測推理效果，確認音色像了再批量生成長文本</li></ol></div>
+<p class="take"><b>變現角度：</b>配音是短視頻、播客、有聲書的剛需：幫客戶做「專屬聲音」配音，按條收費；或自己做多語種口播號，一個人就是一支配音團隊。</p>
+<p class="src">來源：<a href="https://github.com/bilibili/GPT-SoVITS" target="_blank" rel="noopener">GitHub · bilibili/GPT-SoVITS</a></p>
+</div>
+<div class="item">
+<h2><span class="n">2.</span>Sunkeke 口播視頻工作流：ChatGPT 寫腳本，Codex 剪片，2 萬瀏覽</h2>
+<p>@Sunkeke_AI 12 月 5 日分享：一條口播視頻 2 萬瀏覽、近 300 收藏；流程是 ChatGPT 做腳本和流程圖，開頭動畫與零散錄屏交給 Codex，用自然語言描述要求完成剪輯。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>ChatGPT 寫口播腳本＋分鏡流程圖，先定結構再開口</li><li>手機錄口播＋錄屏素材，素材按段落分開存</li><li>把剪輯要求用自然語言交給 Codex：開頭動畫、轉場、字幕一次生成，逐段驗收</li></ol></div>
+<p class="take"><b>變現角度：</b>口播是漲粉最穩的內容形式之一：這套流程把剪輯成本壓到接近零，每天一條也能堅持；做起來後可接剪輯代做或賣工作流模板。</p>
+<p class="src">來源：<a href="https://x.com/Sunkeke_AI/status/2129089183868408072" target="_blank" rel="noopener">X · @Sunkeke_AI · 2026-12-05</a></p>
+</div>
+<div class="item">
+<h2><span class="n">3.</span>SEO 工具續費前先看：7 組免費平替清單，300 多人收藏</h2>
+<p>@xaiwind 12 月 5 日轉發一份 300 多人收藏的免費替代清單：Ahrefs、Semrush → UpperSearch；Screaming Frog → RustySEO；AccuRanker（查排名）→ SerpBear；Sitebulb → LibreCrawl；Link Whisper（內鏈）→ Internal Link Juicer；AnswerThePublic（找問題詞）→ Answer Socrates。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>先列出自己真正用的 SEO 功能（查排名／爬站／找詞），別為用不上的功能付費</li><li>按清單逐個試免費版，確認數據夠用再換</li><li>續費前先停掉付費版跑兩週，沒缺口再取消訂閱</li></ol></div>
+<p class="take"><b>變現角度：</b>SEO 工具訂閱一年輕鬆幾千塊：平替清單本身就是省錢；也可以把「幫小站做免費 SEO 體檢」做成獲客服務。</p>
+<p class="src">來源：<a href="https://x.com/xaiwind/status/2129093662160109719" target="_blank" rel="noopener">X · @xaiwind · 2026-12-05</a></p>
+</div>
+<div class="item">
+<h2><span class="n">4.</span>12 天用 AI 做一款 3D 解謎遊戲《微縮奇遇》：GPT-6.2＋Tripo＋Three.js</h2>
+<p>@HaileyAILabs 12 月 5 日發布《微縮奇遇》28 秒實機畫面：每一幀都是遊戲內實時 3D 渲染，不是 AI 生成視頻；全程沒用 Unity、Unreal，GPT-6.2 配合 Tripo 生成 3D 模型、基於 Three.js 開發，12 天耗乾兩週 GPT 額度。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>先定一個小世界觀（童年夢境里的微縮世界），用 GPT 拆劇情與玩法</li><li>Tripo 生成 3D 模型，Three.js 搭渲染與交互，先跑通一個場景</li><li>錄 28 秒實機畫面發出來驗證反響，再決定繼續投入多少</li></ol></div>
+<p class="take"><b>變現角度：</b>遊戲是最好的 AI 作品名片：實機畫面一發就有傳播；做小遊戲接廣告、賣皮膚或接定製開發，都是現成的變現路。</p>
+<p class="src">來源：<a href="https://x.com/HaileyAILabs/status/2128837175504404480" target="_blank" rel="noopener">X · @HaileyAILabs · 2026-12-05</a></p>
+</div>
+<div class="item">
+<h2><span class="n">5.</span>Fable 5.2 純代碼拍人類史詩《Against the Cold》：從起源到宇宙終結</h2>
+<p>@xaiwind 12 月 5 日分享：Ethan Mollick 讓 Fable 5.2 做一部從人類起源拍到宇宙終結的深時史詩，以熵為主題，工程壯舉取材學術論文，並要求「只用代碼，不要圖像生成模型」；成片《Against the Cold》全程由代碼渲染。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>給模型一個約束明確的創意 brief：主題＋素材來源＋禁用項，越具體越好</li><li>讓模型先出分鏡與關鍵畫面的代碼，逐段驗收再往下做</li><li>把成片拆成短片發多平台，測哪段最吸量，再決定下一條拍什麼</li></ol></div>
+<p class="take"><b>變現角度：</b>「純代碼生成長片」是 2026 年底最值得試的內容形態：成本只有 token，一條爆款就能漲粉；也能接品牌宣傳片的定製單。</p>
+<p class="src">來源：<a href="https://x.com/xaiwind/status/2129115041354125497" target="_blank" rel="noopener">X · @xaiwind · 2026-12-05</a></p>
+</div>
+<div class="item">
+<h2><span class="n">6.</span>FLUX 3 圖生視頻：首尾幀之間，20 秒短片一次生成</h2>
+<p>Black Forest Labs 的 FLUX 3 是圖像、視頻、音頻聯合訓練的多模態模型；圖生視頻支持首尾幀模式：上傳開頭與結尾兩張圖，模型補出中間的運動，最長 20 秒，支持多語種對白與同步音效。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>準備開頭幀與結尾幀（產品圖、人像、概念圖皆可），構圖先定好</li><li>寫一句動作描述：主體動作＋鏡頭運動＋聲音方向，別堆多個衝突動作</li><li>先用草稿模式低成本預覽，確認構圖與動作再出正式版</li></ol></div>
+<p class="take"><b>變現角度：</b>產品展示、廣告短片最吃這一套：靜態產品圖變動態廣告，按條收費；自己做短視頻號也能批量出片。</p>
+<p class="src">來源：<a href="https://www.nereo.io/flux-3" target="_blank" rel="noopener">Nereo · FLUX 3 指南</a></p>
+</div>
+<div class="item">
+<h2><span class="n">7.</span>Qwen4-35B-A3B-FP8 本地部署：35B 總量只激活 3B，24GB 顯卡就能跑</h2>
+<p>通義 Qwen4-35B-A3B-FP8 權重已上 Hugging Face：MoE 架構，總參數 350 億、每 token 只激活約 30 億，上下文 1M，Apache 2.0 協議，兼容 Transformers、vLLM、SGLang、TokenSpeed。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>到 Hugging Face 下載 Qwen4-35B-A3B-FP8 權重（或等 llama.cpp 的量化版）</li><li>用 vLLM 起一個 OpenAI 兼容的本地 API 服務</li><li>先跑自己的日常任務（寫作、寫代碼、長文總結）對照雲端模型的效果，達標再切換</li></ol></div>
+<p class="take"><b>變現角度：</b>小參數激活＋長上下文＝本地部署成本大降：可以給小商家搭「不上雲的本地 AI 助手」，按部署＋維護收費；自己用則是每月省下一筆 API 費。</p>
+<p class="src">來源：<a href="https://www.starhot.space/daily" target="_blank" rel="noopener">StarHOT · 2026-12-05</a></p>
+</div>
+<div class="item">
+<h2><span class="n">8.</span>n8n 子工作流 skill：把重複邏輯抽成「函數」，別再重複造輪子</h2>
+<p>n8n-subworkflows 是一個 Claude Code skill，教你把共享或多步邏輯抽成帶類型輸入輸出的子工作流：先搜索已有子工作流再動手、輸入輸出即合約、無狀態優先。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>用 n8n_list_workflows 掃一遍現有庫，確認沒有現成子工作流再動手</li><li>用 Execute Workflow Trigger 定義類型化輸入，末節點返回輸出，輸入輸出就是合約</li><li>命名用動詞開頭、按用途分類，讓 agent 和同事都能搜到，而不是重建一個</li></ol></div>
+<p class="take"><b>變現角度：</b>接 n8n 自動化單子時，子工作流就是你的複用資產：搭得越快報價越有優勢；也可以把一套子工作流模板打包賣給同行。</p>
+<p class="src">來源：<a href="https://skills.pub/en/skills/sickn33-agentic-awesome-skills-n8n-subworkflows?category=automation" target="_blank" rel="noopener">Skills.pub · n8n-subworkflows</a></p>
+</div><div class="cta-box">
+<h3>免费领：5 个锁脸模板样章</h3>
+<p>先试后买。入群免费领，样章 PDF 已上传到群文件。</p>
+<a class="btn" href="https://t.me/+suiV8i6Zt0liMDVl" target="_blank" rel="noopener">入群免费领取</a>
+</div>
+</main>
+<footer><div class="wrap">© 2026 zhuai.online · 猪猪侠玩AI · 联系 <a href="https://t.me/gpt168168" target="_blank" rel="noopener">@gpt168168</a></div></footer>
+</body>
+</html>
