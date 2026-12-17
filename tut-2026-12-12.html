@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>教程速遞｜2026-12-12：13 篇 AI 干貨教程 · 猪猪侠玩AI</title>
+<meta name="description" content="2026-12-12 AI 干貨教程 13 篇：n8n 自動化、Agent 記憶、模型路由、GPT-6.3 Astra 提示語同畫風庫，每篇附 3 步上手同變現角度。">
+<style>
+:root{--bg:#fff;--bg2:#f7f7f9;--line:#e9e9ef;--txt:#16161d;--mut:#6b7280;--brand:#6d28d9;--brand-dark:#5b21b6;--brand-soft:#f4effe}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--txt);line-height:1.8;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;text-decoration:none;color:var(--txt)}
+.brand svg{width:30px;height:30px}
+.nav-links{display:flex;gap:28px;font-size:14.5px}
+.nav-links a{color:var(--mut);text-decoration:none;font-weight:500}
+.nav-links a:hover{color:var(--brand)}
+.article{max-width:760px;margin:0 auto;padding:52px 24px 80px}
+.back{display:inline-block;margin-bottom:28px;color:var(--mut);text-decoration:none;font-size:14px}
+.back:hover{color:var(--brand)}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:4px 13px;border-radius:999px;margin-bottom:18px;background:#fdf2f7;color:#be185d}
+.article h1{font-size:clamp(26px,4.5vw,36px);font-weight:800;line-height:1.4;margin-bottom:14px;letter-spacing:.5px}
+.meta{color:var(--mut);font-size:13.5px;margin-bottom:36px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+.item{border:1px solid var(--line);border-radius:14px;padding:26px;margin:0 0 20px;background:#fff}
+.item h2{font-size:18px;font-weight:800;margin:0 0 12px;line-height:1.5}
+.item h2 .n{color:var(--brand);margin-right:8px}
+.item p{margin:0 0 12px;color:#33343f;font-size:15.5px}
+.item .take{margin:14px 0 0;font-size:14.5px;background:var(--bg2);border-radius:10px;padding:12px 16px}
+.item .take b{color:var(--brand)}
+.item .src{font-size:13px;color:var(--mut);margin:10px 0 0}
+.item .src a{color:var(--brand);text-decoration:none}
+.item .steps{background:var(--brand-soft);border-radius:10px;padding:14px 18px;margin:12px 0 0;font-size:14.5px}
+.item .steps b{color:var(--brand)}
+.item .steps ol{margin:8px 0 0 20px}
+.item .steps li{margin-bottom:6px}
+.cta-box{margin-top:56px;background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:40px 32px;text-align:center}
+.cta-box h3{font-size:21px;margin-bottom:10px}
+.cta-box p{color:var(--mut);font-size:14.5px;margin-bottom:24px}
+.btn{display:inline-block;padding:13px 32px;border-radius:10px;font-size:15px;font-weight:600;text-decoration:none;background:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(109,40,217,.28)}
+.btn:hover{background:var(--brand-dark)}
+footer{padding:40px 0;text-align:center;color:var(--mut);font-size:13px;border-top:1px solid var(--line)}
+footer a{color:var(--brand);text-decoration:none}
+@media(max-width:768px){.nav-links{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="brand" href="index.html"><svg viewBox="0 0 64 64"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><path d="M20 8 L30 20 L20 32 L10 20 Z" fill="url(#lg)"/><path d="M44 8 L54 20 L44 32 L34 20 Z" fill="url(#lg)"/><path d="M32 18 L50 30 L45 52 L32 58 L19 52 L14 30 Z" fill="url(#lg)"/><g stroke="#22d3ee" stroke-width="1.4" fill="none" opacity=".85"><circle cx="24" cy="36" r="2.4"/><circle cx="40" cy="36" r="2.4"/><path d="M24 36 h-8 M40 36 h8 M24 33 l-4 -5 M40 33 l4 -5"/></g><ellipse cx="32" cy="47" rx="7" ry="5.5" fill="#0b0b14" opacity=".9"/><circle cx="29.5" cy="47" r="1.6" fill="url(#lg)"/><circle cx="34.5" cy="47" r="1.6" fill="url(#lg)"/></svg>猪猪侠玩AI</a>
+<div class="nav-links"><a href="index.html#hot">AI 热点</a><a href="index.html#tutorials">干货教程</a><a href="index.html#cases">变现案例</a><a href="index.html#freebie">免费样章</a></div>
+</div></nav>
+<main class="article">
+<a class="back" href="tutorials.html">← 返回干货教程归档</a>
+<span class="tag">每日教程</span>
+<h1>教程速遞｜2026-12-12</h1>
+<div class="meta">2026-12-12 · 豬豬俠玩 AI · 今日 13 篇</div>
+<div class="item">
+<h2><span class="n">1.</span>用 n8n＋DeepSeek 砌全自動內容站，月成本壓到十幾美元</h2>
+<p>RSS 抓取、AI 改寫、SEO 標題、WordPress 自動發布同失敗通知一條龍，原文估算每月發 150 篇總成本約 7–15 美元（作者估算）。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>喺 1 核 1GB 以上 VPS 用 Docker Compose 部署 n8n，設定好域名同登入。</li><li>建 workflow：Cron 定時觸發 → RSS Read 抓新文 → HTTP Request 調 DeepSeek API 改寫同生成 SEO 標題／描述。</li><li>接 WordPress REST API 自動發布，再加 Email／Telegram 通知節點，失敗即刻知；先用草稿模式跑一星期檢查質素。</li></ol></div>
+<p class="src">來源：<a href="https://www.n1wd.com/en/manuals/n8n-deepseek-auto-website-builder/" target="_blank" rel="noopener">N1WD · n8n & DeepSeek 指南</a></p>
+<p class="take"><b>變現角度：</b>唔好做純洗稿站；揀一個垂直題材加自己嘅數據同觀點，先至有 SEO 同廣告／聯盟價值，亦要留意來源版權。</p>
+</div>
+<div class="item">
+<h2><span class="n">2.</span>n8n 第一個小生意 Agent：只讀日曆嘅私人助理</h2>
+<p>Chat Trigger＋AI Agent＋聊天模型＋Google Calendar 工具＋記憶，畀非技術小店主做第一個唔易整壞嘅 Agent；第一版只准查、唔准改。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>揀 n8n Cloud 或自架，建 workflow 加 Chat Trigger。</li><li>加 AI Agent 節點，連接 OpenAI／Anthropic／Gemini 其中一個聊天模型，再加 Simple Memory。</li><li>將 Google Calendar 設為工具，系統提示寫明只可查詢空檔；用「下星期二下晝有冇空」等問題測試。</li></ol></div>
+<p class="src">來源：<a href="https://evolvv.io/insights/n8n-ai-agent-tutorial-small-business" target="_blank" rel="noopener">Evolvv · 2026-12-10</a></p>
+<p class="take"><b>變現角度：</b>同一套路換工具就係價錢查詢、收件箱分流、庫存查詢；賣畀小店時先賣一個只讀版本，信任建立後先加寫入權限。</p>
+</div>
+<div class="item">
+<h2><span class="n">3.</span>n8n 查詢表單自動入 Sheet：點定價先唔會蝕</h2>
+<p>表單 → AI 分類 → Google Sheets 加一行，AI 只填表入面有嘅欄位、唔識就留空，草擬回覆但由真人發送；原文畀出新手項目約 300–800 美元、月維護 50–500 美元嘅定價參考（作者整理）。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>先用文字寫清流程：查詢由邊度嚟、邊個睇、Sheet 有邊幾欄。</li><li>n8n 用 On form submission 做入口，加 Information Extractor 分類，再用 Sheets Append Row 入表。</li><li>用 3 個測試查詢驗證輸出，示範畀店主睇；用客戶自己嘅 n8n 同 AI 帳戶，成本由客戶直接畀。</li></ol></div>
+<p class="src">來源：<a href="https://polyhelper.ai/lessons/earn/n8n-automation-small-business-what-to-charge/" target="_blank" rel="noopener">Poly · n8n automation 定價課</a></p>
+<p class="take"><b>變現角度：</b>賣嘅唔係「AI」，係每宗查詢慳返幾多分鐘；用店主自己嘅真查詢做 2 分鐘示範，比講功能更易成交。</p>
+</div>
+<div class="item">
+<h2><span class="n">4.</span>白標網站審計流水線：入 URL 出評分報告同 Gmail 草稿</h2>
+<p>n8n＋Apify＋LangChain Agent 自動檢查 SSL、SEO、流動版面同結構化數據，計 0–100 分，生成白標報告同可審閱嘅 Gmail 草稿（唔直接發送）。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>表單或 Sheet 入 URL，先清洗：強制 https、去 UTM、去重、擋私人 IP。</li><li>用 HTTP Request 調 Apify Actor 做多訊號審計，再用 Code 節點按五個支柱計分同分流。</li><li>AI Agent 用 Structured Output Parser 強制輸出 JSON，生成 HTML 報告，存做 Gmail 草稿等人審。</li></ol></div>
+<p class="src">來源：<a href="https://dev.to/krazyarcher/build-a-white-label-website-audit-pipeline-in-n8n-with-apify-and-langchain-ai-agents-5dhp" target="_blank" rel="noopener">DEV · krazyarcher</a></p>
+<p class="take"><b>變現角度：</b>做本地 SEO／建站代理嘅拓客工具：免費審計換會議，報告用自己品牌；原文指每次審計成本約 0.025 美元（以範本價格計）。</p>
+</div>
+<div class="item">
+<h2><span class="n">5.</span>Hindsight：畀 Agent 一個會學習嘅記憶層</h2>
+<p>GitHub Trending 報告指 hindsightai/hindsight 喺 12 月 11 日單日新增約 2,235 星，主打「會學習嘅 Agent 記憶」，解決跨 session 失憶。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>去 repo 睇 README 嘅安裝方式，喺自己嘅 Agent 項目入面接入記憶層。</li><li>將用戶偏好、歷史決策同任務結果寫入記憶，唔好乜都塞。</li><li>用同一組問題喺新 session 重測，比較有冇記憶嘅答覆質素同 token 用量。</li></ol></div>
+<p class="src">來源：<a href="https://github.com/hindsightai/hindsight" target="_blank" rel="noopener">GitHub · hindsightai/hindsight</a></p>
+<p class="take"><b>變現角度：</b>做客服、銷售跟進、個人助理產品時，記憶係留存關鍵；可以包裝成「記得客戶」嘅增值功能收月費。</p>
+</div>
+<div class="item">
+<h2><span class="n">6.</span>LangBot：將 AI Agent 放返入你日日用嘅聊天工具</h2>
+<p>LangBot 支援 Slack、Discord、Telegram 等聊天平台，連接 OpenAI 到 Ollama 等模型，含 workflow 編排、知識庫同插件系統；Trending 報告指佢 12 月 11 日單日新增約 1,555 星。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>按 repo 文件用 Docker 部署 LangBot，先接一個平台例如 Telegram。</li><li>連接模型供應商，匯入自己嘅 FAQ／產品文件做知識庫。</li><li>設定觸發規則同權限，先喺內部群試用，再開放畀客戶。</li></ol></div>
+<p class="src">來源：<a href="https://github.com/langbot-app/LangBot" target="_blank" rel="noopener">GitHub · langbot-app/LangBot</a></p>
+<p class="take"><b>變現角度：</b>幫小商家喺 Telegram／Discord 部署客服同訂單查詢機械人，按部署費＋月維護收費，唔使客戶學新系統。</p>
+</div>
+<div class="item">
+<h2><span class="n">7.</span>Context Mode：工具輸出唔入上下文，慳返九成幾 token</h2>
+<p>本地插件將工具輸出留喺 Agent 上下文之外，用 SQLite FTS5 搜尋取回，原文指可減少約 99% 位元組（項目自述）；支援 Claude Code、Codex、Gemini CLI 等。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>按項目文件安裝插件到你用嘅編程 Agent。</li><li>照常跑長任務，留意上下文用量同回應速度變化。</li><li>對比開關插件前後同一任務嘅 token 消耗，確認搜尋取回冇漏關鍵輸出。</li></ol></div>
+<p class="src">來源：<a href="https://blog.mpdev.dev/en/artigo/github-trending-agents-memory-infrastructure-dec10-2026" target="_blank" rel="noopener">MPDev · GitHub Trending 2026-12-10</a></p>
+<p class="take"><b>變現角度：</b>長任務成本主要燒喺上下文；幫團隊導入呢類壓縮工具，用慳到嘅 API 費用做賣點好易計數。</p>
+</div>
+<div class="item">
+<h2><span class="n">8.</span>weave-os/router：50 毫秒內將每個 prompt 派去啱嘅模型</h2>
+<p>模型路由器聲稱只改 endpoint 就可減 40–70% 成本（項目自述），按任務將請求派去合適模型，Trending 報告列為新上榜基建項目。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>睇 repo 文件，將現有 API endpoint 改指去 router。</li><li>設定路由規則：簡單分類用細模型，複雜推理先用旗艦模型。</li><li>跑一星期真流量，對比改前改後嘅成本同答覆質素，唔好只睇供應商數字。</li></ol></div>
+<p class="src">來源：<a href="https://github.com/weave-os/router" target="_blank" rel="noopener">GitHub · weave-os/router</a></p>
+<p class="take"><b>變現角度：</b>做 AI 產品毛利好大程度取決於模型成本；路由層做得好，可以喺唔加價下提高毛利。</p>
+</div>
+<div class="item">
+<h2><span class="n">9.</span>畀 GPT-6.3 Astra 持久模式加自我打分同自我修正</h2>
+<p>@aiwarts 喺 12 月 12 日分享手寫提示語：長任務開工前先立規矩，執行過程加自我評分同自我修正邏輯，減少燒 token 又冇成果。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>開工前寫清任務目標、完成標準、唔准做嘅事同預算上限。</li><li>要求模型每完成一階段就按標準自評分，唔合格就先修正再繼續。</li><li>要求佢留低決策日志，你只喺里程碑檢查，唔使全程盯住。</li></ol></div>
+<p class="src">來源：<a href="https://x.com/aiwarts" target="_blank" rel="noopener">X · @aiwarts · 2026-12-12</a></p>
+<p class="take"><b>變現角度：</b>長任務代做服務（研究、寫報告、砌原型）可以用呢套規矩包裝成可交付流程，客戶買嘅係可控性。</p>
+</div>
+<div class="item">
+<h2><span class="n">10.</span>用原生睇片能力做按秒挑刺嘅影片復盤提示語</h2>
+<p>@aiwarts 同日分享影片復盤提示語：上傳 1 分鐘口播粗剪等影片，講明想改好嘅目標，等模型按秒指出問題。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>上傳影片，寫明類型、時長同最想改好嘅一件事。</li><li>要求按時間戳列問題：節奏、字幕、畫面、語氣，唔好畀泛泛建議。</li><li>揀最重要三點改完再上傳對比，形成迭代循環。</li></ol></div>
+<p class="src">來源：<a href="https://x.com/aiwarts" target="_blank" rel="noopener">X · @aiwarts · 2026-12-12</a></p>
+<p class="take"><b>變現角度：</b>短片代剪／口播教練服務可以先用 AI 做第一輪挑刺，真人只做最後判斷，交付速度快好多。</p>
+</div>
+<div class="item">
+<h2><span class="n">11.</span>唔好再問 AI 攞二手熱點：用開源技能抓近 30 日一手討論</h2>
+<p>@Sunkeke_AI 12 月 12 日提到一個衝到約 8.3 萬星嘅免費開源技能（博主自述），可將 X、Reddit、YouTube、掘金、V2EX 近 30 日真實討論收成帶原文連結嘅調研。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>搵到該技能 repo 後按文件安裝到你嘅 Agent。</li><li>畀一個具體題目，要求只收近 30 日、附原文連結嘅討論。</li><li>逐條打開來源核對，唔好直接抄 Agent 摘要出街。</li></ol></div>
+<p class="src">來源：<a href="https://x.com/Sunkeke_AI" target="_blank" rel="noopener">X · @Sunkeke_AI · 2026-12-12</a></p>
+<p class="take"><b>變現角度：</b>選題、競品監測、輿情簡報都賣得；一手連結就係同免費 AI 摘要拉開差距嘅地方。</p>
+</div>
+<div class="item">
+<h2><span class="n">12.</span>拆官方 19 個案例學提示詞：細節先係可抄嘅部分</h2>
+<p>@xaiwind 12 月 12 日拆解 GPT-6.3 Astra 官方 19 個案例、60 個步驟，指出機械臂刻字糊係景深偏 1 厘米、賣光貨品即場推替代款等細節，附可抄提示詞。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>揀一個同你業務最接近嘅官方案例，照步驟重跑一次。</li><li>記錄邊啲細節指令真係影響結果，邊啲只係演示效果。</li><li>將有效指令抽成自己嘅模板庫，下次直接套用。</li></ol></div>
+<p class="src">來源：<a href="https://x.com/xaiwind" target="_blank" rel="noopener">X · @xaiwind · 2026-12-12</a></p>
+<p class="take"><b>變現角度：</b>賣提示詞／工作流模板唔好賣空話，賣「拆過官方案例、自己跑通」嘅版本，說服力完全唔同。</p>
+</div>
+<div class="item">
+<h2><span class="n">13.</span>13 種畫風、39 組提示詞：點砌自己嘅審美武器庫</h2>
+<p>@HaileyAILabs 12 月 11 日分享佢收藏嘅 AI 創作資料：13 種頂級畫風、13 張原創樣片、39 組完整提示詞，拆解人物造型、色彩、材質同構圖（博主自述）。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>平時見到驚艷畫風即刻存低原圖同出處，唔好只存連結。</li><li>每種畫風拆四格：造型、色彩、材質、構圖，寫成可重用提示詞。</li><li>用同一主題逐種畫風生成對比，揀出最啱你帳號嘅兩三種深耕。</li></ol></div>
+<p class="src">來源：<a href="https://x.com/HaileyAILabs" target="_blank" rel="noopener">X · @HaileyAILabs · 2026-12-11</a></p>
+<p class="take"><b>變現角度：</b>畫風庫可以變成模板包、接單素材庫或者付費社群內容；審美資產要系統化先值錢。</p>
+</div>
+<div class="cta-box">
+<h3>免费领：5 个锁脸模板样章</h3>
+<p>先试后买。入群免费领，样章 PDF 已上传到群文件。</p>
+<a class="btn" href="https://t.me/+suiV8i6Zt0liMDVl" target="_blank" rel="noopener">入群免费领取</a>
+</div>
+</main>
+<footer><div class="wrap">© 2026 zhuai.online · 猪猪侠玩AI · 联系 <a href="https://t.me/gpt168168" target="_blank" rel="noopener">@gpt168168</a></div></footer>
+</body>
+</html>

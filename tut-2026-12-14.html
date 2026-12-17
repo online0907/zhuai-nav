@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>教程速递｜2026-12-14：12 篇 AI 干货教程 · 猪猪侠玩AI</title>
+<meta name="description" content="2026-12-14 AI 干货教程速递：GitHub 趋势开源项目、从零搭 AI Agent、Claude Skill 精选、无脸视频流水线、AI 可见度审计等 12 篇，每篇附 3 步上手和变现角度。">
+<style>
+:root{--bg:#fff;--bg2:#f7f7f9;--line:#e9e9ef;--txt:#16161d;--mut:#6b7280;--brand:#6d28d9;--brand-dark:#5b21b6;--brand-soft:#f4effe}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--txt);line-height:1.8;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;text-decoration:none;color:var(--txt)}
+.brand svg{width:30px;height:30px}
+.nav-links{display:flex;gap:28px;font-size:14.5px}
+.nav-links a{color:var(--mut);text-decoration:none;font-weight:500}
+.nav-links a:hover{color:var(--brand)}
+.article{max-width:760px;margin:0 auto;padding:52px 24px 80px}
+.back{display:inline-block;margin-bottom:28px;color:var(--mut);text-decoration:none;font-size:14px}
+.back:hover{color:var(--brand)}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:4px 13px;border-radius:999px;margin-bottom:18px;background:#fdf2f7;color:#be185d}
+.article h1{font-size:clamp(26px,4.5vw,36px);font-weight:800;line-height:1.4;margin-bottom:14px;letter-spacing:.5px}
+.meta{color:var(--mut);font-size:13.5px;margin-bottom:36px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+.item{border:1px solid var(--line);border-radius:14px;padding:26px;margin:0 0 20px;background:#fff}
+.item h2{font-size:18px;font-weight:800;margin:0 0 12px;line-height:1.5}
+.item h2 .n{color:var(--brand);margin-right:8px}
+.item p{margin:0 0 12px;color:#33343f;font-size:15.5px}
+.item .take{margin:14px 0 0;font-size:14.5px;background:var(--bg2);border-radius:10px;padding:12px 16px}
+.item .take b{color:var(--brand)}
+.item .src{font-size:13px;color:var(--mut);margin:10px 0 0}
+.item .src a{color:var(--brand);text-decoration:none}
+.item .steps{background:var(--brand-soft);border-radius:10px;padding:14px 18px;margin:12px 0 0;font-size:14.5px}
+.item .steps b{color:var(--brand)}
+.item .steps ol{margin:8px 0 0 20px}
+.item .steps li{margin-bottom:6px}
+.cta-box{margin-top:56px;background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:40px 32px;text-align:center}
+.cta-box h3{font-size:21px;margin-bottom:10px}
+.cta-box p{color:var(--mut);font-size:14.5px;margin-bottom:24px}
+.btn{display:inline-block;padding:13px 32px;border-radius:10px;font-size:15px;font-weight:600;text-decoration:none;background:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(109,40,217,.28)}
+.btn:hover{background:var(--brand-dark)}
+footer{padding:40px 0;text-align:center;color:var(--mut);font-size:13px;border-top:1px solid var(--line)}
+footer a{color:var(--brand);text-decoration:none}
+@media(max-width:768px){.nav-links{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="brand" href="index.html"><svg viewBox="0 0 64 64"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><path d="M20 8 L30 20 L20 32 L10 20 Z" fill="url(#lg)"/><path d="M44 8 L54 20 L44 32 L34 20 Z" fill="url(#lg)"/><path d="M32 18 L50 30 L45 52 L32 58 L19 52 L14 30 Z" fill="url(#lg)"/><g stroke="#22d3ee" stroke-width="1.4" fill="none" opacity=".85"><circle cx="24" cy="36" r="2.4"/><circle cx="40" cy="36" r="2.4"/><path d="M24 36 h-8 M40 36 h8 M24 33 l-4 -5 M40 33 l4 -5"/></g><ellipse cx="32" cy="47" rx="7" ry="5.5" fill="#0b0b14" opacity=".9"/><circle cx="29.5" cy="47" r="1.6" fill="url(#lg)"/><circle cx="34.5" cy="47" r="1.6" fill="url(#lg)"/></svg>猪猪侠玩AI</a>
+<div class="nav-links"><a href="index.html#hot">AI 热点</a><a href="index.html#tutorials">干货教程</a><a href="index.html#cases">变现案例</a><a href="index.html#freebie">免费样章</a></div>
+</div></nav>
+<main class="article">
+<a class="back" href="tutorials.html">← 返回干货教程归档</a>
+<span class="tag">每日教程</span>
+<h1>教程速递｜2026-12-14</h1>
+<div class="meta">2026-12-14 · 猪猪侠玩 AI · 今日 12 篇</div>
+<div class="item">
+<h2><span class="n">1.</span>本周 GitHub 趋势 8 个开源项目：本地推理、Agent 记忆、图表 Skill</h2>
+<p>12 月 14 日 GitHub Weekly Vol.10 盘点 8 个项目：本地推理 Strata、Magnitude 居前，另有 Agent 记忆 Hindsight、图表 Skill Archify 等，其中 2 个为作者实测、6 个为读代码与文档核实（来源自述口径）。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>先看与自己硬件匹配的本地推理项目：如 Strata 的 11.49GB Compact 包面向 12GiB 显卡，6GiB 显卡或 16GiB Mac 可起步（来源原文数据）。</li><li>挑一个与现有工作流直接相关的，如 Archify 把想法或代码库转成交互式 HTML 图表，支持 Claude Code、Codex、Cursor。</li><li>装上后用自己的真实任务跑一遍，记录省下的 API 费用或时间再决定是否长期用。</li></ol></div>
+<p class="src">来源：<a href="https://himiao.ai/en/news/2026-12-14-github-weekly-10" target="_blank" rel="noopener">himiao.ai · 2026-12-14</a></p>
+<p class="take"><b>变现角度：</b>本地推理直接省 API 成本；图表、文档类 Skill 可打包成给客户的交付服务（架构图、PR 说明页），按次收费。</p>
+</div>
+<div class="item">
+<h2><span class="n">2.</span>从零搭一个 AI Agent：一个任务、两个工具、一次人工审批</h2>
+<p>DEV 教程用 morning_brief 示例（查天气、写三行简报、发 Slack 前先问人）讲清 Agent 的最小闭环，文末附可直接粘贴给 Cursor 或 Claude Code 的搭建提示词。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>只选一个小任务、只配两个工具，不要一上来堆二十个。</li><li>把系统提示拆成「指令」和「返回格式」两部分写清。</li><li>给写操作加人工审批开关，测试时故意喂错输入看它如何回退，再部署。</li></ol></div>
+<p class="src">来源：<a href="https://dev.to/tamirblu/how-to-build-an-ai-agent-5fhi" target="_blank" rel="noopener">DEV · 2026-12</a></p>
+<p class="take"><b>变现角度：</b>把这个最小闭环换成客户场景（询盘摘要、日报推送），就是可售卖的自动化小服务；先做演示再谈价。</p>
+</div>
+<div class="item">
+<h2><span class="n">3.</span>不用框架，纯 Python 写一个会调用工具的 Agent</h2>
+<p>12 月 13 日发布的教程：先用桩模型跑通循环，再换成真实大模型的工具调用 API，循环代码不变。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>先定义几个工具函数，记住模型本身不执行函数、只是提出调用请求。</li><li>写循环并加保险：原文示例 max_steps=5、max_repeats=2，防死循环。</li><li>先用桩模型测试循环逻辑，再换真实模型 API，上线前核对服务商当前文档的 SDK 方法名。</li></ol></div>
+<p class="src">来源：<a href="http://dev.to/agenticainotes/build-a-tool-calling-agent-in-python-with-no-framework-dd6" target="_blank" rel="noopener">DEV · 2026-12-13</a></p>
+<p class="take"><b>变现角度：</b>理解底层循环后，给小商家做「查订单+起草回复」类 Agent 时不用被框架绑架，交付更轻、维护成本更低。</p>
+</div>
+<div class="item">
+<h2><span class="n">4.</span>装过 100 多个 Claude Skill 后，留下这 4 个免费开源的</h2>
+<p>作者自述装过 100 多个 Skill（博主自述），12 月 14 日排出 4 个：创业验证 founder-skill、53 个营销 Skill 包、去 AI 味设计 Hallmark、Cloudflare 安全审计 Skill，均为免费开源（来源原文口径）。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>按阶段选装：有想法先装 founder-skill 跑 /founder-board 验证，在卖东西装营销包。</li><li>做页面时装 Hallmark，避免千站一面的渐变加圆角卡片。</li><li>交付前跑一遍 Cloudflare 安全审计 Skill（默认只读代码不执行，原文说明）。</li></ol></div>
+<p class="src">来源：<a href="https://itsjackgpt.com/guides/four-claude-skills-ranked/" target="_blank" rel="noopener">itsjackgpt · 2026-12-14</a></p>
+<p class="take"><b>变现角度：</b>营销 Skill 包可直接支撑文案、SEO、冷邮件代运营服务；安全审计可做成上线前付费检查项。</p>
+</div>
+<div class="item">
+<h2><span class="n">5.</span>不会写代码，用 AI 赚钱的 6 条路加 7 天启动计划</h2>
+<p>12 月 14 日 Medium 文章，列 AI 辅助写作、本地商家社媒代管、数字产品、短视频剪辑、简单自动化、教别人用 AI 六条路，并给逐日启动表。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>第 1 天只选一条路，不贪多。</li><li>第 2–5 天用一个 AI 工具练熟并做出 3 件样品。</li><li>第 6 天列出 10 个潜在客户直接联系，发布前人工核查 AI 输出的事实与价格。</li></ol></div>
+<p class="src">来源：<a href="https://medium.com/@basan.rajpout/how-to-earn-money-with-ai-even-if-you-cant-write-a-line-of-code-0beaa3bead7a" target="_blank" rel="noopener">Medium · 2026-12-14</a></p>
+<p class="take"><b>变现角度：</b>核心观点是客户为「解决问题」付费、不为「用了 AI」付费；样品先行再报价，适合零基础起步验证。</p>
+</div>
+<div class="item">
+<h2><span class="n">6.</span>新手用 AI 在线赚钱 6 种方法，每种的实话版对比</h2>
+<p>12 月 13 日 Medium 文章，按学习曲线、启动成本、竞争和风险对比无脸 YouTube、按需打印、AI 数字产品、AI 广告素材、AI 虚拟角色、做 AI 应用六条路。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>先看对比表选与自己时间、预算匹配的一条，如 AI 广告素材：去 Meta 免费广告资料库找正在投广告的商家。</li><li>按文内工作流做最小样品。</li><li>至少坚持 30–60 天再判断结果（原文建议口径），不要一周换一条赛道。</li></ol></div>
+<p class="src">来源：<a href="https://medium.com/@chendysaboun/6-ways-beginners-can-make-money-online-with-ai-in-2027-and-the-honest-truth-about-each-5d30c432d8ef" target="_blank" rel="noopener">Medium · 2026-12-13</a></p>
+<p class="take"><b>变现角度：</b>广告素材这条路客户已有付费意愿（正在投广告），获客逻辑最短；其余五条适合做长期资产型收入。</p>
+</div>
+<div class="item">
+<h2><span class="n">7.</span>用 Claude 建全栈应用 InvoiceFlow：865 行需求简报打法</h2>
+<p>12 月 13 日实战复盘：作者用 865 行、30 个章节的简报（作者自述）让 Claude 先拆成六个任务再写代码，并记录了靠人工检查抓到的四个真实 bug。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>写简报而不是一句话提示：地基规则、技术栈、逐功能说明、什么叫「做完」（跑类型检查、lint、测试、生产构建）。</li><li>让 AI 先出任务计划再写任何文件。</li><li>先做核心逻辑和数据模型，后做界面，每个页面亲自测。</li></ol></div>
+<p class="src">来源：<a href="https://ambujsharma.com/blog/build-full-stack-app-with-claude-invoiceflow/" target="_blank" rel="noopener">ambujsharma.com · 2026-12-13</a></p>
+<p class="take"><b>变现角度：</b>发票、报价类小工具是中小商家刚需，这套「简报+计划+检查」流程可复用到接单开发，交付质量可控。</p>
+</div>
+<div class="item">
+<h2><span class="n">8.</span>AI 可见度审计：每天用 Agent 查 ChatGPT 提不提你的品牌</h2>
+<p>12 月 14 日更新的实操指南：作者自述 12 月 10 日查了 50 个买家问题、自己的产品被提及 0 次（博主自述），并给出把审计结果变成每日 5 条修复任务的提示词。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>写 20–50 个买家真实问法的问题（原文口径：手写约 30 分钟）。</li><li>逐个在 ChatGPT、Google AI Overviews、AI Mode 里问，记录提了谁、引用了哪些页面。</li><li>把差距变成修复清单，优先处理论坛帖和对比页等被引用最多的来源。</li></ol></div>
+<p class="src">来源：<a href="https://talkgen.ai/blog/ai-visibility-audit" target="_blank" rel="noopener">talkgen.ai · 2026-12-14</a></p>
+<p class="take"><b>变现角度：</b>这是可直接卖给本地商家、独立站的审计服务：先免费查 5 个问题出报告，再卖修复与持续监测。</p>
+</div>
+<div class="item">
+<h2><span class="n">9.</span>开源 Skill：Claude Code 本地生成整条无脸 YouTube 视频</h2>
+<p>12 月 13 日更新的 MIT 开源 Skill，在本地完成选题、脚本、AI 配音、动画幻灯、字幕、章节和 A/B 缩略图，视频时长 8–20 分钟（项目文档口径），不自动上传。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>在 Claude Code 里用 /plugin marketplace add zentesimal/faceless-youtube-video-creator-skill 安装。</li><li>装好 Node 20+、Python 3.10+、ffmpeg，首次运行会装 Playwright 和免费语音模型。</li><li>在空文件夹里直接说「做一条关于 X 的 YouTube 视频」，首次回答四个频道问题后保存配置，之后每条先确认设置摘要。</li></ol></div>
+<p class="src">来源：<a href="https://github.com/zentesimal/faceless-youtube-video-creator-skill" target="_blank" rel="noopener">GitHub · 2026-12-13</a></p>
+<p class="take"><b>变现角度：</b>无脸频道冷启动的生产成本压到本地算力；也可给客户做讲解类视频代产，按条收费。</p>
+</div>
+<div class="item">
+<h2><span class="n">10.</span>10 条 FFmpeg 命令搭无脸 Shorts 流水线（FFmpeg 9 实测）</h2>
+<p>12 月 14 日 DEV 教程，作者称每条命令都在 FFmpeg 9.0 上实际执行过（博主自述），把 AI 静图加一条配音做成 1080x1920 成片，含烧字幕、音乐闪避和 -14 LUFS 响度。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>按一集一文件夹组织素材：脚本、图、配音、音乐、字幕、成片。</li><li>静图加 3% 缓推做成 6 秒片段（原文参数），前几秒烧上钩子字幕，ASS 字幕边距设 300 避开平台 UI。</li><li>先测响度再套用 -14 LUFS，音乐在旁白下自动压低，最后把前面步骤绑成一个 make.sh 一键出片。</li></ol></div>
+<p class="src">来源：<a href="https://dev.to/jamiefirst/a-faceless-shorts-pipeline-in-10-ffmpeg-commands-verified-on-ffmpeg-9-152g" target="_blank" rel="noopener">DEV · 2026-12-14</a></p>
+<p class="take"><b>变现角度：</b>流水线一旦跑通，换素材即可批量出片，适合短视频矩阵或给商家做产品短片代产，边际成本极低。</p>
+</div>
+<div class="item">
+<h2><span class="n">11.</span>无脸频道两周日入 300 美元？Claude Code 加 Remotion 动画打法拆解</h2>
+<p>Medium 拆解创作者 George Clicks 的视频：用 Claude Code 写故事和动画代码、Remotion 渲染成 MP4；其展示的后台数据为 28 天 1,178,213 次播放、48.4K 观看小时、+15.8K 订阅、预估收入 2,784.14 美元（转述视频内展示数据，非独立核实）。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>建专用项目文件夹，只在该文件夹内用 Auto 模式。</li><li>让 Claude Code 自行安装 Remotion 并启动预览。</li><li>把对标频道热门视频缩略图截图喂给它，沉淀成 CLAUDE.md 规则手册（动画、音效、片尾格式），先做 10 秒测试片再量产。</li></ol></div>
+<p class="src">来源：<a href="https://medium.com/@hafizawaisshahid4/how-this-faceless-channel-made-300-day-in-2-weeks-claude-only-b9d074a6ac87" target="_blank" rel="noopener">Medium · 2026-12</a></p>
+<p class="take"><b>变现角度：</b>工具成本口径为视频内所说 Claude Pro 约 20 美元/月、Remotion 免费；收入为转述口径，适合当作打法参考而非收益承诺。</p>
+</div>
+<div class="item">
+<h2><span class="n">12.</span>今日 AI 新品速览：把任意网站扒成 DESIGN.md、MCP 配置本地安全检查</h2>
+<p>12 月 14 日汇总，含 Sitepeel（打开公开 URL 测出色板、字体、圆角并导出 DESIGN.md 喂给 Claude Code、Cursor、Codex）和 Oriancy StackGuard（74 条本地规则查 MCP、n8n、Docker 配置，零上传，原文称查一份配置约 2.3 毫秒，产品方口径）。</p>
+<div class="steps"><b>3 步上手：</b><ol><li>接改版、仿站类活时先用 Sitepeel 把客户现有站点导出成 DESIGN.md，再让 AI 按规范重构。</li><li>交付前用 StackGuard 本地扫一遍 MCP 和 Docker 配置，修掉暴露面。</li><li>把这两步写进自己的交付清单，成为与同行拉开差距的固定动作。</li></ol></div>
+<p class="src">来源：<a href="http://school.prizmai.app/articles/608237ec" target="_blank" rel="noopener">PrizmAI School · 2026-12-14</a></p>
+<p class="take"><b>变现角度：</b>设计系统提取加配置安全检查都是可打包的付费小服务，尤其适合接网站改版和 AI 自动化部署的单子时做增值项。</p>
+</div>
+
+<div class="cta-box">
+<h3>免费领：5 个锁脸模板样章</h3>
+<p>先试后买。入群免费领，样章 PDF 已上传到群文件。</p>
+<a class="btn" href="https://t.me/+suiV8i6Zt0liMDVl" target="_blank" rel="noopener">入群免费领取</a>
+</div>
+</main>
+<footer><div class="wrap">© 2026 zhuai.online · 猪猪侠玩AI · 联系 <a href="https://t.me/gpt168168" target="_blank" rel="noopener">@gpt168168</a></div></footer>
+</body>
+</html>
