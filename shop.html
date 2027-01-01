@@ -82,7 +82,7 @@
 <main class="wrap">
   <section class="hero">
     <h1>ChatGPT 订阅<span class="hl">自动直充</span> / 卡密交付</h1>
-    <p class="lead">选商品、选交付方式、填联系邮箱下单。付款后联系客服核对，核对通过才开始处理，进度在订单页实时查看。</p>
+    <p class="lead">选商品、选交付方式、填联系邮箱下单，在订单页扫码付款，付款成功后自动开始处理，进度在订单页实时查看。</p>
   </section>
   <div id="load-error" class="error"></div>
   <section id="products" class="grid" aria-live="polite"><p class="muted">商品加载中…</p></section>
@@ -93,9 +93,9 @@
     <div class="field"><label>交付方式</label>
       <div class="radio-row">
         <label class="radio-card"><input type="radio" name="delivery" value="auto_recharge" checked>
-          <b>自动直充</b><span>付款核对后，在订单页提交账号 Session，系统自动充值到你的账号</span></label>
+          <b>自动直充</b><span>付款成功后，在订单页提交账号 Session，系统自动充值到你的账号</span></label>
         <label class="radio-card"><input type="radio" name="delivery" value="cdk">
-          <b>卡密交付</b><span>付款核对后在订单页发放卡密，自行兑换</span></label>
+          <b>卡密交付</b><span>付款成功后在订单页发放卡密，自行兑换</span></label>
       </div>
     </div>
     <div class="field"><label for="email">联系邮箱</label>
@@ -105,18 +105,18 @@
     <div id="order-error" class="error"></div>
     <div class="summary"><span>应付金额</span><span class="total" id="total">—</span></div>
     <button class="btn btn-primary" id="submit" disabled>提交订单</button>
-    <p class="muted small" style="margin:12px 0 0">提交后生成订单页，待付款说明在订单页展示；付款后联系客服核对，核对通过才开始处理。</p>
+    <p class="muted small" style="margin:12px 0 0">提交后生成订单页，在订单页扫码付款；付款成功后自动开始处理，无需联系客服核对。</p>
   </section>
 
   <section class="steps">
     <div class="card step"><span class="n">01</span><b>下单</b><p>选商品和交付方式，填联系邮箱，生成专属订单链接。</p></div>
-    <div class="card step"><span class="n">02</span><b>付款核对</b><p>按订单页说明付款，把订单号发给客服核对。</p></div>
+    <div class="card step"><span class="n">02</span><b>扫码付款</b><p>在订单页扫码付款，成功后本页自动更新。</p></div>
     <div class="card step"><span class="n">03</span><b>交付</b><p>自动直充在订单页提交 Session；卡密交付直接在订单页领取。</p></div>
   </section>
 </main>
 
 <footer><div class="wrap">
-  <p>售后与付款核对请联系客服：<a href="https://t.me/zzxwai" target="_blank" rel="noopener">Telegram 交流群</a>，并提供本站订单号。</p>
+  <p>售后请联系客服：<a href="https://t.me/zzxwai" target="_blank" rel="noopener">Telegram 交流群</a>，并提供本站订单号。</p>
   <p class="small">下单后请保存订单链接，订单状态以订单页显示为准。</p>
 </div></footer>
 

@@ -76,13 +76,13 @@
 
 <main class="wrap">
   <section class="hero"><h1>订单<span class="hl">状态</span></h1>
-  <p class="lead">请保存本页链接，付款核对与交付进度都在这里查看。</p></section>
+  <p class="lead">请保存本页链接，付款与交付进度都在这里查看，付款成功后本页会自动更新。</p></section>
   <div id="page-error" class="error"></div>
   <section class="card panel" id="panel"><p class="muted">订单加载中…</p></section>
 </main>
 
 <footer><div class="wrap">
-  <p>售后与付款核对请联系客服：<a href="https://t.me/zzxwai" target="_blank" rel="noopener">Telegram 交流群</a>，并提供本站订单号。</p>
+  <p>售后请联系客服：<a href="https://t.me/zzxwai" target="_blank" rel="noopener">Telegram 交流群</a>，并提供本站订单号。</p>
   <p class="small">下单后请保存订单链接，订单状态以订单页显示为准。</p>
 </div></footer>
 
@@ -105,7 +105,7 @@ const STATUS = {
   refunded: ["已退款", "warn"],
   closed: ["已关闭", "warn"]
 };
-const POLL = ["processing", "paid_awaiting_supply", "supply_placing"];
+const POLL = ["pending_payment", "processing", "paid_awaiting_supply", "supply_placing"];
 function esc(s){ const d = document.createElement("div"); d.textContent = s == null ? "" : String(s); return d.innerHTML; }
 function money(v){ const n = Number(v); return isNaN(n) ? String(v) : "¥" + n.toLocaleString("zh-CN",{minimumFractionDigits:0,maximumFractionDigits:2}); }
 function fmtTime(s){ if(!s) return ""; const d = new Date(s); return isNaN(d) ? String(s) : d.toLocaleString("zh-CN"); }
@@ -150,13 +150,24 @@ function render(o){
     + "</div>";
 
   if(o.status === "pending_payment"){
-    html += '<div class="pay-box">' + esc(paymentText(o.payment_instructions))
-      + "\n\n付款时请备注本站订单号 " + esc(o.merchant_order_no || "")
-      + "。付款后联系客服核对，核对通过才开始处理。</div>"
-      + '<p><a class="btn" href="https://t.me/zzxwai" target="_blank" rel="noopener">联系客服核对付款</a></p>';
+    const p = o.payment || {};
+    if(p.qr_image_data_url || p.pay_url){
+      html += '<div class="pay-box" style="white-space:normal">请用支付宝支付 <b>' + esc(money(p.amount || o.sale_amount)) + "</b>"
+        + (p.expires_at ? "，请在 " + esc(fmtTime(p.expires_at)) + " 前完成付款" : "")
+        + "。付款成功后本页会自动更新，无需联系客服核对。"
+        + (p.qr_image_data_url ? '<div style="text-align:center;margin:14px 0"><img alt="付款二维码" style="width:220px;max-width:80%;background:#fff;border-radius:12px;padding:8px" src="' + esc(p.qr_image_data_url) + '"></div>' : "")
+        + (p.pay_url ? '<p style="margin:10px 0 0"><a class="btn btn-primary" href="' + esc(p.pay_url) + '" target="_blank" rel="noopener">去付款</a></p>' : "")
+        + "</div>";
+    } else if(o.payment_instructions){
+      html += '<div class="pay-box">' + esc(paymentText(o.payment_instructions))
+        + "\n\n付款时请备注本站订单号 " + esc(o.merchant_order_no || "") + "。</div>";
+    } else {
+      html += '<div class="pay-box">付款入口暂时生成失败，请稍后刷新本页；仍不行请联系客服并提供本站订单号，不要重复下单。</div>'
+        + '<p><a class="btn" href="https://t.me/zzxwai" target="_blank" rel="noopener">联系客服</a></p>';
+    }
   }
   if(o.status === "paid_awaiting_supply" || o.status === "supply_placing"){
-    html += '<p class="muted">已收到付款核对，正在处理，请稍后刷新本页查看。处理完成前不会显示成功。</p>';
+    html += '<p class="muted">已确认付款，正在处理，本页会自动刷新。处理完成前不会显示成功。</p>';
   }
   if(o.status === "processing"){
     html += '<p class="muted">正在充值处理中，本页会自动刷新。处理完成前不会显示成功，请勿重复提交。</p>';
