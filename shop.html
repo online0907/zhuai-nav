@@ -5,629 +5,211 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="data:," />
-<title>zhuai 卡台预览 · shop.zhuai.online</title>
+<title>zhuai 卡台 · ChatGPT 订阅直充</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --bg:#f4f6f5; --surface:#ffffff; --surface2:#eef2f0; --ink:#12211c; --muted:#5c6f68;
-    --line:#dce5e0; --accent:#0b7a5c; --accent-ink:#ffffff; --accent-soft:#e2f2ec;
-    --warn-bg:#fff6e5; --warn-ink:#7a5410; --warn-line:#ecd9ac;
-    --bad:#b3382e; --bad-bg:#fdecea; --ok:#0b7a5c;
-    --dark:#0e1a16; --dark-surface:#16241f; --dark-line:#263a33; --dark-ink:#e8f1ed; --dark-muted:#9db4aa;
-    --shadow:0 18px 44px rgba(14,32,26,.10); --radius:18px;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{
-      --bg:#0c1311; --surface:#141f1b; --surface2:#1a2924; --ink:#e9f2ee; --muted:#9db4aa;
-      --line:#263a33; --accent:#2fbf96; --accent-ink:#06231a; --accent-soft:#17352b;
-      --warn-bg:#2b2110; --warn-ink:#e8c47c; --warn-line:#4d3d1c;
-      --bad:#ff9a8f; --bad-bg:#331a17; --ok:#2fbf96;
-      --dark:#0a120f; --dark-surface:#121e1a; --dark-line:#22352e;
-      --shadow:0 18px 44px rgba(0,0,0,.35);
-    }
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
-  body{margin:0;background:var(--bg);color:var(--ink);
-    font-family:"Noto Sans SC",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
-    line-height:1.6;-webkit-font-smoothing:antialiased;
-    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
-  .mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
-  a{color:inherit}
-  button{font:inherit;cursor:pointer;min-height:40px}
-  input,textarea,select{font:inherit;min-height:44px}
-  .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
-
-  /* header */
+  :root{--bg:#f4f6f5;--surface:#fff;--surface2:#eef2f0;--ink:#12211c;--muted:#5c6f68;--line:#dce5e0;
+    --accent:#0b7a5c;--accent-ink:#fff;--accent-soft:#e2f2ec;--warn-bg:#fff6e5;--warn-ink:#7a5410;--warn-line:#ecd9ac;
+    --bad:#b3382e;--bad-bg:#fdecea;--shadow:0 18px 44px rgba(14,32,26,.10);--radius:18px}
+  @media (prefers-color-scheme:dark){:root{--bg:#0c1311;--surface:#141f1b;--surface2:#1a2924;--ink:#e9f2ee;
+    --muted:#9db4aa;--line:#263a33;--accent:#2fbf96;--accent-ink:#06231a;--accent-soft:#17352b;
+    --warn-bg:#2b2110;--warn-ink:#e8c47c;--warn-line:#4d3d1c;--bad:#ff9a8f;--bad-bg:#331a17;--shadow:0 18px 44px rgba(0,0,0,.35)}}
+  *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);line-height:1.6;
+    font-family:"Noto Sans SC",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+  .mono{font-family:"IBM Plex Mono",ui-monospace,monospace} a{color:inherit}
+  button{font:inherit;cursor:pointer;min-height:44px} input,textarea{font:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
   header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 88%,transparent);
     backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
   .bar{display:flex;align-items:center;gap:14px;padding:12px 0;flex-wrap:wrap}
   .brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:18px;text-decoration:none}
-  .mark{width:34px;height:34px;border-radius:10px;background:var(--ink);color:var(--bg);
-    display:grid;place-items:center;font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:17px}
-  .domain{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--muted);
-    border:1px solid var(--line);border-radius:999px;padding:4px 11px;background:var(--surface)}
-  .domain b{color:var(--accent);font-weight:600}
-  nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
-  nav a{text-decoration:none;color:var(--muted);font-size:14.5px;font-weight:500;
-    padding:9px 12px;border-radius:10px;min-height:40px;display:inline-flex;align-items:center}
+  .mark{width:34px;height:34px;border-radius:10px;background:var(--ink);color:var(--bg);display:grid;place-items:center;
+    font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:17px}
+  .domain{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--muted);border:1px solid var(--line);
+    border-radius:999px;padding:4px 11px;background:var(--surface)}
+  nav{margin-left:auto;display:flex;gap:4px} nav a{text-decoration:none;color:var(--muted);font-size:14.5px;
+    font-weight:500;padding:9px 12px;border-radius:10px;display:inline-flex;align-items:center}
   nav a:hover{color:var(--ink);background:var(--surface2)}
-  .preview-tag{background:var(--warn-bg);color:var(--warn-ink);border:1px solid var(--warn-line);
-    font-size:12.5px;font-weight:700;border-radius:999px;padding:4px 11px}
+  h1{font-size:clamp(30px,4.4vw,46px);line-height:1.2;margin:0 0 14px;font-weight:900}
+  h1 .hl{color:var(--accent)} .lead{font-size:17px;color:var(--muted);margin:0 0 8px;max-width:36em}
+  .hero{padding:48px 0 10px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:13px;padding:12px 22px;
+    font-weight:700;font-size:15.5px;text-decoration:none;border:1px solid transparent;background:var(--surface);
+    border-color:var(--line);color:var(--ink)}
+  .btn-primary{background:var(--accent);color:var(--accent-ink);border-color:transparent;width:100%}
+  .btn[disabled]{opacity:.55;cursor:not-allowed}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+  .notice{background:var(--warn-bg);color:var(--warn-ink);border:1px solid var(--warn-line);border-radius:14px;
+    padding:14px 18px;font-size:14.5px;margin:18px 0}
+  .error{background:var(--bad-bg);color:var(--bad);border-radius:14px;padding:14px 18px;font-size:14.5px;margin:14px 0;display:none}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 40px;color:var(--muted);font-size:14px}
+  .muted{color:var(--muted)} .small{font-size:13.5px}
 
-  /* hero */
-  .hero{padding:52px 0 34px;display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
-  .hero h1{font-size:clamp(32px,4.6vw,50px);line-height:1.18;margin:0 0 16px;font-weight:900;letter-spacing:-.01em}
-  .hero h1 .hl{color:var(--accent)}
-  .hero p.lead{font-size:17px;color:var(--muted);margin:0 0 24px;max-width:34em}
-  .hero-cta{display:flex;gap:12px;flex-wrap:wrap}
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:13px;
-    padding:12px 22px;font-weight:700;font-size:15.5px;text-decoration:none;border:1px solid transparent;transition:transform .15s,background .15s}
-  .btn:active{transform:scale(.98)}
-  .btn-primary{background:var(--accent);color:var(--accent-ink)}
-  .btn-ghost{background:var(--surface);border-color:var(--line);color:var(--ink)}
-  .hero-points{display:flex;gap:20px;flex-wrap:wrap;margin-top:28px;color:var(--muted);font-size:14px}
-  .hero-points span{display:inline-flex;align-items:center;gap:7px}
-  .hero-points svg{flex:none;color:var(--accent)}
-
-  /* browser mock */
-  .browser{background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);overflow:hidden}
-  .browser-top{display:flex;align-items:center;gap:8px;padding:11px 14px;border-bottom:1px solid var(--line);background:var(--surface2)}
-  .dot{width:11px;height:11px;border-radius:50%;background:var(--line)}
-  .urlbar{flex:1;background:var(--surface);border:1px solid var(--line);border-radius:9px;
-    font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--muted);padding:6px 12px;
-    white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .browser-body{padding:20px}
-  .mock-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
-  .mock-name{font-weight:900;font-size:17px}
-  .mock-price{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:20px;color:var(--accent)}
-  .mock-sub{color:var(--muted);font-size:13.5px;margin:2px 0 16px}
-  .timeline{list-style:none;margin:0;padding:0}
-  .timeline li{display:flex;gap:12px;position:relative;padding-bottom:16px}
-  .timeline li:last-child{padding-bottom:0}
-  .timeline li::before{content:"";position:absolute;left:10px;top:24px;bottom:0;width:2px;background:var(--line)}
-  .timeline li:last-child::before{display:none}
-  .t-dot{width:22px;height:22px;border-radius:50%;flex:none;display:grid;place-items:center;
-    background:var(--surface2);color:var(--muted);font-size:11px;font-family:"IBM Plex Mono",monospace;z-index:1}
-  .timeline li.done .t-dot{background:var(--accent);color:var(--accent-ink)}
-  .timeline li.now .t-dot{background:var(--accent-soft);color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
-  .timeline li.fail .t-dot{background:var(--bad-bg);color:var(--bad)}
-  .t-title{font-weight:700;font-size:14.5px;line-height:1.45}
-  .t-desc{color:var(--muted);font-size:13px;line-height:1.5}
-
-  section{padding:38px 0}
-  .sec-head{margin-bottom:22px}
-  .sec-head h2{font-size:clamp(24px,3vw,32px);margin:0 0 6px;font-weight:900}
-  .sec-head p{color:var(--muted);margin:0;max-width:44em}
-
-  /* shop */
-  .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
-  .tab{border:1px solid var(--line);background:var(--surface);color:var(--muted);
-    border-radius:999px;padding:9px 18px;font-weight:700;font-size:14.5px}
-  .tab[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-  .shop-grid{display:grid;grid-template-columns:1fr 380px;gap:26px;align-items:start}
-  .products{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-  .card{background:var(--surface);border:1.5px solid var(--line);border-radius:var(--radius);
-    padding:20px;text-align:left;width:100%;color:var(--ink);transition:border-color .15s,box-shadow .15s}
-  .card:hover{border-color:var(--accent)}
-  .card.selected{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
-  .card .cat{font-size:12px;font-weight:700;color:var(--accent);letter-spacing:.06em}
-  .card h3{margin:5px 0 4px;font-size:18px;font-weight:900}
-  .card .desc{color:var(--muted);font-size:13.5px;margin:0 0 14px;min-height:2.6em}
-  .card .price-row{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
-  .price{font-family:"IBM Plex Mono",monospace;font-size:25px;font-weight:600}
-  .price small{font-size:13px;color:var(--muted)}
-  .sample-tag{font-size:11.5px;color:var(--warn-ink);background:var(--warn-bg);
-    border:1px solid var(--warn-line);border-radius:6px;padding:1px 7px;font-weight:700}
-  .card .modes{margin-top:12px;display:flex;gap:6px;flex-wrap:wrap}
-  .chip{font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:3px 10px;background:var(--surface2)}
-  .card .pick{margin-top:14px;font-weight:700;font-size:14px;color:var(--accent)}
-  .card.selected .pick::before{content:"✓ "}
-
-  /* checkout */
-  .checkout{background:var(--surface);border:1px solid var(--line);border-radius:20px;
-    padding:22px;box-shadow:var(--shadow);position:sticky;top:84px}
-  .checkout h3{margin:0 0 2px;font-size:18px;font-weight:900}
-  .checkout .co-sub{color:var(--muted);font-size:13px;margin:0 0 16px}
-  .field{margin-bottom:15px}
-  .field label{display:block;font-weight:700;font-size:13.5px;margin-bottom:7px}
-  .field .hint{color:var(--muted);font-size:12.5px;margin-top:5px}
-  .seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-  .seg button{border:1.5px solid var(--line);background:var(--surface);border-radius:12px;
-    padding:10px 8px;font-weight:700;font-size:14px;color:var(--muted);line-height:1.35}
-  .seg button small{display:block;font-weight:400;font-size:12px;margin-top:2px}
-  .seg button[aria-pressed="true"]{border-color:var(--accent);color:var(--ink);background:var(--accent-soft)}
-  .field input[type="email"],.field textarea{width:100%;border:1.5px solid var(--line);border-radius:12px;
-    padding:11px 13px;background:var(--surface);color:var(--ink)}
-  .field textarea{resize:none;color:var(--muted);background:var(--surface2)}
-  .total-row{display:flex;justify-content:space-between;align-items:baseline;
-    border-top:1px dashed var(--line);padding-top:14px;margin:4px 0 14px}
-  .total-row .amt{font-family:"IBM Plex Mono",monospace;font-size:26px;font-weight:600}
-  .checkout .btn{width:100%}
-  .demo-box{margin-top:16px;border:1px dashed var(--line);border-radius:14px;padding:15px;display:none}
-  .demo-box.show{display:block}
-  .demo-box .demo-head{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:12px;flex-wrap:wrap}
-  .demo-no{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--muted)}
-  .demo-result{margin-top:12px;font-size:13.5px;border-radius:11px;padding:11px 13px;display:none}
-  .demo-result.ok{display:block;background:var(--accent-soft);color:var(--ink)}
-  .demo-result.bad{display:block;background:var(--bad-bg);color:var(--ink)}
-  .demo-result .mono{word-break:break-all}
-  .outcome{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);margin-top:12px;flex-wrap:wrap}
-  .outcome button{border:1px solid var(--line);background:var(--surface);border-radius:999px;
-    padding:6px 14px;font-size:13px;font-weight:700;color:var(--muted);min-height:36px}
-  .outcome button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-
-  /* steps */
-  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-  .step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
-  .step .num{font-family:"IBM Plex Mono",monospace;color:var(--accent);font-weight:600;font-size:14px}
-  .step h3{margin:8px 0 5px;font-size:16px}
-  .step p{color:var(--muted);font-size:13.5px;margin:0}
-
-  /* owner */
-  .owner{background:var(--dark);color:var(--dark-ink);border-radius:26px;padding:36px;margin:10px 0}
-  .owner h2{color:var(--dark-ink)}
-  .owner .sec-head p{color:var(--dark-muted)}
-  .owner-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
-  .checklist{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-  .checklist li{background:var(--dark-surface);border:1px solid var(--dark-line);
-    border-radius:14px;padding:15px 17px;display:flex;gap:13px}
-  .checklist .box{width:22px;height:22px;border:2px solid var(--dark-muted);border-radius:7px;flex:none;margin-top:2px}
-  .checklist b{display:block;font-size:15px}
-  .checklist span{color:var(--dark-muted);font-size:13.5px}
-  .calc{background:var(--dark-surface);border:1px solid var(--dark-line);border-radius:18px;padding:22px}
-  .calc h3{margin:0 0 4px;font-size:17px}
-  .calc .calc-sub{color:var(--dark-muted);font-size:13px;margin:0 0 18px}
-  .calc .field label{color:var(--dark-ink)}
-  .calc input[type="range"]{width:100%;accent-color:#2fbf96;min-height:36px}
-  .calc .range-val{font-family:"IBM Plex Mono",monospace;color:#2fbf96;font-weight:600}
-  .calc-out{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
-  .calc-out div{background:var(--dark);border:1px solid var(--dark-line);border-radius:13px;padding:13px}
-  .calc-out .k{font-size:12px;color:var(--dark-muted)}
-  .calc-out .v{font-family:"IBM Plex Mono",monospace;font-size:19px;font-weight:600;margin-top:2px}
-  .calc .note{color:var(--dark-muted);font-size:12.5px;margin:14px 0 0}
-  .arch{margin-top:26px;background:var(--dark-surface);border:1px solid var(--dark-line);
-    border-radius:18px;padding:22px}
-  .arch h3{margin:0 0 14px;font-size:16px}
-  .flow{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap}
-  .flow .node{flex:1;min-width:140px;background:var(--dark);border:1px solid var(--dark-line);
-    border-radius:13px;padding:13px 14px}
-  .flow .node b{display:block;font-size:14px}
-  .flow .node span{color:var(--dark-muted);font-size:12.5px}
-  .flow .arrow{align-self:center;color:var(--dark-muted);font-family:"IBM Plex Mono",monospace}
-  .risk{margin-top:18px;background:var(--warn-bg);border:1px solid var(--warn-line);
-    color:var(--warn-ink);border-radius:14px;padding:15px 17px;font-size:14px}
-  .risk b{color:inherit}
-
-  /* faq */
-  details{background:var(--surface);border:1px solid var(--line);border-radius:14px;
-    padding:4px 18px;margin-bottom:10px}
-  summary{cursor:pointer;font-weight:700;padding:13px 0;min-height:44px;display:flex;align-items:center}
-  details p{color:var(--muted);margin:0 0 15px;font-size:14.5px}
-  footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:13.5px}
-  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-
-  @media (max-width:920px){
-    .hero{grid-template-columns:1fr;padding-top:34px;gap:30px}
-    .shop-grid{grid-template-columns:1fr}
-    .checkout{position:static}
-    .steps{grid-template-columns:repeat(2,1fr)}
-    .owner-grid{grid-template-columns:1fr}
-    .owner{padding:24px 18px}
-  }
-  @media (max-width:560px){
-    .products{grid-template-columns:1fr}
-    .steps{grid-template-columns:1fr}
-    .calc-out{grid-template-columns:1fr 1fr}
-    nav{display:none}
-    .card .desc{min-height:0}
-  }
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin:26px 0}
+  .product{padding:22px;text-align:left;width:100%;display:block}
+  .product h3{margin:0 0 6px;font-size:18px;font-weight:900}
+  .price{font-family:"IBM Plex Mono",monospace;font-size:26px;font-weight:600;color:var(--accent)}
+  .product .modes{color:var(--muted);font-size:13.5px;margin-top:8px}
+  .product.selected{border-color:var(--accent);outline:2px solid var(--accent-soft)}
+  .product.unavailable{opacity:.5;cursor:not-allowed}
+  .checkout{padding:26px;margin:10px 0 20px}
+  .checkout h2{margin:0 0 16px;font-size:21px;font-weight:900}
+  .field{margin-bottom:18px} .field label{display:block;font-weight:700;margin-bottom:8px;font-size:15px}
+  .field input[type=email]{width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:12px;
+    background:var(--surface);color:var(--ink);min-height:48px}
+  .radio-row{display:flex;gap:12px;flex-wrap:wrap}
+  .radio-card{flex:1;min-width:200px;border:1px solid var(--line);border-radius:14px;padding:14px 16px;cursor:pointer;display:block}
+  .radio-card input{margin-right:8px} .radio-card b{display:block;margin-bottom:2px}
+  .radio-card span{color:var(--muted);font-size:13.5px}
+  .radio-card:has(input:checked){border-color:var(--accent);background:var(--accent-soft)}
+  .summary{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);
+    padding-top:16px;margin:6px 0 18px;font-size:16px}
+  .summary .total{font-family:"IBM Plex Mono",monospace;font-size:24px;font-weight:600;color:var(--accent)}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin:26px 0 6px}
+  .step{padding:20px} .step b{display:block;margin-bottom:6px} .step p{margin:0;color:var(--muted);font-size:14.5px}
+  .step .n{font-family:"IBM Plex Mono",monospace;color:var(--accent);font-weight:600}
 </style>
 </head>
 <body>
+<header><div class="wrap bar">
+  <a class="brand" href="shop.html"><span class="mark">z</span>zhuai 卡台</a>
+  <span class="domain">zhuai.online</span>
+  <nav><a href="https://t.me/zzxwai" target="_blank" rel="noopener">客服 / 交流群</a></nav>
+</div></header>
 
-<header>
-  <div class="wrap bar">
-    <a class="brand" href="#top"><span class="mark">Z</span>zhuai 卡台</a>
-    <span class="domain"><b>shop</b>.zhuai.online</span>
-    <span class="preview-tag">支付未开通 · 预览版</span>
-    <nav>
-      <a href="#shop">商品</a>
-      <a href="#how">购买流程</a>
-      <a href="#owner">店主清单</a>
-      <a href="#faq">常见问题</a>
-    </nav>
-  </div>
-</header>
+<main class="wrap">
+  <section class="hero">
+    <h1>ChatGPT 订阅<span class="hl">自动直充</span> / 卡密交付</h1>
+    <p class="lead">选商品、选交付方式、填联系邮箱下单。付款后联系客服核对，核对通过才开始处理，进度在订单页实时查看。</p>
+  </section>
+  <div id="load-error" class="error"></div>
+  <section id="products" class="grid" aria-live="polite"><p class="muted">商品加载中…</p></section>
 
-<main id="top" class="wrap">
-
-  <div class="hero">
-    <div>
-      <h1>ChatGPT Plus / Pro<br>与 Codex 点数，<span class="hl">付款后自动交付</span></h1>
-      <p class="lead">这是按 shop.zhuai.online 准备的卡台页面：订阅价格已按你定的来——Plus ¥135、Pro 5x ¥720、Pro 20x ¥1,200、Pro 50x ¥3,300，Codex 点数价格暂未改。支付通道还没开通、采购余额还没充，所以现在只走演示流程、不接真单。</p>
-      <div class="hero-cta">
-        <a class="btn btn-primary" href="#shop">选商品走一遍</a>
-        <a class="btn btn-ghost" href="#owner">看店主要准备什么</a>
-      </div>
-      <div class="hero-points">
-        <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>两种交付：自动直充 / CDK 卡密</span>
-        <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>订单进度实时可查</span>
-        <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>明确失败可原单重提</span>
+  <section class="card checkout" id="checkout">
+    <h2>下单</h2>
+    <div class="field"><label>已选商品</label><div id="selected-name" class="muted">请先在上方选择商品</div></div>
+    <div class="field"><label>交付方式</label>
+      <div class="radio-row">
+        <label class="radio-card"><input type="radio" name="delivery" value="auto_recharge" checked>
+          <b>自动直充</b><span>付款核对后，在订单页提交账号 Session，系统自动充值到你的账号</span></label>
+        <label class="radio-card"><input type="radio" name="delivery" value="cdk">
+          <b>卡密交付</b><span>付款核对后在订单页发放卡密，自行兑换</span></label>
       </div>
     </div>
-
-    <div class="browser" aria-label="订单状态页预览">
-      <div class="browser-top">
-        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-        <span class="urlbar">https://shop.zhuai.online/order/DEMO-2027-0001</span>
-      </div>
-      <div class="browser-body">
-        <div class="mock-row">
-          <span class="mock-name">ChatGPT Plus 月卡</span>
-          <span class="mock-price">¥135</span>
-        </div>
-        <p class="mock-sub">自动直充 · 订单状态页（客户付款后看到的就是这一页）</p>
-        <ul class="timeline">
-          <li class="done"><span class="t-dot">✓</span><div><div class="t-title">付款已确认</div><div class="t-desc">自收款核实到账后才创建采购单</div></div></li>
-          <li class="done"><span class="t-dot">✓</span><div><div class="t-title">资料已提交</div><div class="t-desc">账号 d***@example.com 已确认</div></div></li>
-          <li class="now"><span class="t-dot">3</span><div><div class="t-title">正在充值</div><div class="t-desc">验证登录资料 → 准备资源 → 安排充值 → 结果确认</div></div></li>
-          <li><span class="t-dot">4</span><div><div class="t-title">完成</div><div class="t-desc">显示脱敏账号与完成时间，附售后入口</div></div></li>
-        </ul>
-      </div>
+    <div class="field"><label for="email">联系邮箱</label>
+      <input type="email" id="email" placeholder="you@example.com" autocomplete="email">
+      <p class="muted small" style="margin:6px 0 0">用于订单联系与售后核对，请填能收到邮件的邮箱。</p>
     </div>
-  </div>
-
-  <section id="shop">
-    <div class="sec-head">
-      <h2>商品</h2>
-      <p>Plus ¥135、Pro 5x ¥720、Pro 20x ¥1,200、Pro 50x ¥3,300，已按你定的价格改好；Codex 点数暂未改，仍是示例售价。正式版商品和供货价由接口实时返回、只显示你账号已授权的可售商品。点任意商品，右侧结账区会跟着变。</p>
-    </div>
-    <div class="tabs" role="group" aria-label="商品分类">
-      <button class="tab" data-cat="all" aria-pressed="true">全部</button>
-      <button class="tab" data-cat="sub" aria-pressed="false">订阅月卡</button>
-      <button class="tab" data-cat="credit" aria-pressed="false">Codex 点数</button>
-    </div>
-
-    <div class="shop-grid">
-      <div class="products" id="products"></div>
-
-      <aside class="checkout" aria-label="结账预览">
-        <h3 id="co-name">ChatGPT Plus 月卡</h3>
-        <p class="co-sub" id="co-code">chatgpt_plus_cdk_1m</p>
-
-        <div class="field">
-          <label>交付方式</label>
-          <div class="seg" id="mode-seg">
-            <button data-mode="auto" aria-pressed="true">自动直充<small>付款后提交资料，系统自动充</small></button>
-            <button data-mode="cdk" aria-pressed="false">CDK 卡密<small>付款后发码，自己兑换</small></button>
-          </div>
-        </div>
-
-        <div class="field">
-          <label>付款方式（自收款）</label>
-          <div class="seg" id="pay-seg">
-            <button data-pay="alipay" aria-pressed="true">支付宝<small>付到你的收款渠道</small></button>
-            <button data-pay="usdt" aria-pressed="false">USDT<small>付到你的钱包地址</small></button>
-          </div>
-          <p class="hint">新代理默认只能自收款：客户先付给你，你确认到账，系统再从你的采购余额扣供货价。平台代收要另外申请审核。</p>
-        </div>
-
-        <div class="field">
-          <label for="email">联系邮箱（接收订单链接）</label>
-          <input type="email" id="email" value="demo@example.com" autocomplete="off">
-          <p class="hint">预览不会发送或保存任何输入。</p>
-        </div>
-
-        <div class="field" id="session-field">
-          <label for="session">登录资料（Session）</label>
-          <textarea id="session" rows="2" disabled placeholder="正式版付款确认后才出现这个输入框，预览不收集"></textarea>
-          <p class="hint">客户从 chatgpt.com/api/auth/session 复制完整 JSON 粘贴；提交后立即清空，不进日志。</p>
-        </div>
-
-        <div class="total-row">
-          <span id="co-total-label">应付</span>
-          <span class="amt" id="co-total">¥135</span>
-        </div>
-        <button class="btn btn-primary" id="run-demo">开始预览流程（不付款）</button>
-
-        <div class="outcome">
-          <span>演示结局：</span>
-          <button data-outcome="ok" aria-pressed="true">充值成功</button>
-          <button data-outcome="fail" aria-pressed="false">失败可重提</button>
-        </div>
-
-        <div class="demo-box" id="demo-box" aria-live="polite">
-          <div class="demo-head">
-            <b>演示订单</b>
-            <span class="demo-no" id="demo-no">DEMO-0000</span>
-          </div>
-          <ul class="timeline" id="demo-steps"></ul>
-          <div class="demo-result" id="demo-result"></div>
-        </div>
-      </aside>
-    </div>
+    <div id="order-error" class="error"></div>
+    <div class="summary"><span>应付金额</span><span class="total" id="total">—</span></div>
+    <button class="btn btn-primary" id="submit" disabled>提交订单</button>
+    <p class="muted small" style="margin:12px 0 0">提交后生成订单页，待付款说明在订单页展示；付款后联系客服核对，核对通过才开始处理。</p>
   </section>
 
-  <section id="how">
-    <div class="sec-head">
-      <h2>客户购买流程</h2>
-      <p>四步走完。注意第 2 步和第 4 步是分开判断的：付款成功不等于充值成功，页面必须分别显示。</p>
-    </div>
-    <div class="steps">
-      <div class="step"><span class="num">01</span><h3>选商品，留邮箱</h3><p>只展示接口返回的可售商品；下单前只收联系邮箱，用来发随机订单链接。</p></div>
-      <div class="step"><span class="num">02</span><h3>付款到你的渠道</h3><p>支付宝或 USDT 先付给你；你核实到账后，后端才向平台下采购单并扣采购余额。</p></div>
-      <div class="step"><span class="num">03</span><h3>提交资料或拿卡密</h3><p>自动直充在订单页粘贴 Session；CDK 模式直接发品牌公开号，客户自行兑换。</p></div>
-      <div class="step"><span class="num">04</span><h3>看进度，失败重提</h3><p>状态页显示排队 / 处理中 / 成功 / 失败；明确失败且允许重提时，原单换资料再提交，不重复收费。</p></div>
-    </div>
-  </section>
-
-  <section id="owner">
-    <div class="owner">
-      <div class="sec-head">
-        <h2>店主视角：你要准备什么</h2>
-        <p>前端页面就是你现在看到的这个样子；真正要备齐的是下面这些。技术部分（签名、幂等、回调验签、查单限流）都在后端，我来做。</p>
-      </div>
-      <div class="owner-grid">
-        <ul class="checklist">
-          <li><span class="box"></span><div><b>代理账号 + API 凭证</b><span>在平台工作台开通代理，拿到 partner_id、key_id、client_secret（只显示一次）；确认账号授权了哪些商品、真实供货价多少。</span></div></li>
-          <li><span class="box"></span><div><b>采购预存金（最大门槛）</b><span>自收款模式下每卖一单，先从你的采购余额扣供货价。Plus 一单垫 ¥110，卖得越多垫得越多，余额不足就下不了单。</span></div></li>
-          <li><span class="box"></span><div><b>自己的收款渠道</b><span>支付宝 / USDT 怎么收、怎么核实到账、退款怎么原路退，全是你自己的事，平台不管客户那笔钱。</span></div></li>
-          <li><span class="box"></span><div><b>域名 + 一台后端服务器</b><span>页面已按 shop.zhuai.online 准备好；正式部署时把该子域名指向后端服务器，服务器跑后端做 HMAC 签名，密钥绝不能放前端。支付通道开通、采购余额充好之前不接真单。</span></div></li>
-          <li><span class="box"></span><div><b>客服与售后精力</b><span>直充失败、Session 失效、账号被封来退款，都先找你。文档大半篇幅在讲失败重提和退款，说明售后不轻。</span></div></li>
-        </ul>
-
-        <div class="calc">
-          <h3>利润测算 · <span id="calc-name">ChatGPT Plus 月卡</span></h3>
-          <p class="calc-sub">供货价取接入包示例快照（¥<span id="calc-supply">110</span>），真实价以你账号查到的为准。拖动看看账。</p>
-          <div class="field">
-            <label for="sale-range">你的售价 <span class="range-val" id="sale-val">¥135</span></label>
-            <input type="range" id="sale-range" min="110" max="180" step="1" value="135">
-          </div>
-          <div class="field">
-            <label for="orders-range">每天单量 <span class="range-val" id="orders-val">10 单</span></label>
-            <input type="range" id="orders-range" min="1" max="50" step="1" value="10">
-          </div>
-          <div class="calc-out">
-            <div><div class="k">单均毛利</div><div class="v" id="out-margin">¥25</div></div>
-            <div><div class="k">日毛利估算</div><div class="v" id="out-day">¥250</div></div>
-            <div><div class="k">建议预存（1 天量）</div><div class="v" id="out-float">¥1,100</div></div>
-          </div>
-          <p class="note">未扣退款、补差、收款渠道费和售后时间。预存金压在平台钱包里，平台冻结或跑路没有地方说理——这笔账先算清再决定。</p>
-        </div>
-      </div>
-
-      <div class="arch">
-        <h3>系统怎么连（密钥只在你的后端）</h3>
-        <div class="flow">
-          <div class="node"><b>客户浏览器</b><span>shop.zhuai.online 选商品、付款、看进度</span></div>
-          <span class="arrow">→</span>
-          <div class="node"><b>你的后端服务器</b><span>HMAC 签名、幂等防重复扣款、Webhook 验签、查单限流</span></div>
-          <span class="arrow">→</span>
-          <div class="node"><b>平台 API</b><span>下采购单、扣采购余额、发 CDK 或执行直充</span></div>
-          <span class="arrow">→</span>
-          <div class="node"><b>交付结果</b><span>进度回调你的后端，页面同步显示成功 / 失败重提</span></div>
-        </div>
-        <div class="risk"><b>先说清风险：</b>这本质是代充生意，和你之前定的红线冲突；客户要交出 Session，账号安全和封号纠纷都在你这边。预览先看长相，真要上线再单独拍板。</div>
-      </div>
-    </div>
-  </section>
-
-  <section id="faq">
-    <div class="sec-head"><h2>常见问题</h2></div>
-    <details>
-      <summary>自动直充和 CDK 卡密有什么区别？</summary>
-      <p>自动直充：客户付款后在订单页提交 Session，系统自动充到他的账号，全程不发卡密。CDK：付款后发一个品牌公开号，客户自己拿去兑换，兑换时才提交资料。两种都支持的商品让客户自己选。</p>
-    </details>
-    <details>
-      <summary>付款成功了，为什么还没到账？</summary>
-      <p>付款和充值是两件事。付款确认只代表钱到账，充值还要排队、验证资料、执行、确认结果。状态页会分开显示；只有显示「已完成」才算到账，处理中不要重复提交。</p>
-    </details>
-    <details>
-      <summary>充值失败怎么办？会重复收费吗？</summary>
-      <p>明确失败且系统允许重提时，客户在原订单页换一份新资料重新提交，不新建订单、不再次收款。Session 失效是最常见原因，重新登录后复制新的即可。</p>
-    </details>
-    <details>
-      <summary>提交 Session 安全吗？</summary>
-      <p>Session 相当于登录凭证。正式版输入框禁止第三方埋点和录屏，提交后立即清空浏览器里的原始内容，后端不写日志、不进客服工单。预览页不收集任何资料。</p>
-    </details>
-    <details>
-      <summary>退款谁退？</summary>
-      <p>自收款模式下客户的钱是你收的，退款由你原路退回；平台只把采购款退回你的采购钱包。升级补差等特殊规则以平台当前条款为准。</p>
-    </details>
+  <section class="steps">
+    <div class="card step"><span class="n">01</span><b>下单</b><p>选商品和交付方式，填联系邮箱，生成专属订单链接。</p></div>
+    <div class="card step"><span class="n">02</span><b>付款核对</b><p>按订单页说明付款，把订单号发给客服核对。</p></div>
+    <div class="card step"><span class="n">03</span><b>交付</b><p>自动直充在订单页提交 Session；卡密交付直接在订单页领取。</p></div>
   </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <span>zhuai 卡台 · shop.zhuai.online（预览）</span>
-    <span>订阅为店主定价（Plus ¥135 / Pro 5x ¥720 / 20x ¥1,200 / 50x ¥3,300）；点数与供货价仍为接入包文档快照，正式上架以接口实时返回为准</span>
-  </div>
-</footer>
+<footer><div class="wrap">
+  <p>售后与付款核对请联系客服：<a href="https://t.me/zzxwai" target="_blank" rel="noopener">Telegram 交流群</a>，并提供本站订单号。</p>
+  <p class="small">下单后请保存订单链接，订单状态以订单页显示为准。</p>
+</div></footer>
 
 <script>
-(function(){
-  "use strict";
-  var PRODUCTS = [
-    {id:"plus", cat:"sub", catName:"订阅月卡", name:"ChatGPT Plus 月卡", code:"chatgpt_plus_cdk_1m",
-     desc:"Plus 一个月，适合日常对话、写作和轻量编程。", sale:135, supply:110},
-    {id:"pro5", cat:"sub", catName:"订阅月卡", name:"ChatGPT Pro 5x 月卡", code:"chatgpt_pro_5x_cdk_1m",
-     desc:"Pro 入门档，用量上限约为 Plus 的 5 倍。", sale:720, supply:638},
-    {id:"pro20", cat:"sub", catName:"订阅月卡", name:"ChatGPT Pro 20x 月卡", code:"chatgpt_pro_20x_cdk_1m",
-     desc:"Pro 中档，重度编程和长任务更从容。", sale:1200, supply:1000},
-    {id:"pro50", cat:"sub", catName:"订阅月卡", name:"ChatGPT Pro 50x 月卡", code:"chatgpt_pro_50x_cdk_1m",
-     desc:"Pro 顶配档，用量拉满，适合全天候跑任务。", sale:3300, supply:3200},
-    {id:"c250", cat:"credit", catName:"Codex 点数", name:"Codex 250 点", code:"chatgpt_codex_250_cdk",
-     desc:"一次性点数包，不是月卡，不参与升级补差。", sale:89, supply:78.82},
-    {id:"c500", cat:"credit", catName:"Codex 点数", name:"Codex 500 点", code:"chatgpt_codex_500_cdk",
-     desc:"一次性点数包，按包购买，不要按点数填数量。", sale:175, supply:156.33},
-    {id:"c1000", cat:"credit", catName:"Codex 点数", name:"Codex 1000 点", code:"chatgpt_codex_1000_cdk",
-     desc:"一次性点数包，付款或发码不等于点数已到账，以履约结果为准。", sale:349, supply:311.35},
-    {id:"c2500", cat:"credit", catName:"Codex 点数", name:"Codex 2500 点", code:"chatgpt_codex_2500_cdk",
-     desc:"大额点数包，还有 5000 / 25000 点规格可上架。", sale:859, supply:776.40}
-  ];
-  var state = { product: PRODUCTS[0], mode:"auto", pay:"alipay", outcome:"ok", cat:"all", timers:[] };
+const API_BASE = "https://api.zhuai.online";
+let products = [], selected = null, clientRequestId = null, submitting = false;
+const $ = (id) => document.getElementById(id);
+function newRequestId(){ clientRequestId = "web-" + Date.now().toString(36) + "-" +
+  (crypto.randomUUID ? crypto.randomUUID() : Math.random().toString(36).slice(2)); }
+function money(v){ const n = Number(v); return isNaN(n) ? String(v) : "¥" + n.toLocaleString("zh-CN",{minimumFractionDigits:0,maximumFractionDigits:2}); }
+function modeLabel(m){ return m === "cdk" ? "卡密交付" : "自动直充"; }
+function showError(id, msg){ const el = $(id); el.textContent = msg || ""; el.style.display = msg ? "block" : "none"; }
 
-  function fmt(n){ return "¥" + Math.round(n).toLocaleString("zh-CN"); }
-  function $(id){ return document.getElementById(id); }
-
-  function renderProducts(){
-    var box = $("products"); box.innerHTML = "";
-    PRODUCTS.filter(function(p){ return state.cat==="all" || p.cat===state.cat; }).forEach(function(p){
-      var b = document.createElement("button");
-      b.type = "button";
-      b.className = "card" + (p.id===state.product.id ? " selected" : "");
-      b.setAttribute("aria-pressed", p.id===state.product.id ? "true" : "false");
-      b.innerHTML =
-        '<span class="cat">'+p.catName+'</span>' +
-        '<h3>'+p.name+'</h3>' +
-        '<p class="desc">'+p.desc+'</p>' +
-        '<div class="price-row"><span class="price">'+fmt(p.sale)+'<small> / '+(p.cat==="sub"?"月":"包")+'</small></span>' +
-        '<span class="sample-tag">'+(p.cat==="sub" ? "店主定价" : "示例售价")+'</span></div>' +
-        '<div class="modes"><span class="chip">自动直充</span><span class="chip">CDK 卡密</span></div>' +
-        '<div class="pick">'+(p.id===state.product.id ? "已选，在右侧结账" : "选这个")+'</div>';
-      b.addEventListener("click", function(){ selectProduct(p); });
-      box.appendChild(b);
-    });
-  }
-
-  function selectProduct(p){
-    state.product = p;
+async function loadProducts(){
+  try{
+    const r = await fetch(API_BASE + "/api/products");
+    const j = await r.json().catch(() => ({}));
+    if(!r.ok) throw new Error((j.error && j.error.message) || "商品加载失败，请刷新重试");
+    products = j.data || [];
     renderProducts();
-    $("co-name").textContent = p.name;
-    $("co-code").textContent = p.code;
-    $("co-total").textContent = fmt(p.sale);
-    $("co-total-label").textContent = p.cat==="sub" ? "应付" : "应付（示例售价）";
-    $("calc-name").textContent = p.name;
-    $("calc-supply").textContent = p.supply.toLocaleString("zh-CN");
-    var range = $("sale-range");
-    range.min = Math.ceil(p.supply);
-    range.max = Math.round(p.supply * 1.7);
-    range.value = p.sale;
-    updateCalc();
-    hideDemo();
+  }catch(e){
+    $("products").innerHTML = "";
+    showError("load-error", e.message || "商品加载失败，请刷新重试");
   }
-
-  function segWire(id, key, after){
-    var seg = $(id);
-    seg.querySelectorAll("button").forEach(function(btn){
-      btn.addEventListener("click", function(){
-        seg.querySelectorAll("button").forEach(function(x){ x.setAttribute("aria-pressed","false"); });
-        btn.setAttribute("aria-pressed","true");
-        state[key] = btn.getAttribute("data-" + (key==="mode" ? "mode" : "pay"));
-        if (after) after();
-        hideDemo();
-      });
-    });
-  }
-  segWire("mode-seg","mode",function(){
-    $("session-field").style.display = state.mode==="auto" ? "" : "none";
+}
+function renderProducts(){
+  const box = $("products"); box.innerHTML = "";
+  if(!products.length){ box.innerHTML = '<p class="muted">暂时没有可售商品。</p>'; return; }
+  products.forEach((p) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "card product" + (p.available ? "" : " unavailable") +
+      (selected && selected.product_code === p.product_code ? " selected" : "");
+    btn.disabled = !p.available;
+    const modes = (p.delivery_modes || []).map(modeLabel).join(" / ");
+    btn.innerHTML = "<h3></h3><div class='price'></div><div class='modes'></div>";
+    btn.querySelector("h3").textContent = p.name;
+    btn.querySelector(".price").textContent = money(p.sale_price);
+    btn.querySelector(".modes").textContent = p.available ? ("支持：" + modes) : "暂时不可售";
+    btn.addEventListener("click", () => selectProduct(p));
+    box.appendChild(btn);
   });
-  segWire("pay-seg","pay");
-
-  document.querySelectorAll(".tab").forEach(function(tab){
-    tab.addEventListener("click", function(){
-      document.querySelectorAll(".tab").forEach(function(x){ x.setAttribute("aria-pressed","false"); });
-      tab.setAttribute("aria-pressed","true");
-      state.cat = tab.getAttribute("data-cat");
-      renderProducts();
-    });
+}
+function selectProduct(p){
+  selected = p; newRequestId(); showError("order-error", "");
+  document.querySelectorAll('input[name="delivery"]').forEach((radio) => {
+    const ok = (p.delivery_modes || []).includes(radio.value);
+    radio.disabled = !ok;
+    radio.closest(".radio-card").style.opacity = ok ? "" : ".45";
+    if(ok && !document.querySelector('input[name="delivery"]:checked:not(:disabled)')) radio.checked = true;
   });
-
-  document.querySelectorAll(".outcome button").forEach(function(btn){
-    btn.addEventListener("click", function(){
-      document.querySelectorAll(".outcome button").forEach(function(x){ x.setAttribute("aria-pressed","false"); });
-      btn.setAttribute("aria-pressed","true");
-      state.outcome = btn.getAttribute("data-outcome");
-    });
-  });
-
-  function updateCalc(){
-    var sale = Number($("sale-range").value);
-    var orders = Number($("orders-range").value);
-    var margin = sale - state.product.supply;
-    $("sale-val").textContent = fmt(sale);
-    $("orders-val").textContent = orders + " 单";
-    $("out-margin").textContent = fmt(margin);
-    $("out-day").textContent = fmt(margin * orders);
-    $("out-float").textContent = fmt(state.product.supply * orders);
+  if(!document.querySelector('input[name="delivery"]:checked:not(:disabled)')){
+    const first = document.querySelector('input[name="delivery"]:not(:disabled)');
+    if(first) first.checked = true;
   }
-  $("sale-range").addEventListener("input", updateCalc);
-  $("orders-range").addEventListener("input", updateCalc);
-
-  function hideDemo(){
-    state.timers.forEach(clearTimeout); state.timers = [];
-    $("demo-box").classList.remove("show");
-  }
-
-  function runDemo(){
-    hideDemo();
-    var p = state.product;
-    var payName = state.pay==="alipay" ? "支付宝" : "USDT";
-    $("demo-no").textContent = "DEMO-" + Math.floor(1000 + Math.random()*9000);
-    var steps = [
-      {t:"订单已创建", d:p.name+" · "+fmt(p.sale)+" · 订单链接已发到邮箱（演示）"},
-      {t:"等待付款", d:"客户用"+payName+"付到你的收款渠道"},
-      {t:"付款已确认", d:"你核实到账后，后端下采购单，采购余额扣 "+fmt(p.supply)}
-    ];
-    if (state.mode==="auto"){
-      steps.push({t:"资料已提交", d:"客户在订单页粘贴 Session，账号 d***@example.com 已确认"});
-      steps.push({t:"正在充值", d:"验证登录资料 → 准备资源 → 安排充值 → 结果确认"});
-    } else {
-      steps.push({t:"卡密已签发", d:"品牌公开号生成，客户在兑换页提交资料"});
-      steps.push({t:"兑换处理中", d:"按实际兑换成功日计算周期，购买和发码不触发补差"});
-    }
-    if (state.outcome==="ok"){
-      steps.push({t:"已完成", d:"显示脱敏账号与完成时间，附售后入口"});
-    } else {
-      steps.push({t:"充值失败，可重提", d:"登录凭据已失效；原单换新资料重新提交，不重复收费", fail:true});
-    }
-
-    var list = $("demo-steps"); list.innerHTML = "";
-    var result = $("demo-result"); result.className = "demo-result"; result.innerHTML = "";
-    $("demo-box").classList.add("show");
-
-    steps.forEach(function(s, i){
-      var li = document.createElement("li");
-      li.innerHTML = '<span class="t-dot">'+(i+1)+'</span><div><div class="t-title">'+s.t+'</div><div class="t-desc">'+s.d+'</div></div>';
-      list.appendChild(li);
-    });
-    var items = list.querySelectorAll("li");
-    items.forEach(function(li, i){
-      state.timers.push(setTimeout(function(){
-        items.forEach(function(x){ x.classList.remove("now"); });
-        var last = i === items.length - 1;
-        if (i>0){ items[i-1].classList.remove("now"); items[i-1].classList.add("done"); items[i-1].querySelector(".t-dot").textContent = "✓"; }
-        if (last && state.outcome==="fail"){
-          li.classList.add("fail");
-          li.querySelector(".t-dot").textContent = "!";
-        } else {
-          li.classList.add(last ? "done" : "now");
-          if (last) li.querySelector(".t-dot").textContent = "✓";
-        }
-        if (last){
-          if (state.outcome==="ok" && state.mode==="cdk"){
-            result.className = "demo-result ok";
-            result.innerHTML = "演示完成。正式版这里交付卡密：<span class='mono'>ZHUAI-••••-••••-••••</span>（演示码，不能兑换）";
-          } else if (state.outcome==="ok"){
-            result.className = "demo-result ok";
-            result.textContent = "演示完成。正式版这里显示：充值成功，账号 d***@example.com，附完成时间和联系客服入口。";
-          } else {
-            result.className = "demo-result bad";
-            result.textContent = "演示失败结局：页面显示失败原因和「重新提交资料」按钮，客户换一份新 Session 在原单重提，你不用新建订单、不用再收款。";
-          }
-        }
-      }, 650 * (i+1)));
-    });
-  }
-  $("run-demo").addEventListener("click", runDemo);
-
+  $("selected-name").textContent = p.name;
+  $("selected-name").classList.remove("muted");
+  $("total").textContent = money(p.sale_price);
+  $("submit").disabled = false;
   renderProducts();
-  selectProduct(PRODUCTS[0]);
-})();
+  $("checkout").scrollIntoView({behavior:"smooth", block:"nearest"});
+}
+document.querySelectorAll('input[name="delivery"]').forEach((r) =>
+  r.addEventListener("change", () => { if(selected) newRequestId(); }));
+$("email").addEventListener("input", () => { if(selected) newRequestId(); });
+
+$("submit").addEventListener("click", async () => {
+  if(submitting) return;
+  showError("order-error", "");
+  if(!selected){ showError("order-error", "请先选择商品"); return; }
+  const email = $("email").value.trim();
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){ showError("order-error", "请填写正确的联系邮箱"); return; }
+  const mode = document.querySelector('input[name="delivery"]:checked');
+  if(!mode){ showError("order-error", "请选择交付方式"); return; }
+  if(!clientRequestId) newRequestId();
+  submitting = true; $("submit").disabled = true; $("submit").textContent = "提交中…";
+  try{
+    const r = await fetch(API_BASE + "/api/orders", {
+      method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({email, product_code: selected.product_code,
+        delivery_mode: mode.value, quantity: 1, client_request_id: clientRequestId})
+    });
+    const j = await r.json().catch(() => ({}));
+    if(!r.ok) throw new Error((j.error && j.error.message) || "下单失败，请稍后重试");
+    const token = j.data && j.data.order_token;
+    if(!token) throw new Error("下单结果异常，请联系客服核对，不要重复下单");
+    location.href = "order.html?token=" + encodeURIComponent(token);
+  }catch(e){
+    showError("order-error", e.message || "网络异常，请重试（重试不会重复建单）");
+    submitting = false; $("submit").disabled = false; $("submit").textContent = "提交订单";
+  }
+});
+loadProducts();
 </script>
 </body>
 </html>

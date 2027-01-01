@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>订单状态 · zhuai 卡台</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#f4f6f5;--surface:#fff;--surface2:#eef2f0;--ink:#12211c;--muted:#5c6f68;--line:#dce5e0;
+    --accent:#0b7a5c;--accent-ink:#fff;--accent-soft:#e2f2ec;--warn-bg:#fff6e5;--warn-ink:#7a5410;--warn-line:#ecd9ac;
+    --bad:#b3382e;--bad-bg:#fdecea;--shadow:0 18px 44px rgba(14,32,26,.10);--radius:18px}
+  @media (prefers-color-scheme:dark){:root{--bg:#0c1311;--surface:#141f1b;--surface2:#1a2924;--ink:#e9f2ee;
+    --muted:#9db4aa;--line:#263a33;--accent:#2fbf96;--accent-ink:#06231a;--accent-soft:#17352b;
+    --warn-bg:#2b2110;--warn-ink:#e8c47c;--warn-line:#4d3d1c;--bad:#ff9a8f;--bad-bg:#331a17;--shadow:0 18px 44px rgba(0,0,0,.35)}}
+  *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);line-height:1.6;
+    font-family:"Noto Sans SC",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+  .mono{font-family:"IBM Plex Mono",ui-monospace,monospace} a{color:inherit}
+  button{font:inherit;cursor:pointer;min-height:44px} input,textarea{font:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 88%,transparent);
+    backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;gap:14px;padding:12px 0;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:18px;text-decoration:none}
+  .mark{width:34px;height:34px;border-radius:10px;background:var(--ink);color:var(--bg);display:grid;place-items:center;
+    font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:17px}
+  .domain{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--muted);border:1px solid var(--line);
+    border-radius:999px;padding:4px 11px;background:var(--surface)}
+  nav{margin-left:auto;display:flex;gap:4px} nav a{text-decoration:none;color:var(--muted);font-size:14.5px;
+    font-weight:500;padding:9px 12px;border-radius:10px;display:inline-flex;align-items:center}
+  nav a:hover{color:var(--ink);background:var(--surface2)}
+  h1{font-size:clamp(30px,4.4vw,46px);line-height:1.2;margin:0 0 14px;font-weight:900}
+  h1 .hl{color:var(--accent)} .lead{font-size:17px;color:var(--muted);margin:0 0 8px;max-width:36em}
+  .hero{padding:48px 0 10px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:13px;padding:12px 22px;
+    font-weight:700;font-size:15.5px;text-decoration:none;border:1px solid transparent;background:var(--surface);
+    border-color:var(--line);color:var(--ink)}
+  .btn-primary{background:var(--accent);color:var(--accent-ink);border-color:transparent;width:100%}
+  .btn[disabled]{opacity:.55;cursor:not-allowed}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+  .notice{background:var(--warn-bg);color:var(--warn-ink);border:1px solid var(--warn-line);border-radius:14px;
+    padding:14px 18px;font-size:14.5px;margin:18px 0}
+  .error{background:var(--bad-bg);color:var(--bad);border-radius:14px;padding:14px 18px;font-size:14.5px;margin:14px 0;display:none}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 40px;color:var(--muted);font-size:14px}
+  .muted{color:var(--muted)} .small{font-size:13.5px}
+
+  .panel{padding:28px;margin:26px 0}
+  .status-badge{display:inline-block;border-radius:999px;padding:5px 14px;font-weight:700;font-size:14px;
+    background:var(--accent-soft);color:var(--accent)}
+  .status-badge.warn{background:var(--warn-bg);color:var(--warn-ink)}
+  .status-badge.bad{background:var(--bad-bg);color:var(--bad)}
+  .rows{margin:20px 0;border-top:1px solid var(--line)}
+  .row{display:flex;justify-content:space-between;gap:18px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .row .k{color:var(--muted);flex:none} .row .v{text-align:right;word-break:break-all}
+  .pay-box{background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);
+    border-radius:14px;padding:16px 18px;margin:18px 0;font-size:15px;white-space:pre-wrap;word-break:break-word}
+  .ok-box{background:var(--accent-soft);border-radius:14px;padding:16px 18px;margin:18px 0}
+  .voucher{font-family:"IBM Plex Mono",monospace;font-size:18px;font-weight:600;word-break:break-all;
+    background:var(--surface2);border:1px dashed var(--line);border-radius:12px;padding:16px;margin:12px 0}
+  textarea{width:100%;min-height:150px;padding:14px;border:1px solid var(--line);border-radius:12px;
+    background:var(--surface);color:var(--ink);font-family:"IBM Plex Mono",monospace;font-size:13px;resize:vertical}
+  .check{display:flex;gap:10px;align-items:flex-start;margin:14px 0;font-size:14.5px}
+  .check input{margin-top:4px;width:18px;height:18px;flex:none}
+  code{background:var(--surface2);border-radius:6px;padding:2px 7px;font-size:13px;word-break:break-all}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="brand" href="shop.html"><span class="mark">z</span>zhuai 卡台</a>
+  <span class="domain">zhuai.online</span>
+  <nav><a href="https://t.me/zzxwai" target="_blank" rel="noopener">客服 / 交流群</a></nav>
+</div></header>
+
+<main class="wrap">
+  <section class="hero"><h1>订单<span class="hl">状态</span></h1>
+  <p class="lead">请保存本页链接，付款核对与交付进度都在这里查看。</p></section>
+  <div id="page-error" class="error"></div>
+  <section class="card panel" id="panel"><p class="muted">订单加载中…</p></section>
+</main>
+
+<footer><div class="wrap">
+  <p>售后与付款核对请联系客服：<a href="https://t.me/zzxwai" target="_blank" rel="noopener">Telegram 交流群</a>，并提供本站订单号。</p>
+  <p class="small">下单后请保存订单链接，订单状态以订单页显示为准。</p>
+</div></footer>
+
+<script>
+const API_BASE = "https://api.zhuai.online";
+const token = new URLSearchParams(location.search).get("token") || "";
+const $ = (id) => document.getElementById(id);
+let pollTimer = null, submitting = false;
+
+const STATUS = {
+  pending_payment: ["待付款", "warn"],
+  paid_awaiting_supply: ["已付款，处理中", ""],
+  supply_placing: ["已付款，处理中", ""],
+  awaiting_submission: ["待提交直充资料", "warn"],
+  processing: ["处理中", ""],
+  failed_retryable: ["充值未成功，可重新提交", "bad"],
+  failed: ["处理失败", "bad"],
+  succeeded: ["充值成功", ""],
+  cdk_delivered: ["卡密已发放", ""],
+  refunded: ["已退款", "warn"],
+  closed: ["已关闭", "warn"]
+};
+const POLL = ["processing", "paid_awaiting_supply", "supply_placing"];
+function esc(s){ const d = document.createElement("div"); d.textContent = s == null ? "" : String(s); return d.innerHTML; }
+function money(v){ const n = Number(v); return isNaN(n) ? String(v) : "¥" + n.toLocaleString("zh-CN",{minimumFractionDigits:0,maximumFractionDigits:2}); }
+function fmtTime(s){ if(!s) return ""; const d = new Date(s); return isNaN(d) ? String(s) : d.toLocaleString("zh-CN"); }
+function showError(msg){ const el = $("page-error"); el.textContent = msg || ""; el.style.display = msg ? "block" : "none"; }
+
+async function loadOrder(){
+  if(!token){ showError("缺少订单链接参数，请从下单后的订单链接打开本页，或联系客服。");
+    $("panel").innerHTML = '<p class="muted">无法加载订单。</p>'; return; }
+  try{
+    const r = await fetch(API_BASE + "/api/orders/" + encodeURIComponent(token));
+    const j = await r.json().catch(() => ({}));
+    if(!r.ok) throw new Error((j.error && j.error.message) || "订单加载失败，请刷新重试");
+    showError("");
+    render(j.data || {});
+  }catch(e){
+    showError(e.message || "网络异常，请刷新重试");
+    schedulePoll(true);
+  }
+}
+function schedulePoll(force){
+  clearTimeout(pollTimer);
+  pollTimer = setTimeout(() => { if(!document.hidden) loadOrder(); else schedulePoll(force); }, 12000);
+}
+document.addEventListener("visibilitychange", () => { if(!document.hidden && pollTimer) loadOrder(); });
+
+function paymentText(pi){
+  if(!pi) return "请联系客服确认付款方式，付款后把本站订单号发给客服核对。";
+  if(typeof pi === "string") return pi;
+  return pi.instructions || pi.text || "请联系客服确认付款方式，付款后把本站订单号发给客服核对。";
+}
+
+function render(o){
+  clearTimeout(pollTimer);
+  const [label, cls] = STATUS[o.status] || ["处理中", ""];
+  let html = '<span class="status-badge ' + cls + '">' + esc(label) + "</span>";
+  html += '<div class="rows">'
+    + row("本站订单号", o.merchant_order_no)
+    + row("商品", o.product_name)
+    + row("交付方式", o.delivery_mode === "cdk" ? "卡密交付" : "自动直充")
+    + row("金额", money(o.sale_amount))
+    + row("下单时间", fmtTime(o.created_at))
+    + "</div>";
+
+  if(o.status === "pending_payment"){
+    html += '<div class="pay-box">' + esc(paymentText(o.payment_instructions))
+      + "\n\n付款时请备注本站订单号 " + esc(o.merchant_order_no || "")
+      + "。付款后联系客服核对，核对通过才开始处理。</div>"
+      + '<p><a class="btn" href="https://t.me/zzxwai" target="_blank" rel="noopener">联系客服核对付款</a></p>';
+  }
+  if(o.status === "paid_awaiting_supply" || o.status === "supply_placing"){
+    html += '<p class="muted">已收到付款核对，正在处理，请稍后刷新本页查看。处理完成前不会显示成功。</p>';
+  }
+  if(o.status === "processing"){
+    html += '<p class="muted">正在充值处理中，本页会自动刷新。处理完成前不会显示成功，请勿重复提交。</p>';
+  }
+  if(o.status === "succeeded"){
+    html += '<div class="ok-box"><b>充值成功</b>'
+      + (o.account_email_masked ? "<br>账号：" + esc(o.account_email_masked) : "")
+      + (o.finished_at ? "<br>完成时间：" + esc(fmtTime(o.finished_at)) : "") + "</div>";
+  }
+  if(o.status === "cdk_delivered"){
+    html += '<div class="ok-box"><b>卡密已发放</b><p class="muted small" style="margin:6px 0 0">请复制卡密后自行兑换，并妥善保存，不要发给他人。</p>'
+      + '<div class="voucher" id="voucher">' + esc(o.voucher_code || "") + "</div>"
+      + '<button class="btn" id="copy-voucher" type="button">复制卡密</button></div>';
+  }
+  if(o.status === "failed"){
+    html += '<div class="error" style="display:block">' + esc(o.failure_message || "处理失败，请联系客服。") + "</div>"
+      + '<p><a class="btn" href="https://t.me/zzxwai" target="_blank" rel="noopener">联系客服</a></p>';
+  }
+  if(o.status === "refunded" || o.status === "closed"){
+    html += '<p class="muted">如有疑问，请联系客服并提供本站订单号。</p>'
+      + '<p><a class="btn" href="https://t.me/zzxwai" target="_blank" rel="noopener">联系客服</a></p>';
+  }
+  if(o.can_submit_credential || o.status === "awaiting_submission" || o.status === "failed_retryable"){
+    if(o.status === "failed_retryable" && o.failure_message){
+      html += '<div class="error" style="display:block">' + esc(o.failure_message) + "</div>";
+    }
+    html += '<h2 style="font-size:20px;font-weight:900;margin:22px 0 10px">提交直充资料</h2>'
+      + '<p class="muted">先在浏览器登录要充值的 ChatGPT 账号，打开 <code>https://chatgpt.com/api/auth/session</code>，'
+      + '把页面显示的完整 JSON 全部复制，粘贴到下面。提交前请核对 JSON 里的账号邮箱就是要充值的账号。'
+      + '资料只用于本次充值提交，不会保存在本页。</p>'
+      + '<textarea id="session-input" placeholder="在此粘贴完整的 Session JSON" autocomplete="off" spellcheck="false"></textarea>'
+      + '<label class="check"><input type="checkbox" id="confirm-email">'
+      + '<span>我已核对，粘贴的是要充值的那个账号的 Session，确认提交。</span></label>'
+      + '<div id="submit-error" class="error"></div>'
+      + '<button class="btn btn-primary" id="submit-session" type="button">提交并开始充值</button>';
+  }
+  $("panel").innerHTML = html;
+
+  const copyBtn = $("copy-voucher");
+  if(copyBtn) copyBtn.addEventListener("click", async () => {
+    try{ await navigator.clipboard.writeText(o.voucher_code || ""); copyBtn.textContent = "已复制"; }
+    catch(e){ copyBtn.textContent = "复制失败，请手动选中复制"; }
+  });
+  const submitBtn = $("submit-session");
+  if(submitBtn) submitBtn.addEventListener("click", submitSession);
+  if(POLL.includes(o.status)) schedulePoll();
+}
+function row(k, v){ return '<div class="row"><span class="k">' + esc(k) + '</span><span class="v">' + esc(v == null ? "—" : v) + "</span></div>"; }
+
+async function submitSession(){
+  if(submitting) return;
+  const input = $("session-input"), err = $("submit-error");
+  const show = (m) => { err.textContent = m; err.style.display = m ? "block" : "none"; };
+  show("");
+  const session = input.value;
+  if(!session.trim()){ show("请先粘贴完整的 Session JSON"); return; }
+  if(!$("confirm-email").checked){ show("请先勾选确认账号无误"); return; }
+  submitting = true;
+  const btn = $("submit-session"); btn.disabled = true; btn.textContent = "提交中…";
+  try{
+    const r = await fetch(API_BASE + "/api/orders/" + encodeURIComponent(token) + "/recharge", {
+      method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({credential: {mode: "session", session}, customer_confirmed_email: true})
+    });
+    const j = await r.json().catch(() => ({}));
+    input.value = "";
+    if(!r.ok) throw new Error((j.error && j.error.message) || "提交失败，请重新获取 Session 后再试");
+    submitting = false;
+    if(j.data && j.data.status) render(j.data); else loadOrder();
+    if(j.data && POLL.includes(j.data.status)) schedulePoll();
+  }catch(e){
+    input.value = "";
+    submitting = false;
+    show((e.message || "提交失败") + "。输入框已清空，请重新复制完整 Session 后再提交。");
+    btn.disabled = false; btn.textContent = "提交并开始充值";
+  }
+}
+loadOrder();
+</script>
+</body>
+</html>
